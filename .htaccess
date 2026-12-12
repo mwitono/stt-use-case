@@ -1,0 +1,23 @@
+AddDefaultCharset utf-8
+AddType "text/markdown; charset=utf-8" .md
+
+<IfModule mod_headers.c>
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  Header append Vary Accept
+  # Keep shared caches from serving HTML to a Markdown request, or the reverse
+  <FilesMatch "\.(html|md)$">
+    Header set Cache-Control "private, no-cache"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(\.git|tools)(/|$) - [F]
+  RewriteRule ^mcp/?$ mcp.php [L]
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{REQUEST_FILENAME}/index.md -f
+  RewriteRule ^(.*/)?$ $1index.md [L]
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+  RewriteRule ^(.+)\.html$ $1.md [L]
+</IfModule>

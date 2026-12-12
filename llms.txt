@@ -1,0 +1,28 @@
+# PT Solusindo Total Teknikatama (STT Solusindo)
+
+> Zoho Authorized Partner and system integrator in Jakarta since 2000: Zoho, ERP integration, omnichannel, cloud migration and analytics.
+
+Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; English versions are the .en.md files (articles: en.md).
+
+## Pages
+- [About STT](https://striking-yellow-snake-06.hostingersite.com/about.md): About PT Solusindo Total Teknikatama, a Zoho Authorized Partner and system integrator in Jakarta since 2000.
+- [Contact](https://striking-yellow-snake-06.hostingersite.com/contact.md): Contact PT Solusindo Total Teknikatama by email, phone or WhatsApp.
+- [Zoho Partner & System Integrator Jakarta](https://striking-yellow-snake-06.hostingersite.com/index.md): STT: Zoho Authorized Partner and system integrator in Jakarta since 2000.
+- [Privacy Policy](https://striking-yellow-snake-06.hostingersite.com/privacy.md): How PT Solusindo Total Teknikatama handles personal data on this website.
+- [Taspen Life](https://striking-yellow-snake-06.hostingersite.com/stories/taspen-life.md): STT deployed Zoho Desk, chatbot integration and automation for Taspen Life.
+- [Terms of Use](https://striking-yellow-snake-06.hostingersite.com/terms.md): Terms for using the PT Solusindo Total Teknikatama website.
+- [HR and payroll](https://striking-yellow-snake-06.hostingersite.com/use-cases/hr-payroll.md): Attendance, leave and payroll in one flow.
+- [Financial reporting from Zoho Books](https://striking-yellow-snake-06.hostingersite.com/use-cases/laporan-keuangan.md): Receivables, invoice aging and VAT dashboards without spreadsheet exports.
+- [Omnichannel customer service](https://striking-yellow-snake-06.hostingersite.com/use-cases/layanan-pelanggan.md): One ticket queue for every channel, with a chatbot for routine questions.
+- [Cloud migration](https://striking-yellow-snake-06.hostingersite.com/use-cases/migrasi-cloud.md): A phased move off your own servers, with cutover and recovery plans.
+
+## Articles
+- [AI Agents for Trading & FMCG Companies](https://striking-yellow-snake-06.hostingersite.com/posts/2026-12-04-ai-agent-trading-fmcg/en.md): 5 ways to apply AI agents in trading and FMCG companies. A guide for directors and IT managers.
+- [AI Agent untuk Bisnis Trading & FMCG](https://striking-yellow-snake-06.hostingersite.com/posts/2026-12-04-ai-agent-trading-fmcg/index.md): 5 cara menerapkan AI agent di perusahaan trading dan FMCG. Panduan untuk direktur dan manajer IT.
+- [Zoho CRM to Improve Sales Team Performance](https://striking-yellow-snake-06.hostingersite.com/posts/2026-12-04-zoho-crm-tim-sales/en.md): How to use Zoho CRM for pipeline, follow-up and sales reporting in trading and FMCG companies.
+- [Zoho CRM untuk Tingkatkan Kinerja Tim Sales](https://striking-yellow-snake-06.hostingersite.com/posts/2026-12-04-zoho-crm-tim-sales/index.md): Cara memakai Zoho CRM untuk pipeline, follow-up dan laporan sales di perusahaan trading dan FMCG.
+
+## More
+- [Company website](https://solusindotama.com/)
+- [Blog](https://solusindotama.com/blog/)
+- [Sitemap](https://striking-yellow-snake-06.hostingersite.com/sitemap.xml)

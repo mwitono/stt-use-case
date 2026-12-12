@@ -1,0 +1,17 @@
+# Kontak
+
+Hubungi kami untuk konsultasi awal gratis.
+
+Email:  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+Tel:  [+62 21 294 91975](tel:+622129491975)
+WhatsApp:  [+62 878 1505 5127](https://wa.me/6287815055127)
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310
+
+## Ceritakan proses yang ingin Anda rapikan
+
+Konsultasi awal gratis. Kami petakan sistem yang Anda pakai dan celah integrasinya.  [WhatsApp](https://wa.me/6287815055127)  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[Tentang Kami](about.html)  ·  [Kontak](contact.html)  ·  [Kebijakan Privasi](privacy.html)  ·  [Syarat Penggunaan](terms.html)
