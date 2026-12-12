@@ -68,7 +68,7 @@ Yes. That is why we use validation, cross-checks and human approval.
 
 ## Free consultation + a gift of free Zoho app access
 
-Join a free 30-minute consultation and get the chance to use Zoho apps at no cost. [Claim your free consultation](https://wa.me/6287815055127?text=Hello%20STT%2C%20I%20would%20like%20a%20free%20consultation%20about%20AI%20agents%20and%20Zoho%20access.)
+Join a free 30-minute consultation and get the chance to use Zoho apps at no cost. [Claim your free consultation](https://solusindotama.com/#contact)
 
 marketing@sttindo.com
 

@@ -68,7 +68,7 @@ Bisa. Karena itu ada validasi, pemeriksaan silang, dan persetujuan manusia.
 
 ## Konsultasi gratis + hadiah akses gratis aplikasi Zoho
 
-Ikuti konsultasi gratis 30 menit dan dapatkan kesempatan memakai aplikasi Zoho secara gratis. [Klaim konsultasi gratis](https://wa.me/6287815055127?text=Halo%20STT%2C%20saya%20ingin%20konsultasi%20gratis%20tentang%20AI%20Agent%20dan%20akses%20Zoho.)
+Ikuti konsultasi gratis 30 menit dan dapatkan kesempatan memakai aplikasi Zoho secara gratis. [Klaim konsultasi gratis](https://solusindotama.com/#contact)
 
 marketing@sttindo.com
 
