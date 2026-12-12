@@ -10,7 +10,8 @@ header .w{display:flex;align-items:center;gap:22px;min-height:68px;flex-wrap:wra
 header img{height:40px;display:block}
 nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 button{font:600 14px inherit;border:1px solid #cfd3e1;background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
-.hero{background:linear-gradient(90deg,rgba(11,16,36,.94),rgba(11,16,36,.55)),url(img/hero-bg.jpg) center/cover,var(--navy);color:#fff;padding:96px 0}
+.hero{background:linear-gradient(90deg,rgba(11,16,36,.93) 0%,rgba(11,16,36,.8) 45%,rgba(11,16,36,.3) 100%),url(img/hero-office.jpg) center 35%/cover,var(--navy);color:#fff;padding:96px 0}
+@media(max-width:700px){.hero{background-image:linear-gradient(rgba(11,16,36,.86),rgba(11,16,36,.86)),url(img/hero-office.jpg)}}
 .hero h1{font-size:clamp(34px,6vw,60px);line-height:1.1;margin:10px 0 18px;max-width:780px}
 .hero p{max-width:660px;color:#d5d9ea}
 .tag{color:var(--amber);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
