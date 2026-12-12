@@ -1,8 +1,9 @@
-AddDefaultCharset utf-8
 AddType "text/markdown; charset=utf-8" .md
+AddCharset utf-8 .html .txt
 
 <IfModule mod_headers.c>
-  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  # Single quotes: LiteSpeed (Hostinger) sends backslash-escaped quotes literally
+  Header always set Link '</llms.txt>; rel="describedby"; type="text/plain"'
   Header append Vary Accept
   # Keep shared caches from serving HTML to a Markdown request, or the reverse
   <FilesMatch "\.(html|md)$">
