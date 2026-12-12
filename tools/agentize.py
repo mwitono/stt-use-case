@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Refresh the agent-facing files. Run after adding or editing any page: python3 tools/agentize.py"""
-import glob, html, json, os, re, sys
+import glob, hashlib, html, json, os, re, sys
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +13,8 @@ MAIL, TEL = DATA["contact"]["email"], DATA["contact"]["telephone"]
 SAME_AS = ["https://www.linkedin.com/company/solusindo-total-teknikatama", "https://www.instagram.com/solusindotama",
            "https://www.facebook.com/solusindotama", "https://twitter.com/Solusindotama"]
 ENTITY = "https://solusindotama.com/"
+# A new style.css gets a new address, so browsers can't pair new pages with a cached old stylesheet
+CSS_VERSION = hashlib.md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MARK = re.compile(r"<!--agent-->.*?<!--/agent-->\n", re.S)
 
 def url_of(rel):
@@ -112,6 +114,7 @@ titles = {}
 for rel in pages:
     path = os.path.join(ROOT, rel)
     src = MARK.sub("", open(path, encoding="utf-8").read())
+    src = re.sub(r'(href="(?:\.\./)*style\.css)(?:\?v=\w+)?"', rf'\1?v={CSS_VERSION}"', src)
     t = re.search(r"<title>(.*?)</title>", src, re.S)
     d = re.search(r'<meta name="description" content="([^"]*)"', src)
     if not t or not d:
