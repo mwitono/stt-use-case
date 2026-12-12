@@ -1,6 +1,6 @@
-AddType "text/markdown; charset=utf-8" .md
-AddType "text/html; charset=utf-8" .html
-AddType "text/plain; charset=utf-8" .txt
+# LiteSpeed (Hostinger) applies the default charset to every text/* type, Markdown included
+AddDefaultCharset utf-8
+AddType text/markdown .md
 
 <IfModule mod_headers.c>
   # Single quotes: LiteSpeed (Hostinger) sends backslash-escaped quotes literally
