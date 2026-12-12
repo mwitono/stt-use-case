@@ -21,6 +21,7 @@ section{padding:66px 0}section.white{background:#fff}
 h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:6px 0 26px}h3{margin:0 0 8px;font-size:19px;line-height:1.35}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
 .card{background:#fff;border:1px solid #e6e8f0;border-top:4px solid var(--indigo);border-radius:14px;padding:24px;box-shadow:0 6px 20px rgba(20,26,60,.06)}
+.card .cover{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:16px}
 .card p{color:var(--muted);margin:0 0 10px}.card a{font-weight:700;text-decoration:none}
 .story{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center}
 .big{font-size:76px;font-weight:800;color:var(--indigo);line-height:1;text-align:center}
