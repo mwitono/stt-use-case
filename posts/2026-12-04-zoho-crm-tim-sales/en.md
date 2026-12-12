@@ -61,7 +61,7 @@ It depends on the number of processes, the data and integrations. We estimate af
 
 ## Free consultation for your sales team
 
-Tell us how you sell. We will help map what Zoho CRM can tidy up. [Book a free consultation](mailto:marketing@sttindo.com?subject=Zoho%20CRM%20consultation%20for%20Sales%20team)
+Tell us how you sell. We will help map what Zoho CRM can tidy up. [Book a free consultation](https://wa.me/6287815055127?text=Hello%20STT%2C%20I%20would%20like%20a%20free%20consultation%20about%20Zoho%20CRM%20for%20our%20sales%20team.)
 
 marketing@sttindo.com
 

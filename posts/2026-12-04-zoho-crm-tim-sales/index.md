@@ -61,7 +61,7 @@ Tergantung jumlah proses, data dan integrasi. Perkiraan diberikan setelah discov
 
 ## Konsultasi gratis untuk tim sales Anda
 
-Ceritakan proses penjualan Anda. Kami bantu memetakan bagian yang bisa dirapikan dengan Zoho CRM. [Jadwalkan konsultasi gratis](mailto:marketing@sttindo.com?subject=Konsultasi%20Zoho%20CRM%20untuk%20tim%20Sales)
+Ceritakan proses penjualan Anda. Kami bantu memetakan bagian yang bisa dirapikan dengan Zoho CRM. [Jadwalkan konsultasi gratis](https://wa.me/6287815055127?text=Halo%20STT%2C%20saya%20ingin%20konsultasi%20gratis%20tentang%20Zoho%20CRM%20untuk%20tim%20Sales.)
 
 marketing@sttindo.com
 
