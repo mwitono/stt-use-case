@@ -1,0 +1,22 @@
+# Apache 2.4 alternative to nginx.conf. Copy to the web root.
+AddDefaultCharset utf-8
+AddType "text/markdown; charset=utf-8" .md
+
+<IfModule mod_headers.c>
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  Header append Vary Accept
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{REQUEST_FILENAME}/index.md -f
+  RewriteRule ^(.*/)?$ $1index.md [L]
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+  RewriteRule ^(.+)\.html$ $1.md [L]
+  # Needs mod_proxy and mcp_server.py running on this host
+  <IfModule mod_proxy_http.c>
+    RewriteRule ^mcp$ http://127.0.0.1:8765/mcp [P,L]
+  </IfModule>
+</IfModule>

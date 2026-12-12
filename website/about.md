@@ -1,0 +1,26 @@
+# Tentang STT
+
+## Siapa kami
+
+PT Solusindo Total Teknikatama (STT) adalah system integrator di Jakarta sejak 2000 dan Zoho Authorized Partner. Kami melayani perusahaan menengah dan besar di Indonesia.
+
+## Yang kami kerjakan
+
+Implementasi Zoho, integrasi ERP dan pembayaran, omnichannel, migrasi cloud, analitik dan managed IT.
+
+## Pimpinan
+
+Muljo Witono, CEO.
+
+## Kemitraan teknologi
+
+Zoho, Google Cloud, 3CX dan Mekari.
+
+## Ceritakan proses yang ingin Anda rapikan
+
+Konsultasi awal gratis. Kami petakan sistem yang Anda pakai dan celah integrasinya.  [WhatsApp](https://wa.me/6287815055127)  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[Tentang Kami](about.html)  ·  [Kontak](contact.html)  ·  [Kebijakan Privasi](privacy.html)  ·  [Syarat Penggunaan](terms.html)

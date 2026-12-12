@@ -1,0 +1,105 @@
+Zoho Authorized Partner · System Integrator · Sejak 2000
+
+# Satukan sistem Anda. Percepat keputusan.
+
+STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cloud dan omnichannel dalam satu operasi yang terhubung.  [Konsultasi gratis](#kontak)  [Lihat cerita sukses](#cerita)
+
+2000Berdiri sejak
+
+50+Proyek diselesaikan
+
+4Kemitraan teknologi
+Zoho · Google Cloud · 3CX · Mekari
+
+Layanan
+
+## Dari konsultasi sampai dukungan
+
+### Implementasi Zoho
+
+CRM, Books, Desk, People, Campaigns dan Zoho One: konfigurasi, migrasi data, pelatihan dan dukungan go-live.
+
+### Integrasi ERP & Sistem
+
+Menyambungkan ERP dan aplikasi bisnis lewat API agar data konsisten antar departemen.
+
+### Integrasi Pembayaran
+
+Menghubungkan kanal online dan offline dengan penyedia pembayaran digital, termasuk QRIS.
+
+### Omnichannel
+
+WhatsApp, email, web, marketplace dan call center (3CX) dalam satu layanan pelanggan.
+
+### Migrasi Cloud
+
+Perencanaan, eksekusi dan pengamanan migrasi ke Google Cloud atau penyedia cloud lain.
+
+### Analitik & Managed IT
+
+Dashboard dan analitik SAS, serta dukungan IT berkelanjutan dengan kerangka ITIL.
+
+Cerita sukses
+
+## Hasil di klien kami
+
+30%
+
+### PT Asuransi Jiwa Taspen (Taspen Life)
+
+Zoho Desk, integrasi chatbot dan otomasi meningkatkan efisiensi SLA layanan. [Selengkapnya →](stories/taspen-life.html)
+
+Klien kami antara lain: Standard Chartered · Citibank · BTN · BTPN · Resona · Taspen · Heinz · Nike · Shafira
+
+Use case
+
+## Masalah yang bisa kami bantu
+
+### Zoho CRM untuk tim Sales
+
+Satu pipeline untuk lead, follow-up dan penawaran. [Selengkapnya →](posts/2026-12-04-zoho-crm-tim-sales/index.html)
+
+### AI agent untuk trading & FMCG
+
+Lima cara mempercepat sales, layanan dan laporan. [Selengkapnya →](posts/2026-12-04-ai-agent-trading-fmcg/index.html)
+
+### Layanan pelanggan omnichannel
+
+Satu antrean tiket untuk semua kanal, dengan chatbot untuk pertanyaan rutin. [Selengkapnya →](use-cases/layanan-pelanggan.html)
+
+### Laporan keuangan dari Zoho Books
+
+Dashboard piutang, umur invoice dan PPN tanpa ekspor spreadsheet. [Selengkapnya →](use-cases/laporan-keuangan.html)
+
+### HR dan payroll
+
+Absensi, cuti dan penggajian dalam satu alur. [Selengkapnya →](use-cases/hr-payroll.html)
+
+### Migrasi ke cloud
+
+Pindah bertahap dari server sendiri dengan rencana cutover dan pemulihan. [Selengkapnya →](use-cases/migrasi-cloud.html)
+
+Produk kami
+
+## Dikembangkan oleh STT
+
+### HRIS
+
+Absensi GPS, cuti, serta payroll dengan BPJS dan PPh 21. [Selengkapnya →](https://hris-landing.stt.co.id/)
+
+### FinReport
+
+Laporan keuangan kustom dari data Zoho Books: KPI, umur piutang dan rekonsiliasi PPN. [Selengkapnya →](https://finrepo.stt.co.id/)
+
+### IDX Trader
+
+Analisis teknikal saham IDX berbantuan AI untuk investor ritel. Bukan nasihat investasi. [Selengkapnya →](https://idx-trader.stt.co.id/)
+
+## Ceritakan proses yang ingin Anda rapikan
+
+Konsultasi awal gratis. Kami petakan sistem yang Anda pakai dan celah integrasinya.  [WhatsApp](https://wa.me/6287815055127)  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[Tentang Kami](about.html)  ·  [Kontak](contact.html)  ·  [Kebijakan Privasi](privacy.html)  ·  [Syarat Penggunaan](terms.html)

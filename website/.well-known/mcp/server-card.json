@@ -1,0 +1,18 @@
+{
+  "name": "stt-solusindo",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "description": "Read-only information about STT Solusindo services, success stories and contacts.",
+  "serverInfo": {
+    "name": "stt-solusindo",
+    "version": "1.0.0"
+  },
+  "endpoint": "https://solusindotama.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp"
+  },
+  "capabilities": {
+    "tools": {}
+  }
+}
