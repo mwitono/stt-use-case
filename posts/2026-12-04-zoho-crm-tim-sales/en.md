@@ -25,7 +25,7 @@ Reports, dashboards and forecasts show where the pipeline stands. Zia, Zoho's AI
 
 Feature availability varies by Zoho CRM edition; we match it to your needs during the consultation. Sales workflow suggested by STT
 
-## Zoho CRM screensKanban board of deals by stage (sample data). Source:  [Zoho Community](https://help.zoho.com/portal/en/community/topic/kanban-view-ui-gets-a-revamp) Sales overview dashboard with product, region and quarter filters (sample data). Source: Zoho CRM Help, help.zoho.com.Combined sales and service ticket analytics (sample data). Source: Zoho Analytics, zoho.com.
+## Zoho CRM in daily workIllustration: a sales team reviewing the pipeline togetherIllustration: management discussing a sales dashboardIllustration: field staff checking data on a tablet
 
 ## Customer results published by Zoho
 

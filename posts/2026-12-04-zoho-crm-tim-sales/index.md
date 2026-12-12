@@ -25,7 +25,7 @@ Laporan, dashboard dan forecast menunjukkan posisi pipeline. Zia, asisten AI Zoh
 
 Ketersediaan fitur berbeda menurut edisi Zoho CRM; kami cocokkan saat konsultasi. Alur kerja sales yang disarankan STT
 
-## Tampilan Zoho CRMPapan Kanban deal per tahap (data contoh). Sumber:  [Zoho Community](https://help.zoho.com/portal/en/community/topic/kanban-view-ui-gets-a-revamp) Dashboard ringkasan penjualan dengan filter produk, wilayah dan kuartal (data contoh). Sumber: Bantuan Zoho CRM, help.zoho.com.Analitik gabungan penjualan dan tiket layanan (data contoh). Sumber: Zoho Analytics, zoho.com.
+## Zoho CRM dalam keseharian timIlustrasi: tim sales meninjau pipeline bersamaIlustrasi: manajemen membahas dashboard penjualanIlustrasi: tim lapangan mengecek data di tablet
 
 ## Hasil pelanggan yang dipublikasikan Zoho
 
