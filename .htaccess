@@ -1,5 +1,6 @@
 AddType "text/markdown; charset=utf-8" .md
-AddCharset utf-8 .html .txt
+AddType "text/html; charset=utf-8" .html
+AddType "text/plain; charset=utf-8" .txt
 
 <IfModule mod_headers.c>
   # Single quotes: LiteSpeed (Hostinger) sends backslash-escaped quotes literally
