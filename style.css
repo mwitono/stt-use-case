@@ -43,6 +43,8 @@ body:not(.post) .hero .stats{justify-content:flex-start;gap:28px}
 @media(min-width:901px){body:not(.post) .hero .w{min-height:420px;padding-right:calc(min(100vw,1120px)*.43 + 22px)}
 body:not(.post) .hero .stats{flex-wrap:nowrap;margin-top:36px}
 body:not(.post) .hero .w::after{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:calc(min(100vw,1120px)*.43 - 24px)}}
+body:not(.post) .hero .tag.top{display:table;margin:0 auto}
+@media(min-width:901px){body:not(.post) .hero .w:has(>.tag.top){padding-top:56px}body:not(.post) .hero .w>.tag.top{position:absolute;top:0;left:50%;transform:translateX(-50%);white-space:nowrap}}
 @media(min-width:901px) and (max-width:1060px){body:not(.post) .hero .btn{padding:11px 12px;font-size:14px}}
 @media(max-width:640px){body:not(.post) .hero .btn{margin:6px 4px 0}body:not(.post) .hero .btn:not(.alt){display:block;width:max-content;margin:6px auto}}
 @media(max-width:900px){body:not(.post) .hero{text-align:center}
