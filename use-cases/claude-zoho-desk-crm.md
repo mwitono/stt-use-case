@@ -25,7 +25,7 @@ Satu keluhan, dari masuk sampai selesai
 
 ## Ikuti satu tiket di meja agen
 
-Contoh: Bu Rina dari PT Maju Bersama (fiktif) menulis bahwa pesanan yang seharusnya tiba Senin belum ada kabar, dan bahannya untuk produksi minggu depan.
+Contoh: Bu Rina dari PT Maju Bersama (fiktif) menulis bahwa pesanan yang seharusnya tiba Senin belum ada kabar, dan bahannya untuk produksi minggu depan.Tiket masuk ke Zoho Desk, Claude menarik konteks dari Zoho CRM dan menyusun draf, agen menyetujui, lalu hasilnya dicatat kembali di CRM.
 
 01
 
@@ -95,7 +95,7 @@ Arsitektur
 
 ## Dua cara menghubungkan Claude ke Zoho
 
-Keduanya berjalan di sisi agen atau layanan Anda. Zoho Desk dan Zoho CRM tetap menjadi sumber data utama.
+Keduanya berjalan di sisi agen atau layanan Anda. Zoho Desk dan Zoho CRM tetap menjadi sumber data utama.Pola A dijalankan agen lewat Zoho MCP. Pola B dipicu webhook Zoho Desk ke layanan Anda. Keduanya berujung pada persetujuan agen.
 
 A
 

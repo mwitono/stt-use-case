@@ -25,7 +25,7 @@ One complaint, from arrival to resolution
 
 ## Follow one ticket across the agent's desk
 
-Example: Ms Rina of PT Maju Bersama (fictional) writes that an order due Monday has no update, and the materials are needed for next week's production.
+Example: Ms Rina of PT Maju Bersama (fictional) writes that an order due Monday has no update, and the materials are needed for next week's production.The ticket enters Zoho Desk, Claude pulls context from Zoho CRM and drafts a reply, the agent approves, and the outcome is logged back in the CRM.
 
 01
 
@@ -95,7 +95,7 @@ Architecture
 
 ## Two ways to connect Claude to Zoho
 
-Both run on the agent or service side. Zoho Desk and Zoho CRM remain the systems of record.
+Both run on the agent or service side. Zoho Desk and Zoho CRM remain the systems of record.Pattern A is run by the agent through Zoho MCP. Pattern B is triggered by a Zoho Desk webhook to your service. Both end with agent approval.
 
 A
 

@@ -34,3 +34,4 @@ article{max-width:780px}article h2{font-size:25px;margin-top:38px;margin-bottom:
 .note{background:#fff7e6;border-left:4px solid var(--amber);padding:14px 18px;border-radius:8px;font-size:15px}
 footer{background:#070a18;color:#aab1c8;padding:34px 0;font-size:14px}footer a{color:#fff}
 @media(max-width:640px){.story{grid-template-columns:1fr}nav{margin-left:0;width:100%;padding-bottom:10px}}
+.fig{margin:0 0 28px;background:#fff;border:1px solid #e6e8f0;border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(20,26,60,.06)}.fig svg{display:block;width:100%;height:auto}.fig figcaption{color:var(--muted);font-size:14px;margin-top:12px}
