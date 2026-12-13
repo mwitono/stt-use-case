@@ -8,7 +8,7 @@ STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cl
 
 600+Proyek diselesaikan
 
-8Kemitraan teknologi
+15Kemitraan teknologi
 
 Layanan
 

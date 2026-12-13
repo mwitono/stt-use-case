@@ -14,7 +14,7 @@ Muljo Witono, CEO.
 
 ## Kemitraan teknologi
 
-Zoho, Google Cloud, 3CX dan Mekari.
+Zoho, Microsoft, Google Cloud, Claude AI, Midtrans, Faspay, LinkAja, MotionPay, 3CX, Mekari Qontak, SAS, Sangfor, CrowdStrike, Check Point dan Proofpoint.
 
 ## Ceritakan proses yang ingin Anda rapikan
 

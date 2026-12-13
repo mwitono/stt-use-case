@@ -14,7 +14,7 @@ Muljo Witono, CEO.
 
 ## Technology partners
 
-Zoho, Google Cloud, 3CX and Mekari.
+Zoho, Microsoft, Google Cloud, Claude AI, Midtrans, Faspay, LinkAja, MotionPay, 3CX, Mekari Qontak, SAS, Sangfor, CrowdStrike, Check Point and Proofpoint.
 
 ## Tell us which process you want to fix
 

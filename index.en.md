@@ -8,7 +8,7 @@ STT helps mid-size and large Indonesian companies bring Zoho, ERP, cloud and omn
 
 600+Projects delivered
 
-8Technology partners
+15Technology partners
 
 Services
 
