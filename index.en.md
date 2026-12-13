@@ -83,22 +83,6 @@ Attendance, leave and payroll in one flow. [Read more →](use-cases/hr-payroll.
 
 A phased move off your own servers, with cutover and recovery plans. [Read more →](use-cases/migrasi-cloud.html)
 
-Articles
-
-## Latest articles
-
-4 December 2026
-
-### Zoho CRM for sales teams
-
-How to use Zoho CRM for pipeline, follow-up and sales reporting in trading and FMCG companies. [Read more →](posts/2026-12-04-zoho-crm-tim-sales/en.html)
-
-4 December 2026
-
-### AI agents for trading & FMCG
-
-5 ways to apply AI agents in trading and FMCG companies. A guide for directors and IT managers. [Read more →](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
-
 Our products
 
 ## Built by STT

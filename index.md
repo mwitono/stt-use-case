@@ -83,22 +83,6 @@ Absensi, cuti dan penggajian dalam satu alur. [Selengkapnya →](use-cases/hr-pa
 
 Pindah bertahap dari server sendiri dengan rencana cutover dan pemulihan. [Selengkapnya →](use-cases/migrasi-cloud.html)
 
-Artikel
-
-## Artikel terbaru
-
-4 Desember 2026
-
-### Zoho CRM untuk tim Sales
-
-Cara memakai Zoho CRM untuk pipeline, follow-up dan laporan sales di perusahaan trading dan FMCG. [Selengkapnya →](posts/2026-12-04-zoho-crm-tim-sales/index.html)
-
-4 Desember 2026
-
-### AI agent untuk trading & FMCG
-
-5 cara menerapkan AI agent di perusahaan trading dan FMCG. Panduan untuk direktur dan manajer IT. [Selengkapnya →](posts/2026-12-04-ai-agent-trading-fmcg/index.html)
-
 Produk kami
 
 ## Dikembangkan oleh STT
