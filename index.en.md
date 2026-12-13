@@ -61,11 +61,11 @@ Ticket summaries and draft replies from CRM data, approved by the agent. [Read m
 
 ### Zoho CRM for sales teams
 
-One pipeline for leads, follow-ups and quotes. [Read more →](posts/2026-12-04-zoho-crm-tim-sales/index.html)
+One pipeline for leads, follow-ups and quotes. [Read more →](posts/2026-12-04-zoho-crm-tim-sales/en.html)
 
 ### AI agents for trading & FMCG
 
-Five ways to speed up sales, service and reporting. [Read more →](posts/2026-12-04-ai-agent-trading-fmcg/index.html)
+Five ways to speed up sales, service and reporting. [Read more →](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
 
 ### Omnichannel customer service
 
@@ -83,12 +83,21 @@ Attendance, leave and payroll in one flow. [Read more →](use-cases/hr-payroll.
 
 A phased move off your own servers, with cutover and recovery plans. [Read more →](use-cases/migrasi-cloud.html)
 
-## Articles
+Articles
 
-- 4 Desember 2026
-[Zoho CRM untuk tim Sales](posts/2026-12-04-zoho-crm-tim-sales/index.html)  ·  [English](posts/2026-12-04-zoho-crm-tim-sales/en.html)
-- 4 Desember 2026
-[AI agent untuk trading & FMCG](posts/2026-12-04-ai-agent-trading-fmcg/index.html)  ·  [English](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
+## Latest articles
+
+4 December 2026
+
+### Zoho CRM for sales teams
+
+How to use Zoho CRM for pipeline, follow-up and sales reporting in trading and FMCG companies. [Read more →](posts/2026-12-04-zoho-crm-tim-sales/en.html)
+
+4 December 2026
+
+### AI agents for trading & FMCG
+
+5 ways to apply AI agents in trading and FMCG companies. A guide for directors and IT managers. [Read more →](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
 
 Our products
 
@@ -113,4 +122,4 @@ The first consultation is free. We map your current systems and the integration 
 PT Solusindo Total Teknikatama · Zoho Authorized Partner
 The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
 
-[About](about.html)  ·  [Contact](contact.html)  ·  [Privacy Policy](privacy.html)  ·  [Terms of Use](terms.html)
+[About](about.html)  ·  [Contact](contact.html)  ·  [Privacy Policy](privacy.html)  ·  [Terms of Use](terms.html)   [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)

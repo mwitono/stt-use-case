@@ -1,37 +1,88 @@
-
-:root{--navy:#0b1024;--ink:#1c2333;--muted:#586178;--amber:#f59e0b;--indigo:#4f46e5;--bg:#f7f8fc}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:17px/1.65 Inter,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+/* Theme matches solusindotama.com */
+:root{--bg:#080B14;--bg-card:#0E1220;--bg-card2:#111827;--accent:#6366F1;--accent-lt:#818CF8;--cta:#F59E0B;--cta-hover:#D97706;--txt:#F1F5F9;--muted:#94A3B8;--border:rgba(255,255,255,.08);--radius:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font:16px/1.7 Inter,system-ui,Arial,sans-serif;color:var(--txt);background:var(--bg);overflow-x:hidden}
 html[data-l=id] [lang=en],html[data-l=en] [lang=id]{display:none}
-a{color:var(--indigo)}img{max-width:100%}
+a{color:var(--accent-lt)}img{max-width:100%}
 .w{max-width:1120px;margin:auto;padding:0 22px}
-header{background:#fff;border-bottom:1px solid #e6e8f0;position:sticky;top:0;z-index:5}
-header .w{display:flex;align-items:center;gap:22px;min-height:68px;flex-wrap:wrap}
-header img{height:40px;display:block}
-nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
-button{font:600 14px inherit;border:1px solid #cfd3e1;background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
-.hero{background:linear-gradient(90deg,rgba(11,16,36,.93) 0%,rgba(11,16,36,.8) 45%,rgba(11,16,36,.3) 100%),url(img/hero-office.jpg) center 35%/cover,var(--navy);color:#fff;padding:96px 0}
-@media(max-width:700px){.hero{background-image:linear-gradient(rgba(11,16,36,.86),rgba(11,16,36,.86)),url(img/hero-office.jpg)}}
-.hero.uc{background:linear-gradient(90deg,var(--navy) 0,var(--navy) 34%,rgba(11,16,36,0) 62%),url(img/hero-claude-zoho.jpg) right center/auto 100% no-repeat,var(--navy);padding:88px 0;min-height:520px}
-.hero.uc h1{font-size:clamp(32px,4.4vw,50px);max-width:560px}.hero.uc p{max-width:520px}
-@media(max-width:900px){.hero.uc{background:linear-gradient(rgba(11,16,36,.84),rgba(11,16,36,.84)),url(img/hero-claude-zoho.jpg) center/cover,var(--navy);min-height:0;padding:64px 0}.hero.uc h1,.hero.uc p{max-width:none}}
-.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.1;margin:10px 0 18px;max-width:780px}
-.hero p{max-width:660px;color:#d5d9ea}
-.tag{color:var(--amber);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
-.btn{display:inline-block;background:var(--amber);color:#111;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:10px;margin:10px 10px 0 0}
-.btn.alt{background:transparent;border:1px solid currentColor;color:inherit}
-section{padding:66px 0}section.white{background:#fff}
-h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:6px 0 26px}h3{margin:0 0 8px;font-size:19px;line-height:1.35}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
-.card{background:#fff;border:1px solid #e6e8f0;border-top:4px solid var(--indigo);border-radius:14px;padding:24px;box-shadow:0 6px 20px rgba(20,26,60,.06)}
+
+/* Header */
+header{position:sticky;top:0;z-index:10;background:rgba(8,11,20,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.bar{max-width:1240px;margin:auto;padding:10px 22px;min-height:68px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt);font-weight:700;font-size:15px;line-height:1.15;margin-right:auto}
+.brand img{height:36px;width:auto}.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.3px}
+nav{display:flex;gap:22px;order:1}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:14px}nav a:hover{color:var(--txt)}
+.flag{order:2;display:block;background:none;border:1px solid var(--border);border-radius:6px;padding:6px 7px;cursor:pointer;line-height:0}
+.flag svg{width:20px;height:14px;border-radius:2px}.flag span{line-height:0}
+.nav-cta{order:3;background:var(--cta);color:#000;font-weight:700;font-size:14px;text-decoration:none;border-radius:8px;padding:8px 18px}
+.nav-cta:hover{background:var(--cta-hover)}
+.burger{display:none;order:4;background:none;border:1px solid var(--border);border-radius:6px;color:var(--txt);font-size:20px;line-height:1;padding:6px 10px;cursor:pointer}
+@media(max-width:1120px){.burger{display:block}nav{display:none;order:5;width:100%;flex-direction:column;gap:2px;padding-bottom:12px}nav.open{display:flex}nav a{padding:8px 0;font-size:15px}}
+@media(max-width:640px){.bar{gap:10px;padding:10px 16px}.brand small,.brand .name{display:none}.nav-cta{padding:7px 12px;font-size:13px}}
+
+/* Hero */
+.hero{background:linear-gradient(rgba(8,11,20,.82),rgba(8,11,20,.9)),url(img/hero-office.jpg) center 35%/cover,var(--bg);padding:88px 0 80px;text-align:center}
+.hero.uc{background-image:linear-gradient(rgba(8,11,20,.8),rgba(8,11,20,.9)),url(img/hero-claude-zoho.jpg);background-position:center}
+.hero .tag,.hero .k{display:inline-block;background:rgba(99,102,241,.14);border:1px solid rgba(99,102,241,.35);border-radius:999px;padding:6px 16px;color:var(--accent-lt);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,5.6vw,68px);font-weight:900;line-height:1.08;letter-spacing:-.03em;margin:22px auto 20px;max-width:920px;text-wrap:balance}
+.hero h1 .line2{display:block;background:linear-gradient(90deg,var(--accent-lt),var(--cta));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{max-width:660px;margin:0 auto 28px;color:var(--muted);font-size:18px}
+.hero .btn{margin:6px 5px}
+
+/* Shared blocks */
+.tag{color:var(--accent);font-weight:700;font-size:12.5px;letter-spacing:2px;text-transform:uppercase}
+.btn{display:inline-block;background:var(--cta);color:#000;font-weight:800;text-decoration:none;padding:13px 26px;border-radius:10px;margin:10px 10px 0 0;transition:transform .2s,background .2s}
+.btn:hover{background:var(--cta-hover);transform:translateY(-2px)}
+.btn.alt{background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--txt);font-weight:600}
+.btn.alt:hover{background:var(--border)}
+section{padding:72px 0}section.white{background:var(--bg-card)}
+h1,h2,h3{text-wrap:balance}
+h1{line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.5vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:8px 0 28px}
+h3{margin:0 0 8px;font-size:18px;line-height:1.35}
+section>.w>.tag,section>.w>h2{display:block;text-align:center}
+.grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.grid>.card{flex:0 1 calc((100% - 40px)/3);min-width:min(290px,100%)}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;transition:transform .25s,border-color .25s}
+section.white .card{background:var(--bg-card2)}
+.grid>.card:hover{transform:translateY(-4px);border-color:rgba(99,102,241,.45)}
 .card .cover{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:16px}
-.card p{color:var(--muted);margin:0 0 10px}.card a{font-weight:700;text-decoration:none}
+.card p{color:var(--muted);margin:0 0 12px}.card a{font-weight:700;text-decoration:none}
+.card .date{font-size:12.5px;margin-bottom:6px}
 .story{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center}
-.big{font-size:76px;font-weight:800;color:var(--indigo);line-height:1;text-align:center}
-.stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:36px}.stats b{display:block;font-size:30px;color:var(--amber)}
-.dark{background:var(--navy);color:#fff}.dark p{color:#d5d9ea}
-article{max-width:780px}article h2{font-size:25px;margin-top:38px;margin-bottom:12px}
-.note{background:#fff7e6;border-left:4px solid var(--amber);padding:14px 18px;border-radius:8px;font-size:15px}
-footer{background:#070a18;color:#aab1c8;padding:34px 0;font-size:14px}footer a{color:#fff}
-@media(max-width:640px){.story{grid-template-columns:1fr}nav{margin-left:0;width:100%;padding-bottom:10px}}
-.fig{margin:0 0 28px;background:#fff;border:1px solid #e6e8f0;border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(20,26,60,.06)}.fig svg{display:block;width:100%;height:auto}.fig figcaption{color:var(--muted);font-size:14px;margin-top:12px}
+.big{font-size:76px;font-weight:900;color:var(--accent-lt);line-height:1;text-align:center}
+.clients{margin:28px 0 0;color:var(--muted);text-align:center}
+.stats{display:flex;gap:44px;flex-wrap:wrap;justify-content:center;margin-top:44px}.stats b{display:block;font-size:30px;color:var(--cta)}
+.dark{background:var(--bg-card2);text-align:center}.dark p{color:var(--muted)}
+article{max-width:780px;margin:auto}article h2{font-size:25px;margin:38px 0 12px}
+.note{background:rgba(245,158,11,.09);border-left:4px solid var(--cta);padding:14px 18px;border-radius:8px;font-size:15px}
+footer{background:#05070D;border-top:1px solid var(--border);color:var(--muted);padding:36px 0 90px;font-size:14px}footer a{color:var(--txt)}
+@media(max-width:640px){.story{grid-template-columns:1fr}section{padding:56px 0}.hero{padding:56px 0}}
+
+/* Diagrams keep a light panel: their SVG colours are written for a light background */
+.fig,.info{margin:0 0 28px;background:#fff;color:#1c2333;border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.fig svg{display:block;width:100%;height:auto}.info svg{display:block;width:100%;max-width:420px;height:auto;margin:auto}
+.fig figcaption,.info figcaption{color:#586178;font-size:14px;margin-top:12px}
+
+/* WhatsApp button */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:20;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:11px 18px 11px 14px;border-radius:50px;box-shadow:0 4px 20px rgba(37,211,102,.45);font-size:14px;font-weight:700;text-decoration:none}
+.wa-float svg{width:22px;height:22px}
+@media(max-width:640px){.wa-float{padding:13px;bottom:16px;right:16px}.wa-float span{display:none}}
+
+/* Articles (posts/) */
+.post .hero .w,.post article.w{max-width:860px}
+.post .hero h1{font-size:clamp(30px,4.6vw,52px)}
+.post .hero img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:center 40%;border-radius:var(--radius);margin-top:32px;border:1px solid var(--border)}
+.post article.w{padding-top:24px;padding-bottom:64px}
+.post article h2{font-size:28px;margin:48px 0 14px}.post article p{margin:0 0 14px}
+.post article ol,.post article ul{padding-left:22px;margin:0 0 14px}.post li{margin-bottom:6px}
+.post figure{margin:30px 0}.post figure.info{max-width:480px;margin-inline:auto}.post .shot img{display:block;width:100%;border-radius:var(--radius);border:1px solid var(--border);background:#fff}
+.post .shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.g2,.g3{display:grid;gap:14px;margin:18px 0;grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.g2 .card,.g3 .card{padding:20px}.g2 .card p,.g3 .card p{font-size:15px;margin:0}
+.tw{overflow-x:auto;margin:18px 0}.tw table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;background:var(--bg-card)}
+.tw th{background:var(--bg-card2);text-align:left}.tw th,.tw td{padding:11px 13px;border:1px solid var(--border);vertical-align:top;overflow-wrap:break-word}
+details{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0!important}
+.cta{background:var(--bg-card2);border:1px solid rgba(99,102,241,.35);border-radius:16px;padding:36px;text-align:center;margin-top:44px}.cta h2{margin-top:0!important}
+@media(max-width:700px){.g2,.g3{grid-template-columns:1fr}.tw th,.tw td{padding:8px;font-size:13px}.cta{padding:24px 18px}}

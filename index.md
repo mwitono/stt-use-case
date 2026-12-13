@@ -83,12 +83,21 @@ Absensi, cuti dan penggajian dalam satu alur. [Selengkapnya →](use-cases/hr-pa
 
 Pindah bertahap dari server sendiri dengan rencana cutover dan pemulihan. [Selengkapnya →](use-cases/migrasi-cloud.html)
 
-## Artikel
+Artikel
 
-- 4 Desember 2026
-[Zoho CRM untuk tim Sales](posts/2026-12-04-zoho-crm-tim-sales/index.html)  ·  [English](posts/2026-12-04-zoho-crm-tim-sales/en.html)
-- 4 Desember 2026
-[AI agent untuk trading & FMCG](posts/2026-12-04-ai-agent-trading-fmcg/index.html)  ·  [English](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
+## Artikel terbaru
+
+4 Desember 2026
+
+### Zoho CRM untuk tim Sales
+
+Cara memakai Zoho CRM untuk pipeline, follow-up dan laporan sales di perusahaan trading dan FMCG. [Selengkapnya →](posts/2026-12-04-zoho-crm-tim-sales/index.html)
+
+4 Desember 2026
+
+### AI agent untuk trading & FMCG
+
+5 cara menerapkan AI agent di perusahaan trading dan FMCG. Panduan untuk direktur dan manajer IT. [Selengkapnya →](posts/2026-12-04-ai-agent-trading-fmcg/index.html)
 
 Produk kami
 
@@ -113,4 +122,4 @@ Konsultasi awal gratis. Kami petakan sistem yang Anda pakai dan celah integrasin
 PT Solusindo Total Teknikatama · Zoho Authorized Partner
 The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
 
-[Tentang Kami](about.html)  ·  [Kontak](contact.html)  ·  [Kebijakan Privasi](privacy.html)  ·  [Syarat Penggunaan](terms.html)
+[Tentang Kami](about.html)  ·  [Kontak](contact.html)  ·  [Kebijakan Privasi](privacy.html)  ·  [Syarat Penggunaan](terms.html)   [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)

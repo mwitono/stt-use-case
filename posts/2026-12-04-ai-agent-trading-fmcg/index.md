@@ -1,3 +1,9 @@
+Untuk Direktur & Manajer IT · Trading & FMCG
+
+# AI agent untuk trading dan FMCG: 5 cara mempercepat sales, layanan, dan laporan
+
+AI agent membaca data dari sistem Anda, menyusun laporan, menyiapkan balasan, dan meneruskan ke manusia saat perlu. [Lihat solusinya](#solusi)
+
 ## Apakah ini terjadi di perusahaan Anda?
 
 Order dan follow-up tercecer di chat, komplain outlet atau pelanggan terlewat, stok dan piutang direkap manual.
@@ -74,4 +80,7 @@ marketing@sttindo.com
 
 Syarat dan ketentuan berlaku. Pilihan aplikasi, jumlah pengguna, dan masa pakai dikonfirmasi saat konsultasi.
 
-PT Solusindo Total Teknikatama · Zoho Authorized Partner · The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[Tentang Kami](../../about.html?lang=id)  ·  [Kontak](../../contact.html?lang=id)  ·  [Kebijakan Privasi](../../privacy.html?lang=id)  ·  [Syarat Penggunaan](../../terms.html?lang=id)  [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)

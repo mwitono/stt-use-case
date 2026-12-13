@@ -1,3 +1,9 @@
+For Directors & IT Managers · Trading & FMCG
+
+# AI agents for trading and FMCG: 5 ways to speed up sales, service and reporting
+
+An AI agent reads data from your systems, prepares reports, drafts replies and hands over to a person when needed. [See the solutions](#solusi)
+
 ## Does this sound familiar?
 
 Orders and follow-ups get lost in chat, outlet or customer complaints slip through, and stock and receivables are compiled by hand.
@@ -74,4 +80,7 @@ marketing@sttindo.com
 
 Terms and conditions apply. Apps, number of users and access period are confirmed during the consultation.
 
-PT Solusindo Total Teknikatama · Zoho Authorized Partner · The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[About](../../about.html?lang=en)  ·  [Contact](../../contact.html?lang=en)  ·  [Privacy Policy](../../privacy.html?lang=en)  ·  [Terms of Use](../../terms.html?lang=en)  [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)

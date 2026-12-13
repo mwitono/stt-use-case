@@ -1,3 +1,9 @@
+Untuk Direktur & Manajer IT · Trading & FMCG
+
+# Zoho CRM untuk tingkatkan kinerja tim Sales
+
+Satu tempat untuk lead, follow-up, penawaran dan pipeline, sehingga manajemen bisa melihat posisi penjualan tanpa menunggu rekap. [Lihat solusinya](#solusi)
+
 ## Apakah ini terjadi di tim sales Anda?
 
 - Pipeline tidak bisa dipantau saat itu juga
@@ -65,4 +71,7 @@ Ceritakan proses penjualan Anda. Kami bantu memetakan bagian yang bisa dirapikan
 
 marketing@sttindo.com
 
-PT Solusindo Total Teknikatama · Zoho Authorized Partner · The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[Tentang Kami](../../about.html?lang=id)  ·  [Kontak](../../contact.html?lang=id)  ·  [Kebijakan Privasi](../../privacy.html?lang=id)  ·  [Syarat Penggunaan](../../terms.html?lang=id)  [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)

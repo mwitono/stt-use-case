@@ -1,3 +1,9 @@
+For Directors & IT Managers · Trading & FMCG
+
+# Zoho CRM to improve your sales team's performance
+
+One place for leads, follow-ups, quotations and pipeline, so management can see where sales stand without waiting for a manual recap. [See how it works](#solusi)
+
 ## Does this happen in your sales team?
 
 - The pipeline cannot be monitored in real time
@@ -65,4 +71,7 @@ Tell us how you sell. We will help map what Zoho CRM can tidy up. [Book a free c
 
 marketing@sttindo.com
 
-PT Solusindo Total Teknikatama · Zoho Authorized Partner · The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310
+PT Solusindo Total Teknikatama · Zoho Authorized Partner
+The City Tower Level 12, Jl. MH Thamrin No. 81, Jakarta 10310 ·  [+62 21 294 91975](tel:+622129491975)  ·  [marketing@sttindo.com](mailto:marketing@sttindo.com)
+
+[About](../../about.html?lang=en)  ·  [Contact](../../contact.html?lang=en)  ·  [Privacy Policy](../../privacy.html?lang=en)  ·  [Terms of Use](../../terms.html?lang=en)  [Chat WhatsApp](https://wa.me/6287815055127?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Solusindo.%20Bisa%20bantu%20saya%3F)
