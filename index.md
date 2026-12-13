@@ -55,7 +55,7 @@ Use case
 
 ## Masalah yang bisa kami bantu
 
-### Claude untuk Zoho CRM dan Zoho Desk
+### Claude AI untuk Zoho CRM dan Zoho Desk
 
 Ringkasan tiket dan draf balasan dari data CRM, disetujui agen. [Selengkapnya →](use-cases/claude-zoho-desk-crm.html)
 

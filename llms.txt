@@ -11,7 +11,7 @@ Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; Engli
 - [Privacy Policy](https://striking-yellow-snake-06.hostingersite.com/privacy.md): How PT Solusindo Total Teknikatama handles personal data on this website.
 - [Taspen Life](https://striking-yellow-snake-06.hostingersite.com/stories/taspen-life.md): STT deployed Zoho Desk, chatbot integration and automation for Taspen Life.
 - [Terms of Use](https://striking-yellow-snake-06.hostingersite.com/terms.md): Terms for using the PT Solusindo Total Teknikatama website.
-- [Claude with Zoho CRM and Zoho Desk](https://striking-yellow-snake-06.hostingersite.com/use-cases/claude-zoho-desk-crm.md): How Claude summarises tickets, pulls account context from Zoho CRM and drafts replies in Zoho Desk, so agents resolve customer complaints and requests faster.
+- [Claude AI with Zoho CRM and Zoho Desk](https://striking-yellow-snake-06.hostingersite.com/use-cases/claude-zoho-desk-crm.md): How Claude AI summarises tickets, pulls account context from Zoho CRM and drafts replies in Zoho Desk, so agents resolve customer complaints and requests faster.
 - [HR and payroll](https://striking-yellow-snake-06.hostingersite.com/use-cases/hr-payroll.md): Attendance, leave and payroll in one flow.
 - [Financial reporting from Zoho Books](https://striking-yellow-snake-06.hostingersite.com/use-cases/laporan-keuangan.md): Receivables, invoice aging and VAT dashboards without spreadsheet exports.
 - [Omnichannel customer service](https://striking-yellow-snake-06.hostingersite.com/use-cases/layanan-pelanggan.md): One ticket queue for every channel, with a chatbot for routine questions.

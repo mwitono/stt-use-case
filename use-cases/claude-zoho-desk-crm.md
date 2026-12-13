@@ -1,8 +1,8 @@
-Use case · Zoho Desk · Zoho CRM · Claude
+Use case · Zoho Desk · Zoho CRM · Claude AI
 
 # Keluhan pelanggan selesai lebih cepat, tetap ditangani manusia
 
-Claude membaca tiket di Zoho Desk, melengkapinya dengan riwayat akun dan deal dari Zoho CRM, lalu menyiapkan ringkasan dan draf balasan. Agen Anda yang memutuskan dan mengirim.  [Konsultasi gratis](#kontak)  [Ikuti satu keluhan](#alur)
+Claude AI membaca tiket di Zoho Desk, melengkapinya dengan riwayat akun dan deal dari Zoho CRM, lalu menyiapkan ringkasan dan draf balasan. Agen Anda yang memutuskan dan mengirim.  [Konsultasi gratis](#kontak)  [Ikuti satu keluhan](#alur)
 
 Skenario solusi, bukan cerita klien. Nama dan situasi pada contoh bersifat fiktif. Cakupan akhir ditentukan setelah discovery.
 
@@ -16,7 +16,7 @@ Skenario solusi, bukan cerita klien. Nama dan situasi pada contoh bersifat fikti
 ## Pendekatan STT
 
 - Zoho Desk tetap menjadi pusat tiket dan Zoho CRM sumber data pelanggan
-- Claude menyiapkan ringkasan dan draf, agen yang menyetujui
+- Claude AI menyiapkan ringkasan dan draf, agen yang menyetujui
 - Dua pola integrasi: agen bertanya langsung, atau tiket baru memicu otomatisasi
 
 STT sudah menjalankan Zoho Desk, integrasi chatbot, dan otomasi untuk klien asuransi. Lihat  [cerita Taspen Life](../stories/taspen-life.html) .
@@ -25,17 +25,17 @@ Satu keluhan, dari masuk sampai selesai
 
 ## Ikuti satu tiket di meja agen
 
-Contoh: Bu Rina dari PT Maju Bersama (fiktif) menulis bahwa pesanan yang seharusnya tiba Senin belum ada kabar, dan bahannya untuk produksi minggu depan.Tiket masuk ke Zoho Desk, Claude menarik konteks dari Zoho CRM dan menyusun draf, agen menyetujui, lalu hasilnya dicatat kembali di CRM.
+Contoh: Bu Rina dari PT Maju Bersama (fiktif) menulis bahwa pesanan yang seharusnya tiba Senin belum ada kabar, dan bahannya untuk produksi minggu depan.Tiket masuk ke Zoho Desk, Claude AI menarik konteks dari Zoho CRM dan menyusun draf, agen menyetujui, lalu hasilnya dicatat kembali di CRM.
 
 01
 
 ### Tiket terbentuk di Zoho Desk
 
-Email atau pesan pelanggan menjadi tiket, masuk antrean dukungan dan memicu Claude.
+Email atau pesan pelanggan menjadi tiket, masuk antrean dukungan dan memicu Claude AI.
 
 02
 
-### Claude menarik konteks dari Zoho CRM
+### Claude AI menarik konteks dari Zoho CRM
 
 Akun, kontak, deal yang berjalan, dan tiket sebelumnya dikumpulkan dalam satu ringkasan.
 
@@ -43,7 +43,7 @@ Akun, kontak, deal yang berjalan, dan tiket sebelumnya dikumpulkan dalam satu ri
 
 ### Klasifikasi dan ringkasan
 
-Claude mengusulkan kategori, sentimen, dan prioritas, misalnya karena pelanggan menyebut tenggat produksi dan punya deal aktif.
+Claude AI mengusulkan kategori, sentimen, dan prioritas, misalnya karena pelanggan menyebut tenggat produksi dan punya deal aktif.
 
 04
 
@@ -69,51 +69,51 @@ Skenario layanan
 
 ### Keluhan pengiriman atau layanan
 
-Claude merangkum kronologi dari tiket dan catatan akun, menandai tenggat yang disebut pelanggan, dan menyusun draf permintaan maaf beserta langkah berikutnya.
+Claude AI merangkum kronologi dari tiket dan catatan akun, menandai tenggat yang disebut pelanggan, dan menyusun draf permintaan maaf beserta langkah berikutnya.
 
 ### Permintaan penawaran
 
-Claude mengenali peluang sales, menarik riwayat pembelian dan deal terbuka, lalu menyiapkan ringkasan untuk account manager.
+Claude AI mengenali peluang sales, menarik riwayat pembelian dan deal terbuka, lalu menyiapkan ringkasan untuk account manager.
 
 ### Pertanyaan produk dan cara pakai
 
-Claude mencari artikel Knowledge Base yang relevan, menyusun jawaban singkat dengan rujukan, dan menandai artikel yang sudah usang.
+Claude AI mencari artikel Knowledge Base yang relevan, menyusun jawaban singkat dengan rujukan, dan menandai artikel yang sudah usang.
 
 ### Eskalasi pelanggan penting
 
-Claude menghitung status overdue dalam WIB, menyusun ringkasan satu paragraf untuk supervisor, dan merekomendasikan siapa yang menangani.
+Claude AI menghitung status overdue dalam WIB, menyusun ringkasan satu paragraf untuk supervisor, dan merekomendasikan siapa yang menangani.
 
 ### Permintaan perubahan data
 
-Claude mengekstrak perubahan yang diminta, membandingkannya dengan data di CRM, dan menyiapkan usulan update untuk disetujui agen.
+Claude AI mengekstrak perubahan yang diminta, membandingkannya dengan data di CRM, dan menyiapkan usulan update untuk disetujui agen.
 
 ### Laporan untuk supervisor
 
-Claude membaca tiket terbuka, mengelompokkannya menurut tema keluhan, dan menunjukkan tiket yang melewati SLA beserta pelanggannya.
+Claude AI membaca tiket terbuka, mengelompokkannya menurut tema keluhan, dan menunjukkan tiket yang melewati SLA beserta pelanggannya.
 
 Arsitektur
 
-## Dua cara menghubungkan Claude ke Zoho
+## Dua cara menghubungkan Claude AI ke Zoho
 
 Keduanya berjalan di sisi agen atau layanan Anda. Zoho Desk dan Zoho CRM tetap menjadi sumber data utama.Pola A dijalankan agen lewat Zoho MCP. Pola B dipicu webhook Zoho Desk ke layanan Anda. Keduanya berujung pada persetujuan agen.
 
 A
 
-### Pola A: agen bertanya, Claude menjawab
+### Pola A: agen bertanya, Claude AI menjawab
 
-Agen CS memakai Claude yang terhubung ke Zoho lewat Zoho MCP dengan OAuth per pengguna. Cocok untuk ringkasan, riset pelanggan, dan laporan.
+Agen CS memakai Claude AI yang terhubung ke Zoho lewat Zoho MCP dengan OAuth per pengguna. Cocok untuk ringkasan, riset pelanggan, dan laporan.
 
 B
 
-### Pola B: tiket baru memicu Claude
+### Pola B: tiket baru memicu Claude AI
 
 Webhook Zoho Desk memanggil layanan Anda, lalu Claude API, dan hasilnya ditulis balik sebagai komentar privat atau draf. Cocok untuk triase dan draf otomatis.
 
-Soal lokasi data: Zoho tidak memiliki data center di Indonesia, dan Claude API memproses permintaan di luar negeri. Bila klien Anda terikat aturan residensi data, STT menyiapkan varian dengan CRM dan helpdesk di Indonesia serta masking data pribadi sebelum ke Claude. Cek aturan sektor Anda sebelum memilih.
+Soal lokasi data: Zoho tidak memiliki data center di Indonesia, dan Claude API memproses permintaan di luar negeri. Bila klien Anda terikat aturan residensi data, STT menyiapkan varian dengan CRM dan helpdesk di Indonesia serta masking data pribadi sebelum ke Claude AI. Cek aturan sektor Anda sebelum memilih.
 
 Pengaman
 
-## Claude menyiapkan, manusia memutuskan
+## Claude AI menyiapkan, manusia memutuskan
 
 ### Persetujuan sebelum kirim
 
@@ -129,7 +129,7 @@ Setiap draf menyebut tiket, artikel KB, atau catatan CRM yang dipakai, sehingga 
 
 ### Data pribadi dijaga
 
-Nama, telepon, dan email dapat diganti token sebelum dikirim ke Claude, lalu dipulihkan di sisi Anda.
+Nama, telepon, dan email dapat diganti token sebelum dikirim ke Claude AI, lalu dipulihkan di sisi Anda.
 
 ### Jejak audit
 

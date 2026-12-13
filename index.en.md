@@ -55,7 +55,7 @@ Use case
 
 ## Problems we can help solve
 
-### Claude for Zoho CRM and Zoho Desk
+### Claude AI for Zoho CRM and Zoho Desk
 
 Ticket summaries and draft replies from CRM data, approved by the agent. [Read more →](use-cases/claude-zoho-desk-crm.html)
 
