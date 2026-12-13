@@ -55,6 +55,10 @@ Use case
 
 ## Masalah yang bisa kami bantu
 
+### Claude untuk Zoho CRM dan Zoho Desk
+
+Ringkasan tiket dan draf balasan dari data CRM, disetujui agen. [Selengkapnya →](use-cases/claude-zoho-desk-crm.html)
+
 ### Zoho CRM untuk tim Sales
 
 Satu pipeline untuk lead, follow-up dan penawaran. [Selengkapnya →](posts/2026-12-04-zoho-crm-tim-sales/index.html)

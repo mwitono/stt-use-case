@@ -55,6 +55,10 @@ Use case
 
 ## Problems we can help solve
 
+### Claude for Zoho CRM and Zoho Desk
+
+Ticket summaries and draft replies from CRM data, approved by the agent. [Read more →](use-cases/claude-zoho-desk-crm.html)
+
 ### Zoho CRM for sales teams
 
 One pipeline for leads, follow-ups and quotes. [Read more →](posts/2026-12-04-zoho-crm-tim-sales/index.html)
