@@ -7,7 +7,7 @@
     "name": "stt-solusindo",
     "version": "1.0.0"
   },
-  "endpoint": "https://striking-yellow-snake-06.hostingersite.com/mcp",
+  "endpoint": "https://use-case.solusindotama.com/mcp",
   "transport": {
     "type": "streamable-http",
     "endpoint": "/mcp"

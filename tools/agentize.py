@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Change this (or set SITE_URL) when the site moves to another domain
-BASE = os.environ.get("SITE_URL", "https://striking-yellow-snake-06.hostingersite.com/")
+BASE = os.environ.get("SITE_URL", "https://use-case.solusindotama.com/")
 DATA = json.load(open(os.path.join(ROOT, "agent-data.json"), encoding="utf-8"))
 DESC = DATA["about"]
 SERVICES = [(s["name"], s["description"]) for s in DATA["services"]]

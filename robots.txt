@@ -2,4 +2,4 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-Sitemap: https://striking-yellow-snake-06.hostingersite.com/sitemap.xml
+Sitemap: https://use-case.solusindotama.com/sitemap.xml
