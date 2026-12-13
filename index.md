@@ -2,7 +2,7 @@ Zoho Authorized Partner · System Integrator · Sejak 2000
 
 # Satukan sistem Anda. Percepat keputusan.
 
-STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cloud dan omnichannel dalam satu operasi yang terhubung.  [Konsultasi gratis](#kontak)  [Lihat cerita sukses](#cerita)
+STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cloud dan omnichannel dalam satu operasi yang terhubung.  [Konsultasi gratis](#kontak)  [Lihat cerita sukses](#cerita)  [Lihat use case](#usecase)
 
 2000Berdiri sejak
 
