@@ -46,7 +46,7 @@ Cerita sukses
 
 ### PT Asuransi Jiwa Taspen (Taspen Life)
 
-Zoho Desk, integrasi chatbot dan otomasi meningkatkan efisiensi SLA layanan. [Selengkapnya →](stories/taspen-life.html)
+Zoho Desk, integrasi chatbot dan otomasi meningkatkan efisiensi SLA layanan. [Selengkapnya →](https://solusindotama.com/case-studies/taspen-life-zoho-desk-omnichannel/)
 
 Klien kami antara lain: Standard Chartered · Citibank · BTN · BTPN · Resona · Taspen · Heinz · Nike · Shafira
 

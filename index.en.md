@@ -46,7 +46,7 @@ Success stories
 
 ### PT Asuransi Jiwa Taspen (Taspen Life)
 
-Zoho Desk, chatbot integration and automation improved service SLA efficiency. [Read more →](stories/taspen-life.html)
+Zoho Desk, chatbot integration and automation improved service SLA efficiency. [Read more →](https://solusindotama.com/case-studies/taspen-life-zoho-desk-omnichannel/)
 
 Our clients include: Standard Chartered · Citibank · BTN · BTPN · Resona · Taspen · Heinz · Nike · Shafira
 
