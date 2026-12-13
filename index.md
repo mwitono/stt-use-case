@@ -6,10 +6,9 @@ STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cl
 
 2000Berdiri sejak
 
-50+Proyek diselesaikan
+600+Proyek diselesaikan
 
-4Kemitraan teknologi
-Zoho · Google Cloud · 3CX · Mekari
+8Kemitraan teknologi
 
 Layanan
 

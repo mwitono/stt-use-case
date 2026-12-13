@@ -6,10 +6,9 @@ STT helps mid-size and large Indonesian companies bring Zoho, ERP, cloud and omn
 
 2000Established
 
-50+Projects delivered
+600+Projects delivered
 
-4Technology partners
-Zoho · Google Cloud · 3CX · Mekari
+8Technology partners
 
 Services
 
