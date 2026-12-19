@@ -5,6 +5,10 @@ Branch `main` diterbitkan ke Hostinger.
 - `index.html`: beranda; kartu artikel ada di bagian Use Case, di bawah komentar `ARTIKEL` (terbaru di atas)
 - `posts/YYYY-MM-DD-slug/index.html`: versi Indonesia
 - `posts/YYYY-MM-DD-slug/en.html`: versi Inggris
+- `blog/<slug>/index.html`: artikel blog (ID/EN dalam satu halaman, kelas `lang-id` / `lang-en`); daftar kartu di
+  `blog/index.html`; gambar di `blog/img/`. Blog dipindahkan dari solusindotama.com/blog pada 19 Desember 2026.
+  Artikel baru: tambahkan folder, tambahkan kartunya, lalu jalankan `python3 tools/agentize.py`.
+- `.htaccess`: redirect dari URL blog lama berbasis tanggal ke URL slug
 - `stories/`, `use-cases/`: cerita sukses dan skenario solusi
 - `agent-data.json`: layanan, cerita sukses dan kontak untuk MCP dan WebMCP
 
