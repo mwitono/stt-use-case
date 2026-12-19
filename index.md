@@ -74,9 +74,9 @@ Satu pipeline untuk lead, follow-up dan penawaran. [Selengkapnya →](posts/2026
 
 Lima cara mempercepat sales, layanan dan laporan. [Selengkapnya →](posts/2026-12-04-ai-agent-trading-fmcg/index.html)
 
-### Layanan pelanggan omnichannel
+### Zoho Desk omnichannel
 
-Satu antrean tiket untuk semua kanal, dengan chatbot untuk pertanyaan rutin. [Selengkapnya →](use-cases/layanan-pelanggan.html)
+Chat, email, telepon, web dan media sosial dalam satu tiket, dengan routing dan SLA. [Selengkapnya →](posts/2026-12-19-zoho-desk-omnichannel/index.html)
 
 ### Laporan keuangan dari Zoho Books
 

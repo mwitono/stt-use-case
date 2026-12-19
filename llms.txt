@@ -14,7 +14,6 @@ Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; Engli
 - [Claude AI with Zoho CRM and Zoho Desk](https://use-case.solusindotama.com/use-cases/claude-zoho-desk-crm.md): How Claude AI summarises tickets, pulls account context from Zoho CRM and drafts replies in Zoho Desk, so agents resolve customer complaints and requests faster.
 - [HR and payroll](https://use-case.solusindotama.com/use-cases/hr-payroll.md): Attendance, leave and payroll in one flow.
 - [Financial reporting from Zoho Books](https://use-case.solusindotama.com/use-cases/laporan-keuangan.md): Receivables, invoice aging and VAT dashboards without spreadsheet exports.
-- [Omnichannel customer service](https://use-case.solusindotama.com/use-cases/layanan-pelanggan.md): One ticket queue for every channel, with a chatbot for routine questions.
 - [Cloud migration](https://use-case.solusindotama.com/use-cases/migrasi-cloud.md): A phased move off your own servers, with cutover and recovery plans.
 
 ## Articles
@@ -24,6 +23,8 @@ Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; Engli
 - [Zoho CRM untuk Tingkatkan Kinerja Tim Sales](https://use-case.solusindotama.com/posts/2026-12-04-zoho-crm-tim-sales/index.md): Cara memakai Zoho CRM untuk pipeline, follow-up dan laporan sales di perusahaan trading dan FMCG.
 - [Card and bank details in support tickets: masking and redaction in Zoho Desk](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-masking-redaction/en.md): How trading and FMCG support teams can hide sensitive data in Zoho Desk tickets without deleting conversation history, using the new masking and redaction features.
 - [Data kartu dan rekening nasabah di tiket support: masking dan redaksi di Zoho Desk](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-masking-redaction/index.md): Cara tim support perusahaan trading dan FMCG menyembunyikan data sensitif di tiket Zoho Desk tanpa menghapus riwayat percakapan, memakai fitur masking dan redaksi terbaru.
+- [Zoho Desk omnichannel: one ticket and one history across every customer channel](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-omnichannel/en.md): Zoho Desk omnichannel use case for trading and FMCG: chat, email, phone, web and social enquiries land in one ticket queue with routing and SLAs.
+- [Zoho Desk omnichannel: satu tiket dan satu riwayat untuk semua kanal pelanggan](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-omnichannel/index.md): Use case Zoho Desk omnichannel untuk trading dan FMCG: pertanyaan dari chat, email, telepon, web, dan media sosial masuk ke satu antrean tiket dengan routing dan SLA.
 - [Zia AI agents for L1 ticket triage: save support time without losing control](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-zia-agents-l1-triage/en.md): Zoho Desk use case: build Zia AI agents to classify, prioritize and reply to L1 tickets with guardrails and per-department permissions.
 - [Agen AI Zia untuk triase tiket L1: hemat waktu tim support tanpa kehilangan kendali](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-zia-agents-l1-triage/index.md): Use case Zoho Desk: membangun agen AI Zia untuk mengklasifikasi, memprioritaskan, dan membalas tiket L1 dengan guardrails dan izin per departemen.
 

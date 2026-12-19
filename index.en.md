@@ -74,9 +74,9 @@ One pipeline for leads, follow-ups and quotes. [Read more →](posts/2026-12-04-
 
 Five ways to speed up sales, service and reporting. [Read more →](posts/2026-12-04-ai-agent-trading-fmcg/en.html)
 
-### Omnichannel customer service
+### Zoho Desk omnichannel
 
-One ticket queue for every channel, with a chatbot for routine questions. [Read more →](use-cases/layanan-pelanggan.html)
+Chat, email, phone, web and social in one ticket, with routing and SLAs. [Read more →](posts/2026-12-19-zoho-desk-omnichannel/en.html)
 
 ### Financial reporting from Zoho Books
 
