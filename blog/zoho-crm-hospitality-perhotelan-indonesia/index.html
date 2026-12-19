@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Hotel Indonesia sudah punya booking engine — tapi data dari OTA, WhatsApp, dan deal korporat tetap terpisah. Zoho CRM menyatukannya menjadi satu lapisan sales yang terukur." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://solusindo.stt.co.id/blog/zoho-crm-hospitality-perhotelan-indonesia/" />
+  <meta property="og:title" content="Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia" />
+  <meta property="og:description" content="Hotel Indonesia sudah punya booking engine — tapi data dari OTA, WhatsApp, dan deal korporat tetap terpisah. Zoho CRM menyatukannya menjadi satu lapisan sales yang terukur." />
+  <meta property="og:image" content="/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia" />
+  <meta name="twitter:description" content="Hotel Indonesia sudah punya booking engine — tapi data dari OTA, WhatsApp, dan deal korporat tetap terpisah. Zoho CRM menyatukannya menjadi satu lapisan sales yang terukur." />
+  <meta name="twitter:image" content="/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://solusindo.stt.co.id/blog/zoho-crm-hospitality-perhotelan-indonesia/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia",
+    "description": "Hotel Indonesia sudah punya booking engine — tapi data dari OTA, WhatsApp, dan deal korporat tetap terpisah. Zoho CRM menyatukannya menjadi satu lapisan sales yang terukur.",
+    "image": "/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Muljo Witono",
+      "jobTitle": "CEO",
+      "url": "https://solusindo.stt.co.id/about/muljo-witono/",
+      "worksFor": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"}
+    },
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-07-21",
+    "dateModified": "2026-07-21",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindo.stt.co.id/blog/zoho-crm-hospitality-perhotelan-indonesia/"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindo.stt.co.id/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindo.stt.co.id/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia", "item": "https://solusindo.stt.co.id/blog/zoho-crm-hospitality-perhotelan-indonesia/"}
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #6366F1; --accent-lt: #818CF8; --accent-glow: rgba(99,102,241,0.12);
+      --cta: #F59E0B; --cta-hover: #D97706;
+      --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px;
+      --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.8; overflow-x: hidden; }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--cta-hover); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    .article-wrapper { position: relative; }
+    .article-wrapper::before {
+      content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .article-container { max-width: 960px; margin: 0 auto; padding: 120px 5% 60px; position: relative; }
+    .article-meta { font-size: .8rem; color: var(--txt-muted); margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-meta .tag {
+      font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--accent-glow); color: var(--accent-lt);
+      border-radius: 999px; padding: .25rem .7rem;
+    }
+    .article-container h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 2rem; }
+    .hero-frame { position: relative; margin-bottom: 2.5rem; padding: 10px; }
+    .hero-frame::before, .hero-frame::after { content: ''; position: absolute; width: 18px; height: 18px; border: 2px solid var(--accent-lt); pointer-events: none; }
+    .hero-frame::before { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .hero-frame::after { bottom: 0; right: 0; border-left: none; border-top: none; }
+    .article-hero { width: 100%; border-radius: var(--radius); margin-bottom: 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5); aspect-ratio: 21/9; object-fit: cover; }
+    .article-container h2 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; margin: 2.5rem 0 1rem; letter-spacing: -.005em; }
+    .article-container h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .75rem; }
+    .article-container p { color: #CBD5E1; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.85; }
+    .article-container ul, .article-container ol { color: #CBD5E1; font-size: 1.05rem; margin: 0 0 1.5rem 1.5rem; line-height: 1.8; }
+    .article-container li { margin-bottom: .5rem; }
+    .article-container strong { color: var(--txt); }
+    .article-container a { color: var(--accent-lt); }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.2); border-left: 3px solid var(--accent);
+      border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 1.75rem 0;
+    }
+    .highlight-box p:last-child { margin-bottom: 0; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin: 2rem 0;
+    }
+    .stat-card { background: var(--bg-card); padding: 1.5rem 1rem; text-align: center; }
+    .stat-card .stat-num { display: block; font-size: 2.25rem; font-weight: 900; color: var(--cta); letter-spacing: -1.5px; line-height: 1; }
+    .stat-card .stat-label { display: block; font-size: .78rem; color: var(--txt-muted); margin-top: .5rem; line-height: 1.4; }
+    .diagram-wrap { margin: 2rem 0; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; text-align: center; }
+    .diagram-wrap h3 { font-family: var(--font-mono); font-size: .78rem; font-weight: 600; color: var(--txt-muted); margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: .08em; }
+    .diagram-wrap svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .card-item { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.5rem; transition: transform .2s; }
+    .card-item:hover { transform: translateY(-3px); }
+    .card-item.cta   { border-top-color: var(--cta); }
+    .card-item.green { border-top-color: #10B981; }
+    .card-item.red   { border-top-color: #E8272E; }
+    .card-item .card-icon { width: 38px; height: 38px; margin-bottom: .75rem; color: var(--accent-lt); }
+    .card-item .card-icon svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .card-item h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .65rem; color: var(--txt); }
+    .card-item p  { font-size: .925rem; color: #94A3B8; margin-bottom: 0; line-height: 1.7; }
+    .card-item .big-num { display: block; font-size: 2.25rem; font-weight: 900; letter-spacing: -1.5px; line-height: 1; margin-bottom: .5rem; }
+    .article-container table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: .9rem; overflow-x: auto; display: block; }
+    .article-container thead th { background: var(--bg-card2); color: var(--txt); font-weight: 700; padding: .875rem 1rem; text-align: left; border-bottom: 2px solid var(--accent); white-space: nowrap; }
+    .article-container tbody td { padding: .75rem 1rem; border-bottom: 1px solid var(--border); color: #CBD5E1; vertical-align: top; }
+    .article-container tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+    .badge { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: .22rem .7rem; white-space: nowrap; }
+    .badge-green { background: rgba(16,185,129,.15); color: #34D399; border: 1px solid rgba(16,185,129,.25); }
+    .badge-amber { background: rgba(245,158,11,.15); color: #F59E0B; border: 1px solid rgba(245,158,11,.25); }
+    .badge-red   { background: rgba(239,68,68,.15);  color: #F87171; border: 1px solid rgba(239,68,68,.25); }
+    .roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .roadmap-phase { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .phase-label { font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--cta); margin-bottom: .5rem; }
+    blockquote.pull-quote { margin: 2.25rem 0; padding-left: 1.25rem; border-left: 3px solid var(--accent-lt); }
+    blockquote.pull-quote p { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.15rem, 2.2vw, 1.5rem); line-height: 1.5; color: var(--txt); margin-bottom: .4rem; }
+    blockquote.pull-quote p:last-child { margin-bottom: 0; }
+    .roadmap-phase h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .85rem; color: var(--txt); }
+    .roadmap-phase ul { list-style: none; margin: 0; padding: 0; }
+    .roadmap-phase li { font-size: .875rem; color: var(--txt-muted); padding: .35rem 0; border-bottom: 1px dashed var(--border); display: flex; gap: .5rem; align-items: flex-start; line-height: 1.5; }
+    .roadmap-phase li::before { content: '→'; color: var(--cta); flex-shrink: 0; font-weight: 700; }
+    .roadmap-phase li:last-child { border-bottom: none; }
+    .author-box { display: flex; gap: 1.25rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin: 2.5rem 0; align-items: flex-start; }
+    .author-avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: white; font-size: 1.35rem; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .author-name { font-weight: 700; font-size: 1rem; color: var(--txt); margin-bottom: .25rem; }
+    .author-role { font-size: .78rem; color: var(--accent-lt); margin-bottom: .6rem; }
+    .author-bio { font-size: .875rem; color: var(--txt-muted); line-height: 1.7; margin: 0; }
+    .sources-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 2rem 0; }
+    .sources-box p { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--txt-muted); margin-bottom: .75rem; }
+    .sources-box ul { list-style: none; margin: 0; padding: 0; }
+    .sources-box li { font-size: .8rem; color: var(--txt-muted); padding: .3rem 0; border-bottom: 1px solid var(--border); }
+    .sources-box li:last-child { border-bottom: none; }
+    .sources-box a { color: var(--accent-lt); }
+    .article-cta {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.3); border-radius: var(--radius);
+      padding: 2.25rem; margin: 3rem 0; text-align: center;
+    }
+    .article-cta h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: .5rem; color: var(--txt); }
+    .article-cta p { font-size: .95rem; margin-bottom: 1.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .article-cta .btn {
+      display: inline-block; background: var(--cta); color: #000; font-weight: 800;
+      padding: .8rem 1.85rem; border-radius: 10px; font-size: .9rem;
+      text-decoration: none; transition: all .2s;
+    }
+    .article-cta .btn:hover { background: var(--cta-hover); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(245,158,11,.25); }
+    .article-nav {
+      display: flex; justify-content: space-between; margin-top: 3rem;
+      padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem;
+    }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+    footer { padding: 2.5rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    /* Language toggle */
+    .lang-en { display: block; }
+    .lang-id { display: block; }
+    span.lang-en { display: inline; }
+    span.lang-id { display: inline; }
+    .lang-toggle { display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.06); border-radius: 20px; padding: 3px; }
+    .lang-btn { background: transparent; border: none; color: var(--txt-muted); padding: 4px 12px; border-radius: 16px; cursor: pointer; font-size: 11px; font-weight: 700; transition: all 0.2s; font-family: inherit; }
+    .lang-btn.active { background: var(--accent); color: white; }
+    .lang-btn:hover { color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 20px; height: 14px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(8,11,20,.97); backdrop-filter: blur(20px); padding: 1.5rem 5%; border-bottom: 1px solid var(--border); flex-direction: column; gap: 1rem; z-index: 99; }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a { color: var(--txt-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border); transition: color .2s; }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Beranda</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#services">Layanan</a></li>
+    <li><a href="/#contact">Kontak</a></li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+  <a class="nav-cta" href="/#contact">Konsultasi Gratis</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/">Beranda</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#services">Layanan</a>
+  <a href="/#contact">Kontak</a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+  <div class="lang-toggle" style="margin-top:.5rem;">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+</div>
+
+<div class="article-wrapper">
+<article class="article-container">
+  <div class="article-meta">
+    <span class="tag">Zoho</span>
+    <span>21 Juli 2026</span>
+    <span>7 menit baca</span>
+  </div>
+  <div class="hero-frame"><img src="/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg" alt="Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia" class="article-hero" loading="eager" /></div>
+  <h1 class="lang-en">Beyond the Booking Engine: How Zoho CRM Is Becoming Indonesian Hospitality's Missing Sales Layer</h1>
+  <h1 class="lang-id">Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia</h1>
+
+<h2 class="lang-en">Why This Matters Right Now</h2>
+<h2 class="lang-id">Mengapa Ini Penting Sekarang</h2>
+
+<p class="lang-en">Indonesia's hospitality sector is digitizing distribution faster than it's digitizing relationships. Guests book through more channels than ever, but the data those bookings generate rarely ends up in one place — which means sales teams chase corporate accounts from memory and marketing teams can't tell a repeat guest from a first-timer.</p>
+<p class="lang-id">Sektor perhotelan Indonesia mendigitalkan distribusi lebih cepat daripada mendigitalkan hubungan dengan tamu. Tamu memesan lewat lebih banyak kanal dari sebelumnya, tetapi data dari reservasi itu jarang berakhir di satu tempat — sehingga tim sales mengejar akun korporat hanya berdasar ingatan, dan tim marketing tidak bisa membedakan tamu berulang dari tamu baru.</p>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <span class="stat-num">59%</span>
+    <span class="stat-label lang-en">of Indonesian travelers are expected to book hotel rooms through OTA sites or apps in 2026 — the highest share among surveyed countries</span>
+    <span class="stat-label lang-id">wisatawan Indonesia diperkirakan memesan kamar hotel lewat situs/aplikasi OTA pada 2026 — proporsi tertinggi di antara negara yang disurvei</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">65%</span>
+    <span class="stat-label lang-en">of hotel reservations in Indonesia now happen through digital booking channels</span>
+    <span class="stat-label lang-id">reservasi hotel di Indonesia kini terjadi melalui kanal pemesanan digital</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">46.5%</span>
+    <span class="stat-label lang-en">increase in registered short-term accommodation businesses via Indonesia's OSS system (through May 2026 vs. prior year)</span>
+    <span class="stat-label lang-id">peningkatan bisnis akomodasi jangka pendek terdaftar melalui sistem OSS Indonesia (hingga Mei 2026 dibanding tahun sebelumnya)</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">22%</span>
+    <span class="stat-label lang-en">higher conversion rate for direct-to-consumer booking channels compared to third-party OTA aggregators</span>
+    <span class="stat-label lang-id">tingkat konversi lebih tinggi untuk kanal pemesanan langsung dibanding agregator OTA pihak ketiga</span>
+  </div>
+</div>
+
+<h2 class="lang-en">More Distribution Channels, More Competition, Same Manual Process</h2>
+<h2 class="lang-id">Lebih Banyak Kanal Distribusi, Lebih Banyak Kompetisi, Proses yang Masih Sama</h2>
+
+<p class="lang-en">Three shifts are converging on Indonesian hotels at once — more OTA dependence, more regulatory scrutiny on booking data, and more competing properties. None of them get easier by adding another spreadsheet.</p>
+<p class="lang-id">Tiga pergeseran sedang terjadi bersamaan pada hotel-hotel di Indonesia — ketergantungan OTA yang makin besar, pengawasan regulasi yang makin ketat atas data reservasi, dan makin banyak properti pesaing. Tak satu pun dari ini menjadi lebih mudah hanya dengan menambah spreadsheet lagi.</p>
+
+<div class="card-grid">
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V13a2 2 0 0 0 2 2h2M18 8.5V13a2 2 0 0 0-2 2h-2"/></svg></div>
+    <h3 class="lang-en">Direct Channels Convert Better, But Get Less Attention</h3>
+    <h3 class="lang-id">Kanal Langsung Berkonversi Lebih Baik, Tapi Kurang Diperhatikan</h3>
+    <p class="lang-en">Direct bookings convert 22% better than OTA-driven ones, yet most independent hotels still route every WhatsApp and walk-in inquiry manually instead of feeding it into a system that can nurture and follow up automatically — the same gap a CRM is built to close.</p>
+    <p class="lang-id">Reservasi langsung berkonversi 22% lebih baik dibanding yang berasal dari OTA, namun kebanyakan hotel independen masih menangani setiap pertanyaan WhatsApp dan walk-in secara manual, bukan memasukkannya ke sistem yang bisa melakukan follow-up otomatis — celah yang justru dijembatani oleh CRM.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l7 3v6c0 5-3.2 8.5-7 11-3.8-2.5-7-6-7-11V5z"/></svg></div>
+    <h3 class="lang-en">OTA Verification Reform Raises the Compliance Bar</h3>
+    <h3 class="lang-id">Reformasi Verifikasi OTA Menaikkan Standar Kepatuhan</h3>
+    <p class="lang-en">Indonesia's Ministry of Tourism now requires every OTA operating in the country to register a local business entity (NIB, KBLI code), effective May 2026. As booking data flows become more regulated, hotels need their own governed guest database — not just reliance on OTA dashboards.</p>
+    <p class="lang-id">Kementerian Pariwisata kini mewajibkan setiap OTA yang beroperasi di Indonesia mendaftarkan badan usaha lokal (NIB, kode KBLI), berlaku sejak Mei 2026. Seiring aliran data reservasi yang makin diatur, hotel memerlukan basis data tamu sendiri yang tertata — bukan hanya mengandalkan dashboard OTA.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg></div>
+    <h3 class="lang-en">46.5% More Properties Are Fighting for the Same Guests</h3>
+    <h3 class="lang-id">46,5% Lebih Banyak Properti Memperebutkan Tamu yang Sama</h3>
+    <p class="lang-en">A near-50% jump in newly registered accommodation businesses means more competition on the same OTA shelf. Properties that layer a direct-relationship engine on top of OTA distribution — rather than relying on OTA rank alone — are the ones that keep repeat and corporate guests.</p>
+    <p class="lang-id">Lonjakan hampir 50% bisnis akomodasi baru yang terdaftar berarti persaingan lebih ketat di rak OTA yang sama. Properti yang membangun lapisan hubungan langsung di atas distribusi OTA — bukan hanya mengandalkan peringkat OTA — yang berhasil mempertahankan tamu berulang dan korporat.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+    <h3 class="lang-en">Guest-Facing Automation Already Proves Out Locally</h3>
+    <h3 class="lang-id">Otomasi untuk Tamu Sudah Terbukti di Pasar Lokal</h3>
+    <p class="lang-en">Indonesian hotels piloting contactless check-in and automated concierge chatbots have already cut average lobby wait times by 28% — proof that the same automation category behind Zoho CRM and Desk has measurable, near-term payback in this market.</p>
+    <p class="lang-id">Hotel di Indonesia yang menguji check-in tanpa kontak dan chatbot concierge otomatis sudah berhasil memangkas rata-rata waktu tunggu di lobi hingga 28% — bukti bahwa kategori otomasi yang sama seperti Zoho CRM dan Desk memberi hasil nyata dalam waktu dekat di pasar ini.</p>
+  </div>
+</div>
+
+<h2 class="lang-en">From Five Channels to One Guest Record</h2>
+<h2 class="lang-id">Dari Lima Kanal Menjadi Satu Data Tamu</h2>
+
+<p class="lang-en">Most Indonesian hotels already have all the inquiry volume they need — it just arrives through five different doors that never talk to each other. Zoho CRM sits underneath the booking engine and channel manager as the layer that unifies every inquiry into one guest and one deal record.</p>
+<p class="lang-id">Kebanyakan hotel di Indonesia sebenarnya sudah memiliki volume pertanyaan tamu yang cukup — hanya saja masuk lewat lima pintu berbeda yang tidak saling terhubung. Zoho CRM berada di bawah mesin reservasi dan channel manager sebagai lapisan yang menyatukan setiap pertanyaan menjadi satu data tamu dan satu data deal.</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Unified Guest Inquiry Flow with Zoho CRM</h3>
+  <h3 class="lang-id">Alur Pertanyaan Tamu Terpadu dengan Zoho CRM</h3>
+  <svg viewBox="0 0 980 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+    <defs>
+      <marker id="arrowH" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#1A1A2E"/>
+      </marker>
+      <linearGradient id="gradBoxH" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#E8272E"/>
+        <stop offset="100%" stop-color="#F59E0B"/>
+      </linearGradient>
+    </defs>
+    <rect x="20" y="20" width="160" height="50" rx="10" fill="#1A1A2E"/>
+    <text x="100" y="42" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">OTA (Traveloka,</text>
+    <text x="100" y="58" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">Agoda, Booking.com)</text>
+    <rect x="20" y="100" width="160" height="50" rx="10" fill="#1A1A2E"/>
+    <text x="100" y="122" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">WhatsApp &amp;</text>
+    <text x="100" y="138" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">website chat</text>
+    <rect x="20" y="180" width="160" height="50" rx="10" fill="#1A1A2E"/>
+    <text x="100" y="202" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">Walk-in &amp;</text>
+    <text x="100" y="218" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">front desk</text>
+    <rect x="20" y="260" width="160" height="50" rx="10" fill="#1A1A2E"/>
+    <text x="100" y="282" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">Corporate &amp;</text>
+    <text x="100" y="298" text-anchor="middle" fill="#fff" font-size="12" font-family="Inter">MICE / group sales</text>
+    <path d="M180,45 L320,170" stroke="#1A1A2E" stroke-width="2" fill="none" marker-end="url(#arrowH)"/>
+    <path d="M180,125 L320,185" stroke="#1A1A2E" stroke-width="2" fill="none" marker-end="url(#arrowH)"/>
+    <path d="M180,205 L320,205" stroke="#1A1A2E" stroke-width="2" fill="none" marker-end="url(#arrowH)"/>
+    <path d="M180,285 L320,220" stroke="#1A1A2E" stroke-width="2" fill="none" marker-end="url(#arrowH)"/>
+    <rect x="330" y="120" width="230" height="170" rx="16" fill="url(#gradBoxH)"/>
+    <text x="445" y="160" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="Poppins">Zoho CRM Hub</text>
+    <text x="445" y="184" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">One guest record,</text>
+    <text x="445" y="200" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">one deal pipeline for</text>
+    <text x="445" y="216" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">corporate &amp; group sales</text>
+    <text x="445" y="248" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter" font-style="italic">Lead scoring &amp;</text>
+    <text x="445" y="264" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter" font-style="italic">automated follow-up</text>
+    <path d="M560,205 L680,205" stroke="#1A1A2E" stroke-width="2" fill="none" marker-end="url(#arrowH)"/>
+    <rect x="690" y="120" width="220" height="170" rx="16" fill="#1A1A2E"/>
+    <text x="800" y="150" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="Poppins">Outcomes</text>
+    <text x="800" y="176" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">Fewer double bookings,</text>
+    <text x="800" y="192" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">faster guest response,</text>
+    <text x="800" y="208" text-anchor="middle" fill="#fff" font-size="11.5" font-family="Inter">tracked corporate deals</text>
+    <text x="800" y="234" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter" font-style="italic">Management sees real-time</text>
+    <text x="800" y="250" text-anchor="middle" fill="#fff" font-size="11" font-family="Inter" font-style="italic">occupancy &amp; pipeline data</text>
+    <text x="100" y="360" text-anchor="middle" fill="#6B6B7B" font-size="11" font-family="Inter">Before: 4-5 disconnected inboxes</text>
+    <text x="800" y="360" text-anchor="middle" fill="#6B6B7B" font-size="11" font-family="Inter">After: 1 guest, 1 record, 1 view</text>
+  </svg>
+</div>
+
+<h2 class="lang-en">Product Deep-Dive: Zoho CRM for Hospitality Sales Teams</h2>
+<h2 class="lang-id">Pembahasan Mendalam: Zoho CRM untuk Tim Sales Perhotelan</h2>
+
+<p class="lang-en">Zoho CRM isn't a replacement for your PMS or channel manager — it's the sales and relationship layer that sits above them, purpose-built for the parts of hotel revenue that OTAs don't manage: corporate accounts, group/MICE deals, and repeat-guest relationships.</p>
+<p class="lang-id">Zoho CRM bukan pengganti PMS atau channel manager Anda — melainkan lapisan sales dan relasi yang berada di atasnya, dirancang khusus untuk bagian pendapatan hotel yang tidak dikelola OTA: akun korporat, deal grup/MICE, dan hubungan dengan tamu berulang.</p>
+
+<div class="card-grid">
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V13a2 2 0 0 0 2 2h2M18 8.5V13a2 2 0 0 0-2 2h-2"/></svg></div>
+    <h3 class="lang-en">Omnichannel Lead Capture</h3>
+    <h3 class="lang-id">Penangkapan Lead Omnichannel</h3>
+    <p class="lang-en">WhatsApp API, website chat, and OTA inquiry exports all feed into one CRM lead record instead of living in separate apps and staff phones — the exact gap identified across Indonesia's fragmented reservation workflows.</p>
+    <p class="lang-id">WhatsApp API, live chat website, dan ekspor pertanyaan OTA semuanya masuk ke satu data lead CRM, bukan tersebar di berbagai aplikasi dan ponsel staf — celah yang sama yang teridentifikasi di alur reservasi hotel Indonesia yang terfragmentasi.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M14.5 20c.2-2.6 1.8-4.3 4-4.3s3.8 1.5 4 3.8"/></svg></div>
+    <h3 class="lang-en">Corporate &amp; MICE Deal Pipeline</h3>
+    <h3 class="lang-id">Pipeline Deal Korporat &amp; MICE</h3>
+    <p class="lang-en">Group bookings, corporate contracts, and event inquiries become trackable deals with automated follow-up sequences — the same workflow-automation approach Minor Hotels used to manage 530+ properties' B2B sales on one system.</p>
+    <p class="lang-id">Reservasi grup, kontrak korporat, dan pertanyaan acara menjadi deal yang bisa dilacak dengan rangkaian follow-up otomatis — pendekatan otomasi alur kerja yang sama yang digunakan Minor Hotels untuk mengelola sales B2B 530+ properti dalam satu sistem.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="2.5"/><path d="M5 5v14c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></div>
+    <h3 class="lang-en">Lead Scoring by Guest Segment</h3>
+    <h3 class="lang-id">Penilaian Lead per Segmen Tamu</h3>
+    <p class="lang-en">Score inquiries by segment — corporate, MICE, leisure, repeat guest — so sales teams prioritize the highest-value conversations first instead of treating every WhatsApp message the same way.</p>
+    <p class="lang-id">Beri skor pada setiap pertanyaan berdasarkan segmen — korporat, MICE, leisure, tamu berulang — sehingga tim sales memprioritaskan percakapan bernilai tertinggi lebih dulu, bukan memperlakukan setiap pesan WhatsApp secara sama.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+    <h3 class="lang-en">Automated Follow-Up &amp; Reminders</h3>
+    <h3 class="lang-id">Follow-Up &amp; Pengingat Otomatis</h3>
+    <p class="lang-en">Workflow rules trigger follow-up emails and reminders the moment a lead is added, freeing reservation and sales staff from manual chasing — mirroring the automation that helped Karma Group cut operational costs by 70%.</p>
+    <p class="lang-id">Aturan alur kerja memicu email follow-up dan pengingat begitu lead masuk, membebaskan staf reservasi dan sales dari pengejaran manual — mencerminkan otomasi yang membantu Karma Group memangkas biaya operasional hingga 70%.</p>
+  </div>
+</div>
+
+<h2 class="lang-en">Real-World Proof: Hospitality Already Runs on Zoho</h2>
+<h2 class="lang-id">Bukti Nyata: Industri Hospitality Sudah Berjalan dengan Zoho</h2>
+
+<p class="lang-en">These aren't hypothetical use cases — global and regional hospitality groups have already deployed Zoho at scale and measured the results.</p>
+<p class="lang-id">Ini bukan skenario hipotetis — grup perhotelan global dan regional sudah menggunakan Zoho dalam skala besar dan mengukur hasilnya.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Property / Group</span><span class="lang-id">Properti / Grup</span></th>
+      <th><span class="lang-en">Scale</span><span class="lang-id">Skala</span></th>
+      <th><span class="lang-en">Key Outcome</span><span class="lang-id">Hasil Utama</span></th>
+      <th><span class="lang-en">Source</span><span class="lang-id">Sumber</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Minor Hotels</strong></td>
+      <td><span class="lang-en">530+ properties, 55 countries</span><span class="lang-id">530+ properti, 55 negara</span></td>
+      <td><span class="lang-en">Centralized guest &amp; partner data; automated follow-ups; 80+ Asia hotels in pipeline</span><span class="lang-id">Data tamu &amp; partner terpusat; follow-up otomatis; 80+ hotel Asia dalam pipeline</span></td>
+      <td><span class="badge badge-green"><span class="lang-en">Zoho CRM</span><span class="lang-id">Zoho CRM</span></span></td>
+    </tr>
+    <tr>
+      <td><strong>RedDoorz</strong></td>
+      <td><span class="lang-en">3,000+ properties, 1,700 users</span><span class="lang-id">3.000+ properti, 1.700 pengguna</span></td>
+      <td><span class="lang-en">Unified multi-language, multi-currency network; replaced spreadsheets &amp; physical signatures</span><span class="lang-id">Jaringan multi-bahasa &amp; multi-mata uang terpadu; mengganti spreadsheet &amp; tanda tangan fisik</span></td>
+      <td><span class="badge badge-green"><span class="lang-en">Zoho Expense</span><span class="lang-id">Zoho Expense</span></span></td>
+    </tr>
+    <tr>
+      <td><strong>Karma Group</strong></td>
+      <td><span class="lang-en">Luxury resort group</span><span class="lang-id">Grup resor mewah</span></td>
+      <td><span class="lang-en">70% operational cost reduction; 80%+ commission task time saved</span><span class="lang-id">Biaya operasional turun 70%; waktu tugas komisi hemat lebih dari 80%</span></td>
+      <td><span class="badge badge-amber"><span class="lang-en">Zoho Creator</span><span class="lang-id">Zoho Creator</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<blockquote class="pull-quote">
+  <p class="lang-en">Global sales ran on spreadsheets until data became unmanageable. Moving to Zoho CRM centralized guest and partner data, automated follow-ups, and gave management full visibility — with a second-phase rollout planned across 80+ hotels in Asia.</p>
+  <p class="lang-id">Sales global mereka berjalan di spreadsheet hingga data tak lagi bisa dikelola. Beralih ke Zoho CRM memusatkan data tamu dan partner, mengotomasi follow-up, dan memberi manajemen visibilitas penuh — dengan rencana perluasan ke 80+ hotel di Asia.</p>
+</blockquote>
+
+<h2 class="lang-en">The Opportunity, By the Numbers</h2>
+<h2 class="lang-id">Peluangnya, Dalam Angka</h2>
+
+<p class="lang-en">The ROI case for CRM in hospitality is well-documented — both in terms of revenue uplift and cost-per-lead reduction.</p>
+<p class="lang-id">Kasus ROI untuk CRM di industri perhotelan sudah terdokumentasi dengan baik — baik dari sisi peningkatan pendapatan maupun penurunan biaya per lead.</p>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <span class="stat-num"><span class="big-num" style="color:var(--accent-lt)">29%</span></span>
+    <span class="stat-label lang-en">average increase in sales reported by businesses after adopting a CRM, with a 34% productivity boost</span>
+    <span class="stat-label lang-id">rata-rata peningkatan penjualan yang dilaporkan bisnis setelah mengadopsi CRM, disertai peningkatan produktivitas 34%</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num"><span class="big-num" style="color:var(--accent-lt)">25–35%</span></span>
+    <span class="stat-label lang-en">reduction in cost-per-qualified-lead when automated qualification replaces fully manual follow-up</span>
+    <span class="stat-label lang-id">penurunan biaya per lead terkualifikasi ketika kualifikasi otomatis menggantikan follow-up manual sepenuhnya</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">70%</span>
+    <span class="stat-label lang-en">operational cost reduction achieved by Karma Group after deploying Zoho Creator for hospitality automation</span>
+    <span class="stat-label lang-id">penurunan biaya operasional yang dicapai Karma Group setelah menggunakan Zoho Creator untuk otomasi perhotelan</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">28%</span>
+    <span class="stat-label lang-en">reduction in average lobby wait time at Indonesian hotels piloting contactless check-in and automated concierge chatbots</span>
+    <span class="stat-label lang-id">penurunan rata-rata waktu tunggu di lobi hotel Indonesia yang menguji check-in tanpa kontak dan chatbot concierge otomatis</span>
+  </div>
+</div>
+
+<h2 class="lang-en">Your 90-Day Getting Started Guide</h2>
+<h2 class="lang-id">Panduan Memulai dalam 90 Hari</h2>
+
+<p class="lang-en">A phased rollout reduces implementation risk and lets your team build confidence in the system before scaling across departments or properties.</p>
+<p class="lang-id">Peluncuran bertahap mengurangi risiko implementasi dan memberi tim Anda waktu untuk membangun kepercayaan pada sistem sebelum diperluas ke seluruh departemen atau properti.</p>
+
+<div class="roadmap">
+  <div class="roadmap-phase">
+    <div class="phase-label"><span class="lang-en">Days 1–30 · Audit &amp; Foundation</span><span class="lang-id">Hari 1–30 · Audit &amp; Fondasi</span></div>
+    <h3 class="lang-en">Audit &amp; Consolidate Inquiry Channels</h3>
+    <h3 class="lang-id">Audit &amp; Satukan Kanal Pertanyaan</h3>
+    <ul>
+      <li><span class="lang-en">Map every channel a guest inquiry currently arrives through — OTA, WhatsApp, website, walk-in, corporate email.</span><span class="lang-id">Petakan setiap kanal tempat pertanyaan tamu masuk saat ini — OTA, WhatsApp, website, walk-in, email korporat.</span></li>
+      <li><span class="lang-en">Identify where each one currently gets recorded (or doesn't).</span><span class="lang-id">Identifikasi di mana masing-masing dicatat saat ini (atau tidak dicatat sama sekali).</span></li>
+      <li><span class="lang-en">Use the audit as a blueprint for what Zoho CRM needs to capture.</span><span class="lang-id">Gunakan hasil audit sebagai blueprint untuk apa yang perlu ditangkap Zoho CRM.</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <div class="phase-label"><span class="lang-en">Days 31–60 · Pilot</span><span class="lang-id">Hari 31–60 · Uji Coba</span></div>
+    <h3 class="lang-en">Pilot the Corporate &amp; MICE Pipeline</h3>
+    <h3 class="lang-id">Uji Coba Pipeline Korporat &amp; MICE</h3>
+    <ul>
+      <li><span class="lang-en">Start with the highest-value, most trackable segment — corporate accounts and group/MICE deals.</span><span class="lang-id">Mulai dari segmen bernilai tertinggi dan paling mudah dilacak — akun korporat dan deal grup/MICE.</span></li>
+      <li><span class="lang-en">Connect WhatsApp API and set up automated follow-up workflows.</span><span class="lang-id">Hubungkan WhatsApp API dan siapkan alur kerja follow-up otomatis.</span></li>
+      <li><span class="lang-en">Measure response time and conversion against your manual baseline.</span><span class="lang-id">Ukur waktu respons dan konversi dibanding proses manual sebelumnya.</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <div class="phase-label"><span class="lang-en">Days 61–90 · Scale</span><span class="lang-id">Hari 61–90 · Perluas</span></div>
+    <h3 class="lang-en">Add Lead Scoring, Then Scale Across Properties</h3>
+    <h3 class="lang-id">Tambahkan Lead Scoring, Lalu Perluas ke Semua Properti</h3>
+    <ul>
+      <li><span class="lang-en">Layer in lead scoring by guest segment.</span><span class="lang-id">Tambahkan lead scoring berdasarkan segmen tamu.</span></li>
+      <li><span class="lang-en">Connect payment integration (QRIS/Midtrans) for corporate billing.</span><span class="lang-id">Hubungkan integrasi pembayaran (QRIS/Midtrans) untuk billing korporat.</span></li>
+      <li><span class="lang-en">Extend the same CRM foundation to additional properties or departments — front office, F&amp;B, and guest services via Zoho Desk.</span><span class="lang-id">Perluas fondasi CRM yang sama ke properti atau departemen lain — front office, F&amp;B, dan layanan tamu melalui Zoho Desk.</span></li>
+    </ul>
+  </div>
+</div>
+
+<div class="highlight-box">
+  <p class="lang-en">Zoho CRM works alongside your existing PMS and channel manager — not instead of them. The integration layer is where STT Solusindo's 9 years of Zoho implementation experience adds the most value for Indonesian hospitality clients.</p>
+  <p class="lang-id">Zoho CRM bekerja berdampingan dengan PMS dan channel manager Anda yang ada — bukan menggantikannya. Lapisan integrasi inilah di mana pengalaman 9 tahun implementasi Zoho STT Solusindo memberikan nilai terbesar bagi klien perhotelan Indonesia.</p>
+</div>
+
+<div class="author-box">
+  <a href="/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+  <div>
+    <p class="author-name"><a href="/about/muljo-witono/" style="color:var(--accent-lt);text-decoration:none;">Muljo Witono</a></p>
+    <p class="author-role lang-en">CEO, PT Solusindo Total Teknikatama · 9 Years Zoho Implementation · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-role lang-id">CEO, PT Solusindo Total Teknikatama · 9 Tahun Implementasi Zoho · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Zoho Authorized Partner based in Jakarta. With 9 years implementing Zoho CRM, Books, Analytics, Desk, and One for Indonesian enterprises, he specialises in end-to-end digital transformation for mid-market companies.</p>
+    <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, Zoho Authorized Partner yang berbasis di Jakarta. Dengan 9 tahun implementasi Zoho CRM, Books, Analytics, Desk, dan One untuk perusahaan Indonesia, ia mengkhususkan diri dalam transformasi digital end-to-end untuk perusahaan menengah.</p>
+  </div>
+</div>
+
+<div class="sources-box">
+  <p>Sumber &amp; Referensi</p>
+  <ul>
+    <li>Tempo.co / travel survey, 2026 — OTA booking share Indonesia (<a href="https://tempo.co">tempo.co</a>)</li>
+    <li>Indonesia Hospitality Industry Statistics, 2026 — digital channel reservations (<a href="https://bps.go.id">bps.go.id</a>)</li>
+    <li>Ministry of Tourism / OSS, 2026 — accommodation business registration data (<a href="https://kemenparekraf.go.id">kemenparekraf.go.id</a>)</li>
+    <li>Indonesia hotel market research, 2026 — direct vs OTA conversion rates (<a href="https://phri.or.id">phri.or.id</a>)</li>
+    <li>Zoho CRM customer story — Minor Hotels (<a href="https://zoho.com">zoho.com</a>)</li>
+    <li>Zoho Expense customer story — RedDoorz (<a href="https://zoho.com">zoho.com</a>)</li>
+    <li>Zoho Creator case study — Karma Group (<a href="https://zoho.com">zoho.com</a>)</li>
+    <li>CRM adoption industry data, 2026 — sales &amp; productivity uplift (<a href="https://salesforce.com">salesforce.com</a>)</li>
+    <li>Conversational AI / CRM automation data, 2026 — cost-per-lead reduction (<a href="https://gartner.com">gartner.com</a>)</li>
+  </ul>
+</div>
+
+  <div class="article-cta">
+    <h3 class="lang-en">Free 45-Minute Consultation</h3>
+    <h3 class="lang-id">Konsultasi Gratis 45 Menit</h3>
+    <p class="lang-en">Our team will help you design the right implementation strategy for your business needs.</p>
+    <p class="lang-id">Tim kami akan membantu Anda merancang strategi implementasi yang tepat untuk kebutuhan bisnis Anda.</p>
+    <a href="/#contact" class="btn"><span class="lang-en">Schedule Consultation →</span><span class="lang-id">Jadwalkan Konsultasi →</span></a>
+  </div>
+  <div class="article-nav">
+    <a href="/blog/">← Kembali ke Blog</a>
+    <a href="/">Beranda Solusindo →</a>
+  </div>
+</article>
+</div>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="/blog/">← Semua Artikel</a>
+</footer>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Transformation with ZOHO | STT Solusindo</title>
+  <meta name="description" content="How ZOHO's integrated platform solves digital transformation challenges for mid-size and large enterprises in 2026. Learn from STT Solusindo, your trusted ZOHO partner." />
+  <meta property="og:title" content="Digital Transformation with ZOHO — From Strategy to Scale" />
+  <meta property="og:description" content="A comprehensive guide on how ZOHO's 55+ integrated apps solve real digital transformation problems for enterprises." />
+  <meta property="og:image" content="https://solusindotama.com/blog/img/hero-strategy.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://solusindotama.com/blog/20260527.html" />
+  <link rel="canonical" href="https://solusindotama.com/blog/20260527.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #6366F1; --accent-lt: #818CF8; --accent-glow: rgba(99,102,241,0.12);
+      --cta: #F59E0B; --cta-hover: #D97706;
+      --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px; --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace; --success: #10b981;
+      --zoho-blue: #60A5FA; --zoho-teal: #2DD4BF;
+      --gradient-hero: linear-gradient(135deg, #080B14 0%, #0E1220 50%, #1E1B4B 100%);
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt);
+      line-height: 1.75; overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; }
+
+    /* ── LANG TOGGLE ── */
+    .lang-en, .lang-id { display: block; }
+    .lang-toggle {
+      display: flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 20px; padding: 3px;
+    }
+    .lang-btn {
+      background: transparent; border: none; color: var(--txt-muted);
+      padding: 4px 7px; border-radius: 6px; cursor: pointer;
+      font-size: 11px; font-weight: 700; transition: all 0.2s;
+    }
+    .lang-btn.active { background: var(--accent); color: white; }
+    .lang-btn:hover { color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 20px; height: 14px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--cta-hover); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--gradient-hero);
+      color: var(--txt);
+      padding: 120px 5% 60px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      opacity: 0.4;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      padding: 6px 16px; border-radius: 30px;
+      font-size: 13px; margin-bottom: 24px;
+    }
+    .hero-badge span { background: var(--accent); color: white; padding: 2px 8px; border-radius: 12px; font-weight: 700; font-size: 11px; }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 52px);
+      font-weight: 900; letter-spacing: -1px;
+      line-height: 1.15; max-width: 780px; margin-bottom: 12px;
+    }
+    .hero h1 .highlight { color: var(--accent-lt); }
+    .hero-sub { font-size: 16px; color: var(--txt-muted); max-width: 620px; margin-bottom: 8px; }
+    .hero-sub-id { font-size: 14px; color: rgba(255,255,255,0.4); font-style: italic; max-width: 620px; margin-bottom: 32px; }
+    .hero-meta { display: flex; align-items: center; gap: 20px; font-size: 13px; color: var(--txt-muted); }
+    .hero-meta span { display: flex; align-items: center; gap: 6px; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px; margin-top: 48px;
+    }
+    .hero-stat {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px; text-align: center;
+    }
+    .hero-stat .num { font-size: 32px; font-weight: 800; color: var(--accent-lt); }
+    .hero-stat .label { font-size: 12px; color: var(--txt-muted); margin-top: 4px; }
+
+    /* ── SECTIONS ── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 5%; }
+    section { padding: 64px 5%; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--accent-lt); font-size: 13px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px;
+    }
+    .section-label::before { content: ''; display: inline-block; width: 20px; height: 2px; background: var(--accent); }
+    h2 { font-size: clamp(24px, 3vw, 36px); font-weight: 800; letter-spacing: -.5px; color: var(--txt); line-height: 1.2; margin-bottom: 8px; }
+    .section-desc { font-size: 15px; color: var(--txt-muted); max-width: 700px; margin-bottom: 40px; }
+    .section-desc-id { font-size: 13px; color: rgba(255,255,255,0.3); font-style: italic; max-width: 700px; margin-top: 4px; margin-bottom: 40px; }
+
+    /* ── CHALLENGE CARDS ── */
+    .challenge-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 32px; }
+    .challenge-card {
+      background: var(--bg-card); border-radius: 14px; padding: 24px;
+      border: 1px solid var(--border); border-left: 4px solid var(--accent-lt);
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .challenge-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.3); transform: translateY(-2px); }
+    .challenge-icon { font-size: 28px; margin-bottom: 12px; }
+    .challenge-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--txt); }
+    .challenge-card p { font-size: 13px; color: var(--txt-muted); }
+    .challenge-stat { font-size: 22px; font-weight: 800; color: var(--accent-lt); margin-top: 8px; }
+
+    /* ── DIAGRAM ── */
+    .diagram-section {
+      background: var(--bg-card2); border-radius: 20px; padding: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2); margin: 40px 0; overflow-x: auto;
+    }
+    .diagram-section h3 { font-size: 20px; font-weight: 700; color: var(--txt); margin-bottom: 6px; }
+    .diagram-section p { font-size: 13px; color: var(--txt-muted); margin-bottom: 24px; }
+
+    /* ── ZOHO GRID ── */
+    .zoho-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; }
+    .zoho-card {
+      background: var(--bg-card); border-radius: 16px; padding: 28px;
+      border: 1px solid var(--border); position: relative; overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .zoho-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+    .zoho-card.crm::after { background: linear-gradient(90deg, #818CF8, #6366F1); }
+    .zoho-card.finance::after { background: linear-gradient(90deg, #10b981, #34d399); }
+    .zoho-card.analytics::after { background: linear-gradient(90deg, #60A5FA, #3b82f6); }
+    .zoho-card.people::after { background: linear-gradient(90deg, #F59E0B, #fbbf24); }
+    .zoho-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.3); transform: translateY(-3px); }
+    .zoho-tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+    .crm .zoho-tag { background: rgba(99,102,241,.15); color: var(--accent-lt); }
+    .finance .zoho-tag { background: rgba(16,185,129,.15); color: #34d399; }
+    .analytics .zoho-tag { background: rgba(96,165,250,.15); color: #93c5fd; }
+    .people .zoho-tag { background: rgba(245,158,11,.15); color: #fbbf24; }
+    .zoho-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; color: var(--txt); }
+    .zoho-card .product-list { list-style: none; margin-bottom: 16px; }
+    .zoho-card .product-list li { font-size: 13px; color: var(--txt-muted); padding: 5px 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+    .zoho-card .product-list li::before { content: '▸'; color: var(--accent-lt); font-size: 11px; flex-shrink: 0; }
+    .zoho-card .roi-badge { background: var(--bg-card2); border-radius: 8px; padding: 10px 14px; font-size: 12px; color: var(--txt-muted); }
+    .zoho-card .roi-badge strong { color: var(--txt); }
+
+    /* ── ROI ── */
+    .roi-section { background: var(--gradient-hero); color: var(--txt); border-radius: 20px; padding: 48px 40px; margin: 40px 0; }
+    .roi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; margin-top: 32px; }
+    .roi-item { text-align: center; }
+    .roi-item .roi-num { font-size: 42px; font-weight: 800; color: var(--accent-lt); line-height: 1; }
+    .roi-item .roi-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 6px; }
+
+    /* ── JOURNEY ── */
+    .journey-wrap { display: flex; flex-direction: column; gap: 0; position: relative; margin: 32px 0; }
+    .journey-wrap::before { content: ''; position: absolute; left: 28px; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, var(--accent), var(--zoho-blue), var(--success)); }
+    .journey-step { display: flex; gap: 20px; padding: 20px 0; position: relative; }
+    .step-dot { width: 56px; height: 56px; min-width: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; background: var(--bg); border: 3px solid var(--border); z-index: 1; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+    .journey-step:nth-child(1) .step-dot { border-color: var(--accent); }
+    .journey-step:nth-child(2) .step-dot { border-color: var(--zoho-blue); }
+    .journey-step:nth-child(3) .step-dot { border-color: var(--zoho-teal); }
+    .journey-step:nth-child(4) .step-dot { border-color: var(--success); }
+    .journey-step:nth-child(5) .step-dot { border-color: var(--cta); }
+    .step-content { flex: 1; }
+    .step-content h4 { font-size: 16px; font-weight: 700; color: var(--txt); margin-bottom: 4px; }
+    .step-content p { font-size: 13px; color: var(--txt-muted); margin-bottom: 6px; }
+    .step-zoho { font-size: 12px; background: rgba(99,102,241,.12); color: var(--accent-lt); padding: 4px 12px; border-radius: 20px; font-weight: 600; display: inline-block; }
+
+    /* ── QUOTE ── */
+    blockquote { border-left: 4px solid var(--accent); background: var(--bg-card); padding: 20px 24px; border-radius: 0 12px 12px 0; margin: 32px 0; font-size: 16px; font-style: italic; }
+    blockquote cite { font-size: 13px; color: var(--txt-muted); font-style: normal; display: block; margin-top: 8px; }
+
+    /* ── COMPARISON TABLE ── */
+    .compare-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 24px; }
+    .compare-table th { background: var(--bg-card2); color: var(--txt); padding: 12px 16px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; transition: background 0.15s; }
+    .compare-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+    .compare-table tr:hover td { background: rgba(99,102,241,.08) !important; }
+    .compare-table .check { color: var(--success); font-weight: 700; margin-right: 4px; }
+    .compare-table .cross { color: #f87171; margin-right: 4px; }
+    .compare-table th.col-vendor { background: rgba(239,68,68,.15); color: #fca5a5; }
+    .compare-table th.col-zoho { background: rgba(16,185,129,.15); color: #6ee7b7; }
+    .compare-table td.col-vendor { color: var(--txt-muted); }
+    .compare-table td.col-zoho { color: var(--txt); }
+    .compare-table .criteria-cell { min-width: 180px; }
+
+    /* ── CTA ── */
+    .cta-section { background: linear-gradient(135deg, #1a1a2e, #2d1b69); padding: 64px 5%; text-align: center; }
+    .cta-section h2 { color: var(--txt); margin-bottom: 12px; }
+    .cta-section p { color: var(--txt-muted); font-size: 16px; max-width: 500px; margin: 0 auto 32px; }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .cta-btn-primary { background: var(--cta); color: #000; padding: 14px 32px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: transform 0.2s; }
+    .cta-btn-primary:hover { transform: scale(1.03); }
+    .cta-btn-secondary { border: 2px solid var(--accent); color: var(--accent-lt); padding: 14px 32px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: background 0.2s; }
+    .cta-btn-secondary:hover { background: rgba(99,102,241,.1); }
+
+    /* ── AUTHOR ── */
+    .author-box { background: var(--bg-card); border-radius: 16px; padding: 24px; display: flex; gap: 20px; align-items: flex-start; border: 1px solid var(--border); margin: 40px 0; }
+    .author-avatar { width: 64px; height: 64px; min-width: 64px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+    .author-box h4 { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+    .author-box .role { font-size: 12px; color: var(--txt-muted); margin-bottom: 8px; }
+    .author-box p { font-size: 13px; color: var(--txt-muted); }
+
+    /* ── SHARE ── */
+    .share-row { display: flex; align-items: center; gap: 12px; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin: 32px 0; }
+    .share-label { font-size: 13px; font-weight: 600; }
+    .share-btn { padding: 6px 18px; border-radius: 8px; font-size: 12px; font-weight: 600; text-decoration: none; color: white; }
+    .share-btn.linkedin { background: #0077B5; }
+    .share-btn.twitter { background: #1DA1F2; }
+    .share-btn.wa { background: #25D366; }
+
+    /* ── ARTICLE NAV ── */
+    .article-nav { display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem; }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+
+    /* ── FOOTER ── */
+    footer { padding: 2.5rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(8,11,20,.97); backdrop-filter: blur(20px); padding: 1.5rem 5%; border-bottom: 1px solid var(--border); flex-direction: column; gap: 1rem; z-index: 99; }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a { color: var(--txt-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border); transition: color .2s; }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 100px 5% 40px; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      section { padding: 48px 5%; }
+      .roi-section { padding: 32px 20px; }
+      .diagram-section { padding: 24px 16px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Digital Transformation with ZOHO",
+    "description": "How ZOHO's integrated platform solves digital transformation challenges for mid-size and large enterprises in 2026. Learn from STT Solusindo, your trusted ZOHO partner.",
+    "image": "https://solusindotama.com/blog/img/hero-strategy.jpg",
+    "author": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"},
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-05-27",
+    "dateModified": "2026-05-27",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindotama.com/blog/20260527.html"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindotama.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindotama.com/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Digital Transformation with ZOHO", "item": "https://solusindotama.com/blog/20260527.html"}
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Beranda</a></li>
+    <li><a href="/">Layanan</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#contact">Kontak</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+      <button class="lang-btn" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    </div>
+    <a class="nav-cta" href="/#contact">Konsultasi Gratis</a>
+  </div>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/">Beranda</a>
+  <a href="/">Layanan</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#contact">Kontak</a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+  <div style="display:flex;gap:8px;padding:0.5rem 0;">
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+      <button class="lang-btn" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="lang-en">
+    <div class="hero-badge"><span>NEW 2026</span> Digital Transformation Insight</div>
+    <h1>Transforming Mid & Large Enterprises with <span class="highlight">ZOHO's</span> Integrated Intelligence</h1>
+    <p class="hero-sub">How a unified platform of 55+ apps is solving the real challenges of enterprise digital transformation — from CRM to Finance, HR to Analytics.</p>
+    <p class="hero-sub-id">Bagaimana platform terintegrasi dengan 55+ aplikasi menyelesaikan tantangan nyata transformasi digital perusahaan — dari CRM hingga Keuangan, SDM hingga Analitik.</p>
+    <div class="hero-meta">
+      <span>📅 Wednesday, May 27, 2026</span>
+      <span>⏱ 8 min read</span>
+      <span>✍ STT Solusindo Editorial</span>
+    </div>
+  </div>
+  <div class="lang-id" style="display:none">
+    <div class="hero-badge"><span>TERBARU 2026</span> Wawasan Transformasi Digital</div>
+    <h1>Transformasi Perusahaan Menengah & Besar dengan <span class="highlight">Kecerdasan Terintegrasi ZOHO</span></h1>
+    <p class="hero-sub">Bagaimana platform dengan 55+ aplikasi memecahkan tantangan nyata transformasi digital perusahaan — dari CRM ke Keuangan, SDM hingga Analitik.</p>
+    <p class="hero-sub-id">How a unified platform of 55+ apps solves real enterprise digital transformation challenges — from CRM to Finance, HR to Analytics.</p>
+    <div class="hero-meta">
+      <span>📅 Rabu, 27 Mei 2026</span>
+      <span>⏱ 8 menit baca</span>
+      <span>✍ Redaksi STT Solusindo</span>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="num">$1.58T</div>
+      <div class="label lang-en">Global DX Market 2026</div>
+      <div class="label lang-id" style="display:none">Pasar DX Global 2026</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">71%</div>
+      <div class="label lang-en">Orgs increasing AI spend in 2026</div>
+      <div class="label lang-id" style="display:none">Organisasi tingkatkan belanja AI 2026</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">610%</div>
+      <div class="label lang-en">ROI achieved with ZOHO One</div>
+      <div class="label lang-id" style="display:none">ROI dengan ZOHO One</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">55+</div>
+      <div class="label lang-en">ZOHO Integrated Apps</div>
+      <div class="label lang-id" style="display:none">Aplikasi Terintegrasi ZOHO</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">1M+</div>
+      <div class="label lang-en">ZOHO Paying Customers (2026)</div>
+      <div class="label lang-id" style="display:none">Pelanggan Berbayar ZOHO (2026)</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 1: WHY NOW -->
+<section>
+  <div class="container">
+    <div class="section-label">The Context</div>
+    <div class="lang-en">
+      <h2>Why Digital Transformation Cannot Wait</h2>
+      <p class="section-desc">In 2026, digital transformation has moved from optional strategy to survival imperative. Organizations that delay are being outpaced — not just by competitors, but by their own customers' rising expectations.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>Mengapa Transformasi Digital Tidak Bisa Ditunda</h2>
+      <p class="section-desc">Di tahun 2026, transformasi digital telah bergeser dari strategi opsional menjadi keharusan untuk bertahan. Organisasi yang menunda semakin tertinggal — bukan hanya dari pesaing, tetapi juga dari ekspektasi pelanggan yang terus meningkat.</p>
+    </div>
+
+    <div class="challenge-grid">
+      <div class="challenge-card">
+        <div class="challenge-icon">⚡</div>
+        <h3 class="lang-en">AI Adoption Surge</h3>
+        <h3 class="lang-id" style="display:none">Lonjakan Adopsi AI</h3>
+        <p class="lang-en">Enterprise-wide AI implementation doubled year-over-year — 24% of organizations now have full-scale AI adoption, up from 12% in 2025.</p>
+        <p class="lang-id" style="display:none">Implementasi AI skala perusahaan meningkat dua kali lipat — 24% organisasi kini adopsi AI penuh, naik dari 12% di 2025.</p>
+        <div class="challenge-stat">2× YoY</div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">👥</div>
+        <h3 class="lang-en">Talent Gap Crisis</h3>
+        <h3 class="lang-id" style="display:none">Krisis Kesenjangan Talenta</h3>
+        <p class="lang-en">55% of companies struggle with digital talent gaps. Finding and retaining skilled staff for transformation initiatives remains the #1 operational blocker.</p>
+        <p class="lang-id" style="display:none">55% perusahaan menghadapi kesenjangan talenta digital. Merekrut dan mempertahankan staf terampil tetap menjadi hambatan operasional nomor 1.</p>
+        <div class="challenge-stat">55%</div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🔒</div>
+        <h3 class="lang-en">Data Security & Compliance</h3>
+        <h3 class="lang-id" style="display:none">Keamanan Data & Kepatuhan</h3>
+        <p class="lang-en">24% of IT leaders cite cyber threats as a top barrier. Regulatory complexity affects 20% of transformation leads — especially critical in Indonesia's growing fintech and enterprise sector.</p>
+        <p class="lang-id" style="display:none">24% pemimpin TI menyebut ancaman siber sebagai hambatan utama. Kompleksitas regulasi memengaruhi 20% pemimpin transformasi.</p>
+        <div class="challenge-stat">24% IT Leaders</div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">📉</div>
+        <h3 class="lang-en">ROI Reality Check</h3>
+        <h3 class="lang-id" style="display:none">Cek Kenyataan ROI</h3>
+        <p class="lang-en">Only 1 in 2 enterprise-wide digital transformation initiatives meet their business targets. The gap between ambition and execution is widening.</p>
+        <p class="lang-id" style="display:none">Hanya 1 dari 2 inisiatif transformasi digital perusahaan mencapai target bisnis. Kesenjangan antara ambisi dan eksekusi semakin melebar.</p>
+        <div class="challenge-stat">50% Miss Targets</div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🧩</div>
+        <h3 class="lang-en">System Fragmentation</h3>
+        <h3 class="lang-id" style="display:none">Fragmentasi Sistem</h3>
+        <p class="lang-en">Most mid-size and large enterprises operate with 5–15 disconnected software tools. Data silos kill productivity, delay decisions, and inflate costs.</p>
+        <p class="lang-id" style="display:none">Sebagian besar perusahaan menengah-besar mengoperasikan 5–15 alat perangkat lunak yang tidak terhubung. Silo data membunuh produktivitas dan menunda keputusan.</p>
+        <div class="challenge-stat">5–15 Silos</div>
+      </div>
+      <div class="challenge-card">
+        <div class="challenge-icon">🎯</div>
+        <h3 class="lang-en">Customer Experience Gap</h3>
+        <h3 class="lang-id" style="display:none">Kesenjangan Pengalaman Pelanggan</h3>
+        <p class="lang-en">Enhancing employee productivity has surpassed CX as the #1 DX priority in 2026 — yet 63% of successful transformations also dramatically improve customer outcomes.</p>
+        <p class="lang-id" style="display:none">Peningkatan produktivitas karyawan melampaui pengalaman pelanggan sebagai prioritas DX nomor 1 di 2026, namun 63% transformasi sukses juga meningkatkan hasil pelanggan.</p>
+        <div class="challenge-stat">#1 Priority 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: TRANSFORMATION JOURNEY DIAGRAM -->
+<section style="background: var(--bg);">
+  <div class="container">
+    <div class="section-label">The Framework</div>
+    <div class="lang-en">
+      <h2>The 5-Stage Digital Transformation Journey</h2>
+      <p class="section-desc">Successful transformation follows a structured path — from assessment to scale. ZOHO's integrated platform maps directly onto each stage.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>Perjalanan 5 Tahap Transformasi Digital</h2>
+      <p class="section-desc">Transformasi yang sukses mengikuti jalur terstruktur — dari penilaian hingga skala penuh. Platform terintegrasi ZOHO langsung mendukung setiap tahap.</p>
+    </div>
+
+    <!-- SVG FLOW DIAGRAM -->
+    <div class="diagram-section">
+      <h3 class="lang-en">Digital Transformation Roadmap — Powered by ZOHO</h3>
+      <h3 class="lang-id" style="display:none">Peta Jalan Transformasi Digital — Didukung ZOHO</h3>
+      <p class="lang-en">Each phase builds on the previous, creating compounding business value.</p>
+      <p class="lang-id" style="display:none">Setiap fase dibangun di atas fase sebelumnya, menciptakan nilai bisnis yang berlipat ganda.</p>
+      <svg viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:1000px;min-width:600px;font-family:Inter,sans-serif;">
+        <!-- Background -->
+        <defs>
+          <linearGradient id="arrowGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#E8272E"/>
+            <stop offset="100%" stop-color="#0A5DA8"/>
+          </linearGradient>
+          <marker id="arrowHead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#94a3b8"/>
+          </marker>
+        </defs>
+        <!-- Connecting arrows -->
+        <line x1="152" y1="100" x2="207" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowHead)"/>
+        <line x1="347" y1="100" x2="402" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowHead)"/>
+        <line x1="542" y1="100" x2="597" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowHead)"/>
+        <line x1="737" y1="100" x2="792" y2="100" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowHead)"/>
+
+        <!-- Stage 1: Assess -->
+        <rect x="10" y="40" width="140" height="120" rx="12" fill="#FEF2F2" stroke="#E8272E" stroke-width="2"/>
+        <text x="80" y="68" text-anchor="middle" font-size="22">🔍</text>
+        <text x="80" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A2E">Assess</text>
+        <text x="80" y="105" text-anchor="middle" font-size="10" fill="#64748b">Audit proses &amp;</text>
+        <text x="80" y="118" text-anchor="middle" font-size="10" fill="#64748b">sistem saat ini</text>
+        <rect x="20" y="130" width="120" height="22" rx="6" fill="#E8272E"/>
+        <text x="80" y="145" text-anchor="middle" font-size="10" fill="white" font-weight="600">ZOHO Creator</text>
+
+        <!-- Stage 2: Connect -->
+        <rect x="210" y="40" width="140" height="120" rx="12" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+        <text x="280" y="68" text-anchor="middle" font-size="22">🔗</text>
+        <text x="280" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A2E">Connect</text>
+        <text x="280" y="105" text-anchor="middle" font-size="10" fill="#64748b">Integrasikan sistem</text>
+        <text x="280" y="118" text-anchor="middle" font-size="10" fill="#64748b">&amp; data streams</text>
+        <rect x="220" y="130" width="120" height="22" rx="6" fill="#F59E0B"/>
+        <text x="280" y="145" text-anchor="middle" font-size="10" fill="white" font-weight="600">ZOHO CRM + Flow</text>
+
+        <!-- Stage 3: Automate -->
+        <rect x="405" y="40" width="140" height="120" rx="12" fill="#EFF6FF" stroke="#0A5DA8" stroke-width="2"/>
+        <text x="475" y="68" text-anchor="middle" font-size="22">⚙️</text>
+        <text x="475" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A2E">Automate</text>
+        <text x="475" y="105" text-anchor="middle" font-size="10" fill="#64748b">Otomasi alur kerja</text>
+        <text x="475" y="118" text-anchor="middle" font-size="10" fill="#64748b">&amp; approval process</text>
+        <rect x="415" y="130" width="120" height="22" rx="6" fill="#0A5DA8"/>
+        <text x="475" y="145" text-anchor="middle" font-size="10" fill="white" font-weight="600">ZOHO Books + People</text>
+
+        <!-- Stage 4: Analyze -->
+        <rect x="600" y="40" width="140" height="120" rx="12" fill="#ECFDF5" stroke="#10b981" stroke-width="2"/>
+        <text x="670" y="68" text-anchor="middle" font-size="22">📊</text>
+        <text x="670" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A2E">Analyze</text>
+        <text x="670" y="105" text-anchor="middle" font-size="10" fill="#64748b">Insight real-time</text>
+        <text x="670" y="118" text-anchor="middle" font-size="10" fill="#64748b">dari semua data</text>
+        <rect x="610" y="130" width="120" height="22" rx="6" fill="#10b981"/>
+        <text x="670" y="145" text-anchor="middle" font-size="10" fill="white" font-weight="600">ZOHO Analytics</text>
+
+        <!-- Stage 5: Scale -->
+        <rect x="795" y="40" width="140" height="120" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+        <text x="865" y="68" text-anchor="middle" font-size="22">🚀</text>
+        <text x="865" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1A1A2E">Scale</text>
+        <text x="865" y="105" text-anchor="middle" font-size="10" fill="#64748b">Ekspansi &amp; inovasi</text>
+        <text x="865" y="118" text-anchor="middle" font-size="10" fill="#64748b">berkelanjutan</text>
+        <rect x="805" y="130" width="120" height="22" rx="6" fill="#7C3AED"/>
+        <text x="865" y="145" text-anchor="middle" font-size="10" fill="white" font-weight="600">ZOHO One Platform</text>
+
+        <!-- Bottom label -->
+        <rect x="10" y="195" width="970" height="2" fill="url(#arrowGrad)" opacity="0.3"/>
+        <text x="500" y="225" text-anchor="middle" font-size="12" fill="#64748b">📍 Each stage is supported by ZOHO's ecosystem — no vendor switching, no data loss, full continuity</text>
+        <text x="500" y="245" text-anchor="middle" font-size="11" fill="#94a3b8">Setiap tahap didukung ekosistem ZOHO — tanpa ganti vendor, tanpa kehilangan data, kesinambungan penuh</text>
+
+        <!-- Pillars row -->
+        <rect x="10" y="265" width="220" height="44" rx="8" fill="#FEF2F2"/>
+        <text x="120" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">👥 PEOPLE</text>
+        <text x="120" y="300" text-anchor="middle" font-size="10" fill="#64748b">Zoho People · Recruit · Cliq</text>
+
+        <rect x="257" y="265" width="220" height="44" rx="8" fill="#ECFDF5"/>
+        <text x="367" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#059669">⚙ PROCESS</text>
+        <text x="367" y="300" text-anchor="middle" font-size="10" fill="#64748b">Zoho Books · Flow · Sign</text>
+
+        <rect x="503" y="265" width="220" height="44" rx="8" fill="#EFF6FF"/>
+        <text x="613" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">💻 TECHNOLOGY</text>
+        <text x="613" y="300" text-anchor="middle" font-size="10" fill="#64748b">Zoho Creator · DataPrep</text>
+
+        <rect x="750" y="265" width="240" height="44" rx="8" fill="#FFF7ED"/>
+        <text x="870" y="284" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">📊 DATA & AI</text>
+        <text x="870" y="300" text-anchor="middle" font-size="10" fill="#64748b">Zoho Analytics · Zia AI</text>
+      </svg>
+    </div>
+
+    <!-- Journey Steps -->
+    <div class="journey-wrap">
+      <div class="journey-step">
+        <div class="step-dot">🔍</div>
+        <div class="step-content">
+          <h4 class="lang-en">Stage 1: Assess — Know Where You Stand</h4>
+          <h4 class="lang-id" style="display:none">Tahap 1: Penilaian — Ketahui Posisi Anda</h4>
+          <p class="lang-en">Map your current processes, identify bottlenecks, and benchmark against industry standards. This is where most companies discover 3–5 critical inefficiency gaps. ZOHO Creator helps digitize and document these workflows from day one.</p>
+          <p class="lang-id" style="display:none">Petakan proses saat ini, identifikasi hambatan, dan bandingkan dengan standar industri. Di sinilah sebagian besar perusahaan menemukan 3–5 kesenjangan inefisiensi kritis. ZOHO Creator membantu mendigitalkan dan mendokumentasikan alur kerja ini sejak hari pertama.</p>
+          <span class="step-zoho">🛠 ZOHO Creator · ZOHO Analytics</span>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="step-dot">🔗</div>
+        <div class="step-content">
+          <h4 class="lang-en">Stage 2: Connect — Break Down Silos</h4>
+          <h4 class="lang-id" style="display:none">Tahap 2: Koneksi — Hancurkan Silo Data</h4>
+          <p class="lang-en">Unify your CRM, finance, HR, and customer support into one connected data fabric. ZOHO's 55+ apps share a common data layer — eliminating the spreadsheet chaos that plagues mid-market companies.</p>
+          <p class="lang-id" style="display:none">Satukan CRM, keuangan, SDM, dan dukungan pelanggan Anda dalam satu jaringan data terhubung. 55+ aplikasi ZOHO berbagi lapisan data yang sama — menghilangkan kekacauan spreadsheet yang melanda perusahaan menengah.</p>
+          <span class="step-zoho">🛠 ZOHO CRM · ZOHO Desk · ZOHO Flow</span>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="step-dot">⚙️</div>
+        <div class="step-content">
+          <h4 class="lang-en">Stage 3: Automate — Work Smarter</h4>
+          <h4 class="lang-id" style="display:none">Tahap 3: Otomasi — Kerja Lebih Cerdas</h4>
+          <p class="lang-en">Replace manual, error-prone tasks with intelligent automation. A logistics firm reduced process times by 40% using ZOHO Creator. Finance teams close books 60% faster with ZOHO Books. HR onboarding that took 2 weeks now takes 2 days.</p>
+          <p class="lang-id" style="display:none">Gantikan tugas manual yang rawan kesalahan dengan otomasi cerdas. Perusahaan logistik mengurangi waktu proses 40% menggunakan ZOHO Creator. Tim keuangan menutup buku 60% lebih cepat dengan ZOHO Books. Onboarding SDM yang butuh 2 minggu kini hanya 2 hari.</p>
+          <span class="step-zoho">🛠 ZOHO Books · ZOHO People · ZOHO Payroll</span>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="step-dot">📊</div>
+        <div class="step-content">
+          <h4 class="lang-en">Stage 4: Analyze — Make Data-Driven Decisions</h4>
+          <h4 class="lang-id" style="display:none">Tahap 4: Analisis — Keputusan Berbasis Data</h4>
+          <p class="lang-en">ZOHO Analytics connects to 250+ data sources — CRM, ERP, marketing platforms, eCommerce, and financial tools — giving leadership a single source of truth. Zia AI proactively surfaces anomalies and opportunities you'd otherwise miss.</p>
+          <p class="lang-id" style="display:none">ZOHO Analytics terhubung ke 250+ sumber data — CRM, ERP, platform pemasaran, e-commerce, dan alat keuangan — memberikan kepemimpinan satu sumber kebenaran. Zia AI secara proaktif menampilkan anomali dan peluang yang mungkin terlewatkan.</p>
+          <span class="step-zoho">🛠 ZOHO Analytics · Zia AI · DataPrep</span>
+        </div>
+      </div>
+      <div class="journey-step">
+        <div class="step-dot">🚀</div>
+        <div class="step-content">
+          <h4 class="lang-en">Stage 5: Scale — Grow Without Friction</h4>
+          <h4 class="lang-id" style="display:none">Tahap 5: Skala — Tumbuh Tanpa Hambatan</h4>
+          <p class="lang-en">ZOHO One grows with your business. Add modules, users, and territories without re-platforming. Companies reaching this stage report 41% ROI within 2 years and 610% ROI over 5 years in manufacturing benchmarks.</p>
+          <p class="lang-id" style="display:none">ZOHO One tumbuh bersama bisnis Anda. Tambahkan modul, pengguna, dan wilayah tanpa ganti platform. Perusahaan yang mencapai tahap ini melaporkan ROI 41% dalam 2 tahun dan ROI 610% dalam 5 tahun.</p>
+          <span class="step-zoho">🛠 ZOHO One · ZOHO Marketplace</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: ZOHO PRODUCT DEEP DIVE -->
+<section>
+  <div class="container">
+    <div class="section-label">ZOHO Solutions</div>
+    <div class="lang-en">
+      <h2>Four ZOHO Pillars of Enterprise Transformation</h2>
+      <p class="section-desc">ZOHO's suite doesn't just digitize — it transforms. Each product area targets a specific enterprise pain point with measurable impact.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>Empat Pilar ZOHO untuk Transformasi Perusahaan</h2>
+      <p class="section-desc">Suite ZOHO tidak hanya mendigitalisasi — tetapi juga mentransformasi. Setiap area produk menargetkan titik nyeri spesifik perusahaan dengan dampak terukur.</p>
+    </div>
+
+    <div class="zoho-grid">
+      <!-- CRM -->
+      <div class="zoho-card crm">
+        <span class="zoho-tag">🎯 Sales & Customer</span>
+        <h3 class="lang-en">ZOHO CRM & Sales Intelligence</h3>
+        <h3 class="lang-id" style="display:none">ZOHO CRM & Kecerdasan Penjualan</h3>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">The #1 DX challenge for enterprise sales teams is fragmented customer data. ZOHO CRM's Zia AI forecasts deal outcomes, prioritizes leads, and surfaces churn risks before they become losses.</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Tantangan DX nomor 1 tim penjualan perusahaan adalah data pelanggan yang terfragmentasi. Zia AI ZOHO CRM meramalkan hasil deal, memprioritaskan prospek, dan mendeteksi risiko churn sebelum menjadi kerugian.</p>
+        <ul class="product-list">
+          <li>ZOHO CRM — AI-powered pipeline management</li>
+          <li>ZOHO SalesIQ — Visitor tracking & live chat</li>
+          <li>ZOHO Bigin — CRM for SME teams</li>
+          <li>ZOHO Desk — Omnichannel customer support</li>
+          <li>ZOHO Marketing Automation</li>
+        </ul>
+        <div class="roi-badge">
+          <strong class="lang-en">250,000+ businesses</strong>
+          <strong class="lang-id" style="display:none">250.000+ bisnis</strong>
+          <span class="lang-en"> adopted ZOHO CRM in 2024 — 30% YoY growth</span>
+          <span class="lang-id" style="display:none"> mengadopsi ZOHO CRM di 2024 — pertumbuhan 30% YoY</span>
+        </div>
+      </div>
+
+      <!-- FINANCE -->
+      <div class="zoho-card finance">
+        <span class="zoho-tag">💰 Finance & Operations</span>
+        <h3 class="lang-en">ZOHO Finance Suite</h3>
+        <h3 class="lang-id" style="display:none">Suite Keuangan ZOHO</h3>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">Manual invoicing, disconnected expense tracking, and delayed reconciliation cost enterprises weeks of finance-team productivity per quarter. ZOHO's finance stack closes this gap end-to-end.</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Invoicing manual, pelacakan pengeluaran yang tidak terhubung, dan rekonsiliasi yang tertunda menghabiskan berminggu-minggu produktivitas tim keuangan per kuartal. Stack keuangan ZOHO menutup kesenjangan ini dari ujung ke ujung.</p>
+        <ul class="product-list">
+          <li>ZOHO Books — Cloud accounting & invoicing</li>
+          <li>ZOHO Expense — Automated expense reports</li>
+          <li>ZOHO Payroll — Payroll automation (Indonesia-compliant)</li>
+          <li>ZOHO Inventory — Multi-warehouse management</li>
+          <li>ZOHO Sign — Digital contract signing</li>
+        </ul>
+        <div class="roi-badge">
+          <strong class="lang-en">60% faster</strong>
+          <strong class="lang-id" style="display:none">60% lebih cepat</strong>
+          <span class="lang-en"> month-end close reported by ZOHO Books users</span>
+          <span class="lang-id" style="display:none"> penutupan akhir bulan dilaporkan pengguna ZOHO Books</span>
+        </div>
+      </div>
+
+      <!-- ANALYTICS -->
+      <div class="zoho-card analytics">
+        <span class="zoho-tag">📊 Analytics & AI</span>
+        <h3 class="lang-en">ZOHO Analytics & Business Intelligence</h3>
+        <h3 class="lang-id" style="display:none">ZOHO Analytics & Kecerdasan Bisnis</h3>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">In 2026, data-driven enterprises outperform peers by 3× in profitability. ZOHO Analytics with 250+ native connectors and Zia AI gives every decision-maker a real-time dashboard — no data team required.</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Di 2026, perusahaan berbasis data mengungguli pesaing 3× dalam profitabilitas. ZOHO Analytics dengan 250+ konektor native dan Zia AI memberikan dashboard real-time kepada setiap pengambil keputusan — tanpa perlu tim data khusus.</p>
+        <ul class="product-list">
+          <li>ZOHO Analytics — BI dashboards & reports</li>
+          <li>ZOHO DataPrep — AI-powered data preparation</li>
+          <li>Zia AI — Natural language querying</li>
+          <li>50+ new connectors in 2026 roadmap</li>
+          <li>Embedded analytics for custom apps</li>
+        </ul>
+        <div class="roi-badge">
+          <strong class="lang-en">250+ data sources</strong>
+          <strong class="lang-id" style="display:none">250+ sumber data</strong>
+          <span class="lang-en"> — ERP, CRM, marketing, eCommerce, databases</span>
+          <span class="lang-id" style="display:none"> — ERP, CRM, pemasaran, e-commerce, database</span>
+        </div>
+      </div>
+
+      <!-- PEOPLE/HR -->
+      <div class="zoho-card people">
+        <span class="zoho-tag">👥 People & HR</span>
+        <h3 class="lang-en">ZOHO People & HR Management</h3>
+        <h3 class="lang-id" style="display:none">ZOHO People & Manajemen SDM</h3>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">With 55% of companies facing talent gaps, HR digitization is no longer back-office — it's a front-line competitive advantage. ZOHO People manages the full employee lifecycle in one platform.</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Dengan 55% perusahaan menghadapi kesenjangan talenta, digitalisasi SDM bukan lagi fungsi back-office — ini keunggulan kompetitif garis depan. ZOHO People mengelola siklus hidup karyawan penuh dalam satu platform.</p>
+        <ul class="product-list">
+          <li>ZOHO People — Attendance, leave, performance</li>
+          <li>ZOHO Recruit — AI-powered talent acquisition</li>
+          <li>ZOHO Cliq — Team communication & collaboration</li>
+          <li>ZOHO Learn — Employee training platform</li>
+          <li>ZOHO Connect — Internal social network</li>
+        </ul>
+        <div class="roi-badge">
+          <strong class="lang-en">HR onboarding</strong>
+          <strong class="lang-id" style="display:none">Onboarding SDM</strong>
+          <span class="lang-en"> reduced from 2 weeks to 2 days with ZOHO People automation</span>
+          <span class="lang-id" style="display:none"> berkurang dari 2 minggu menjadi 2 hari dengan otomasi ZOHO People</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: ARCHITECTURE DIAGRAM -->
+<section style="background: var(--bg);">
+  <div class="container">
+    <div class="section-label">Platform Architecture</div>
+    <div class="lang-en">
+      <h2>How ZOHO Connects Everything</h2>
+      <p class="section-desc">Unlike point solutions that create new silos, ZOHO One is a unified operating system for your business — where every app shares data, every workflow crosses departments, and every insight is complete.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>Bagaimana ZOHO Menghubungkan Segalanya</h2>
+      <p class="section-desc">Tidak seperti solusi point yang menciptakan silo baru, ZOHO One adalah sistem operasi bisnis yang terpadu — di mana setiap aplikasi berbagi data, setiap alur kerja lintas departemen, dan setiap wawasan lengkap.</p>
+    </div>
+
+    <div class="diagram-section">
+      <h3 class="lang-en">ZOHO One — Integrated Enterprise Architecture</h3>
+      <h3 class="lang-id" style="display:none">ZOHO One — Arsitektur Perusahaan Terintegrasi</h3>
+      <p class="lang-en">All departments share a single data layer — real-time sync, no manual exports needed.</p>
+      <p class="lang-id" style="display:none">Semua departemen berbagi satu lapisan data — sinkronisasi real-time, tanpa ekspor manual yang diperlukan.</p>
+
+      <svg viewBox="0 0 900 440" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:900px;min-width:500px;font-family:Inter,sans-serif;">
+        <defs>
+          <linearGradient id="centerGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#1A1A2E"/>
+            <stop offset="100%" stop-color="#0F3460"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Center Hub -->
+        <circle cx="450" cy="220" r="80" fill="url(#centerGrad)" opacity="0.95"/>
+        <circle cx="450" cy="220" r="88" fill="none" stroke="#E8272E" stroke-width="2" stroke-dasharray="8,4" opacity="0.6"/>
+        <text x="450" y="205" text-anchor="middle" font-size="28" fill="white">⚡</text>
+        <text x="450" y="228" text-anchor="middle" font-size="14" font-weight="800" fill="white">ZOHO ONE</text>
+        <text x="450" y="245" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)">Unified Data Layer</text>
+        <text x="450" y="260" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)">+ Zia AI Engine</text>
+
+        <!-- Connecting lines from center to nodes -->
+        <!-- Top -->
+        <line x1="450" y1="135" x2="450" y2="62" stroke="#E8272E" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Top-Right -->
+        <line x1="510" y1="160" x2="680" y2="90" stroke="#0A5DA8" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Right -->
+        <line x1="528" y1="220" x2="720" y2="220" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Bottom-Right -->
+        <line x1="510" y1="280" x2="680" y2="350" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Bottom -->
+        <line x1="450" y1="305" x2="450" y2="378" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Bottom-Left -->
+        <line x1="390" y1="280" x2="220" y2="350" stroke="#00A5A8" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Left -->
+        <line x1="372" y1="220" x2="180" y2="220" stroke="#EC4899" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+        <!-- Top-Left -->
+        <line x1="390" y1="160" x2="220" y2="90" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.5"/>
+
+        <!-- Node: CRM (Top) -->
+        <rect x="360" y="10" width="180" height="50" rx="10" fill="#FEF2F2" stroke="#E8272E" stroke-width="2"/>
+        <text x="450" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">🎯 ZOHO CRM</text>
+        <text x="450" y="48" text-anchor="middle" font-size="10" fill="#64748b">Sales · SalesIQ · Desk</text>
+
+        <!-- Node: Analytics (Top-Right) -->
+        <rect x="630" y="48" width="200" height="50" rx="10" fill="#EFF6FF" stroke="#0A5DA8" stroke-width="2"/>
+        <text x="730" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">📊 ZOHO Analytics</text>
+        <text x="730" y="86" text-anchor="middle" font-size="10" fill="#64748b">BI · DataPrep · Reports</text>
+
+        <!-- Node: Automation (Right) -->
+        <rect x="730" y="195" width="175" height="50" rx="10" fill="#ECFDF5" stroke="#10b981" stroke-width="2"/>
+        <text x="817" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">⚙ ZOHO Flow</text>
+        <text x="817" y="233" text-anchor="middle" font-size="10" fill="#64748b">Workflow Automation</text>
+
+        <!-- Node: Finance (Bottom-Right) -->
+        <rect x="630" y="340" width="200" height="50" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+        <text x="730" y="361" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">💰 ZOHO Books</text>
+        <text x="730" y="378" text-anchor="middle" font-size="10" fill="#64748b">Finance · Expense · Payroll</text>
+
+        <!-- Node: Custom Apps (Bottom) -->
+        <rect x="345" y="385" width="210" height="50" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+        <text x="450" y="406" text-anchor="middle" font-size="13" font-weight="700" fill="#7C3AED">🛠 ZOHO Creator</text>
+        <text x="450" y="423" text-anchor="middle" font-size="10" fill="#64748b">Custom Apps · Low-Code</text>
+
+        <!-- Node: People/HR (Bottom-Left) -->
+        <rect x="70" y="340" width="200" height="50" rx="10" fill="#F0FDFA" stroke="#00A5A8" stroke-width="2"/>
+        <text x="170" y="361" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">👥 ZOHO People</text>
+        <text x="170" y="378" text-anchor="middle" font-size="10" fill="#64748b">HR · Recruit · Payroll</text>
+
+        <!-- Node: Marketing (Left) -->
+        <rect x="0" y="195" width="185" height="50" rx="10" fill="#FDF2F8" stroke="#EC4899" stroke-width="2"/>
+        <text x="93" y="216" text-anchor="middle" font-size="13" font-weight="700" fill="#db2777">📣 ZOHO Marketing</text>
+        <text x="93" y="233" text-anchor="middle" font-size="10" fill="#64748b">Campaigns · Social · SEO</text>
+
+        <!-- Node: Projects (Top-Left) -->
+        <rect x="70" y="48" width="200" height="50" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+        <text x="170" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">📋 ZOHO Projects</text>
+        <text x="170" y="86" text-anchor="middle" font-size="10" fill="#64748b">Projects · Sprints · BugTracker</text>
+      </svg>
+    </div>
+
+    <blockquote>
+      <span class="lang-en">"The most significant shift in 2026 isn't choosing individual tools — it's choosing a platform that removes the cost of integration. ZOHO One does this at a price point that makes enterprise-grade operations accessible to Indonesia's growing mid-market."</span>
+      <span class="lang-id" style="display:none">"Pergeseran terpenting di 2026 bukan memilih alat individual — melainkan memilih platform yang menghilangkan biaya integrasi. ZOHO One melakukan ini pada titik harga yang membuat operasi kelas perusahaan terjangkau bagi pasar menengah Indonesia yang terus berkembang."</span>
+      <cite>— STT Solusindo Digital Strategy Team</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- SECTION 5: ROI & STATS -->
+<section style="padding: 48px 5%;">
+  <div class="container">
+    <div class="roi-section">
+      <div class="section-label" style="color: var(--accent);">Proven Results</div>
+      <div class="lang-en">
+        <h2 style="color:white;">What ZOHO Customers Actually Achieve</h2>
+        <p style="color:rgba(255,255,255,0.75);max-width:600px;margin-bottom:0;">Real numbers from ZOHO implementations across mid and large enterprises — not projections, but verified outcomes.</p>
+      </div>
+      <div class="lang-id" style="display:none">
+        <h2 style="color:white;">Apa yang Benar-Benar Dicapai Pelanggan ZOHO</h2>
+        <p style="color:rgba(255,255,255,0.75);max-width:600px;margin-bottom:0;">Angka nyata dari implementasi ZOHO di perusahaan menengah dan besar — bukan proyeksi, melainkan hasil terverifikasi.</p>
+      </div>
+      <div class="roi-grid">
+        <div class="roi-item">
+          <div class="roi-num">610%</div>
+          <div class="roi-label lang-en">ROI with ZOHO One (Manufacturing)</div>
+          <div class="roi-label lang-id" style="display:none">ROI dengan ZOHO One (Manufaktur)</div>
+        </div>
+        <div class="roi-item">
+          <div class="roi-num">40%</div>
+          <div class="roi-label lang-en">Faster process times (Logistics)</div>
+          <div class="roi-label lang-id" style="display:none">Waktu proses lebih cepat (Logistik)</div>
+        </div>
+        <div class="roi-item">
+          <div class="roi-num">$750K</div>
+          <div class="roi-label lang-en">Annual sales productivity gain</div>
+          <div class="roi-label lang-id" style="display:none">Peningkatan produktivitas penjualan tahunan</div>
+        </div>
+        <div class="roi-item">
+          <div class="roi-num">63%</div>
+          <div class="roi-label lang-en">Orgs improve performance post-DX</div>
+          <div class="roi-label lang-id" style="display:none">Organisasi tingkatkan kinerja pasca-DX</div>
+        </div>
+        <div class="roi-item">
+          <div class="roi-num">2 yrs</div>
+          <div class="roi-label lang-en">Average ROI payback period</div>
+          <div class="roi-label lang-id" style="display:none">Rata-rata periode pengembalian ROI</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: COMPARISON -->
+<section style="background: var(--bg);">
+  <div class="container">
+    <div class="section-label">Why ZOHO</div>
+    <div class="lang-en">
+      <h2>ZOHO vs. Multi-Vendor Approach</h2>
+      <p class="section-desc">Many enterprises default to assembling 5–10 best-of-breed tools. Here's why that strategy fails — and why ZOHO One wins.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>ZOHO vs. Pendekatan Multi-Vendor</h2>
+      <p class="section-desc">Banyak perusahaan memilih merakit 5–10 alat terbaik di kelasnya. Inilah mengapa strategi itu gagal — dan mengapa ZOHO One menang.</p>
+    </div>
+
+    <style>
+      .compare-table .criteria-cell { min-width: 180px; }
+      .compare-table th.col-vendor { background: rgba(239,68,68,.15); color: #fca5a5; }
+      .compare-table th.col-zoho   { background: rgba(16,185,129,.15); color: #6ee7b7; }
+      .compare-table td.col-vendor { color: var(--txt-muted); }
+      .compare-table td.col-zoho   { color: var(--txt); }
+      .compare-table td.col-zoho .check { color: var(--success); font-weight: 700; margin-right: 4px; }
+      .compare-table td.col-vendor .cross { color: #f87171; margin-right: 4px; }
+      .compare-table tr:hover td { background: rgba(99,102,241,.08) !important; }
+    </style>
+
+    <div style="overflow-x:auto;">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th class="criteria-cell">
+              <span class="lang-en">Criteria</span>
+              <span class="lang-id" style="display:none">Kriteria</span>
+            </th>
+            <th class="col-vendor">
+              <span class="lang-en">⚠ Multi-Vendor Stack</span>
+              <span class="lang-id" style="display:none">⚠ Banyak Vendor Terpisah</span>
+            </th>
+            <th class="col-zoho">
+              <span class="lang-en">✦ ZOHO One Platform</span>
+              <span class="lang-id" style="display:none">✦ Platform ZOHO One</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- ROW 1: Integration Cost -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Integration Cost</strong>
+              <strong class="lang-id" style="display:none">Biaya Integrasi</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> High — custom APIs, middleware &amp; ongoing maintenance</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Tinggi — API kustom, middleware, dan pemeliharaan berkelanjutan</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Native integration — zero middleware needed</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Integrasi native — tanpa middleware sama sekali</span>
+            </td>
+          </tr>
+
+          <!-- ROW 2: Data Consistency -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Data Consistency</strong>
+              <strong class="lang-id" style="display:none">Konsistensi Data</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Fragmented — syncing errors, stale data across tools</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Terfragmentasi — error sinkronisasi, data kadaluarsa antar tools</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Single source of truth, real-time across all modules</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Satu sumber data yang akurat, real-time di semua modul</span>
+            </td>
+          </tr>
+
+          <!-- ROW 3: Total Cost of Ownership -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Total Cost of Ownership</strong>
+              <strong class="lang-id" style="display:none">Total Biaya Kepemilikan</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> High — multiple licenses, integration dev &amp; support contracts</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Tinggi — banyak lisensi, biaya dev integrasi, dan kontrak dukungan</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> One subscription covers all 55+ apps — up to 70% cheaper than Salesforce</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Satu langganan mencakup 55+ aplikasi — hingga 70% lebih murah dari Salesforce</span>
+            </td>
+          </tr>
+
+          <!-- ROW 4: AI Capability -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">AI Capability</strong>
+              <strong class="lang-id" style="display:none">Kemampuan AI</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Siloed per tool — no cross-data AI insights possible</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Terisolasi per alat — tidak ada wawasan AI lintas data</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Zia AI reads across CRM, Finance, HR, and Analytics simultaneously</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Zia AI membaca lintas CRM, Keuangan, SDM, dan Analitik secara bersamaan</span>
+            </td>
+          </tr>
+
+          <!-- ROW 5: Vendor Risk -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Vendor Risk</strong>
+              <strong class="lang-id" style="display:none">Risiko Vendor</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> High — each vendor can unilaterally change pricing or drop features</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Tinggi — setiap vendor bisa ubah harga atau hapus fitur kapan saja</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> ZOHO is bootstrapped &amp; private — stable, long-term, no VC pressure</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> ZOHO bootstrapped &amp; swasta — stabil, jangka panjang, tanpa tekanan investor</span>
+            </td>
+          </tr>
+
+          <!-- ROW 6: User Experience -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">User Experience</strong>
+              <strong class="lang-id" style="display:none">Pengalaman Pengguna</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Inconsistent — staff must learn multiple UIs, logins &amp; workflows</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Tidak konsisten — staf harus belajar banyak antarmuka, login, dan alur kerja</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Unified UX, single sign-on, consistent design language across all apps</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> UX terpadu, single sign-on, bahasa desain konsisten di semua aplikasi</span>
+            </td>
+          </tr>
+
+          <!-- ROW 7: Scale & Compliance -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Scale &amp; Compliance</strong>
+              <strong class="lang-id" style="display:none">Skala &amp; Kepatuhan</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Complex — compliance must be audited vendor by vendor</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Kompleks — kepatuhan harus diaudit vendor per vendor</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> GDPR, SOC2, ISO 27001 certified across the entire suite</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Bersertifikat GDPR, SOC2, ISO 27001 di seluruh suite</span>
+            </td>
+          </tr>
+
+          <!-- ROW 8: Implementation Speed -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Implementation Speed</strong>
+              <strong class="lang-id" style="display:none">Kecepatan Implementasi</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Slow — each tool requires separate procurement, setup &amp; training</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Lambat — setiap alat membutuhkan pengadaan, setup, dan pelatihan terpisah</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Go-live in 90 days — unified onboarding, shared data migration</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Go-live dalam 90 hari — onboarding terpadu, migrasi data bersama</span>
+            </td>
+          </tr>
+
+          <!-- ROW 9: Customization -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Customization</strong>
+              <strong class="lang-id" style="display:none">Kustomisasi</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Limited by each vendor's roadmap — cross-tool custom workflows require heavy dev</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Terbatas oleh roadmap setiap vendor — workflow lintas alat butuh banyak pengembangan</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> ZOHO Creator &amp; Deluge scripting — build custom apps &amp; workflows without a dev team</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> ZOHO Creator &amp; Deluge scripting — bangun aplikasi &amp; alur kerja kustom tanpa tim developer</span>
+            </td>
+          </tr>
+
+          <!-- ROW 10: Support & Accountability -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Support &amp; Accountability</strong>
+              <strong class="lang-id" style="display:none">Dukungan &amp; Akuntabilitas</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Fragmented support — vendors blame each other when integration breaks</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Dukungan terfragmentasi — vendor saling menyalahkan ketika integrasi bermasalah</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> One partner, one contract — STT Solusindo owns end-to-end responsibility</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Satu mitra, satu kontrak — STT Solusindo bertanggung jawab penuh dari ujung ke ujung</span>
+            </td>
+          </tr>
+
+          <!-- ROW 11: Mobile & Remote Access -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Mobile &amp; Remote Access</strong>
+              <strong class="lang-id" style="display:none">Akses Mobile &amp; Remote</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Inconsistent mobile apps — some tools lack offline or mobile support entirely</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Aplikasi mobile tidak konsisten — beberapa alat tidak mendukung offline atau mobile sama sekali</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Full-featured mobile apps for all modules — iOS &amp; Android, including offline mode</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Aplikasi mobile lengkap untuk semua modul — iOS &amp; Android, termasuk mode offline</span>
+            </td>
+          </tr>
+
+          <!-- ROW 12: Suitable for Indonesia Market -->
+          <tr>
+            <td class="criteria-cell">
+              <strong class="lang-en">Indonesia Market Fit</strong>
+              <strong class="lang-id" style="display:none">Kesesuaian Pasar Indonesia</strong>
+            </td>
+            <td class="col-vendor">
+              <span class="lang-en"><span class="cross">✗</span> Many global tools lack local payment, tax (PPn), or BahasaIndonesia support</span>
+              <span class="lang-id" style="display:none"><span class="cross">✗</span> Banyak alat global tidak mendukung pembayaran lokal, pajak (PPn), atau Bahasa Indonesia</span>
+            </td>
+            <td class="col-zoho">
+              <span class="lang-en"><span class="check">✓</span> Localized for Indonesia — supports Rupiah, PPn tax, Bahasa Indonesia UI &amp; local data residency</span>
+              <span class="lang-id" style="display:none"><span class="check">✓</span> Dilokalisasi untuk Indonesia — mendukung Rupiah, pajak PPn, UI Bahasa Indonesia &amp; residensi data lokal</span>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Summary callout -->
+    <div style="margin-top:28px;background:var(--bg-card);border:1px solid var(--accent);border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+      <div style="font-size:28px;line-height:1;">🏆</div>
+      <div>
+        <div style="font-weight:700;color:var(--accent-lt);margin-bottom:4px;">
+          <span class="lang-en">Bottom Line: 12 criteria. ZOHO One wins all 12.</span>
+          <span class="lang-id" style="display:none">Kesimpulan: 12 kriteria. ZOHO One unggul di semua 12.</span>
+        </div>
+        <div style="font-size:13px;color:var(--txt-muted);">
+          <span class="lang-en">No middleware. No finger-pointing. No hidden costs. One platform, one partner — STT Solusindo.</span>
+          <span class="lang-id" style="display:none">Tanpa middleware. Tanpa saling menyalahkan. Tanpa biaya tersembunyi. Satu platform, satu mitra — STT Solusindo.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7: GETTING STARTED -->
+<section>
+  <div class="container">
+    <div class="section-label">Getting Started</div>
+    <div class="lang-en">
+      <h2>Your 90-Day Transformation Quick-Start</h2>
+      <p class="section-desc">STT Solusindo helps you move from assessment to live system in 90 days — without disrupting your existing operations.</p>
+    </div>
+    <div class="lang-id" style="display:none">
+      <h2>Quick-Start Transformasi 90 Hari Anda</h2>
+      <p class="section-desc">STT Solusindo membantu Anda bergerak dari penilaian ke sistem langsung dalam 90 hari — tanpa mengganggu operasi yang ada.</p>
+    </div>
+
+    <div style="display:grid;gap:20px;margin-top:32px;" class="three-col">
+      <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
+        <div style="font-size:36px;margin-bottom:12px;">📋</div>
+        <div style="font-size:12px;font-weight:700;color:var(--primary);margin-bottom:6px;">BULAN 1 / MONTH 1</div>
+        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Discovery & Design</h4>
+        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Penemuan & Desain</h4>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">Process audit, requirement mapping, ZOHO module selection, data migration planning</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Audit proses, pemetaan kebutuhan, pemilihan modul ZOHO, perencanaan migrasi data</p>
+      </div>
+      <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
+        <div style="font-size:36px;margin-bottom:12px;">⚙️</div>
+        <div style="font-size:12px;font-weight:700;color:var(--zoho-blue);margin-bottom:6px;">BULAN 2 / MONTH 2</div>
+        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Configure & Integrate</h4>
+        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Konfigurasi & Integrasi</h4>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">ZOHO setup, custom workflows, data migration, user training, parallel run testing</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Setup ZOHO, alur kerja kustom, migrasi data, pelatihan pengguna, pengujian paralel</p>
+      </div>
+      <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
+        <div style="font-size:36px;margin-bottom:12px;">🚀</div>
+        <div style="font-size:12px;font-weight:700;color:var(--success);margin-bottom:6px;">BULAN 3 / MONTH 3</div>
+        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Go Live & Optimize</h4>
+        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Go Live & Optimasi</h4>
+        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">Full go-live, dashboard setup, team adoption support, 30-day hypercare</p>
+        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Go live penuh, setup dashboard, dukungan adopsi tim, hypercare 30 hari</p>
+      </div>
+    </div>
+
+    <style>.three-col{grid-template-columns:repeat(3,1fr);}@media(max-width:640px){.three-col{grid-template-columns:1fr;}}</style>
+  </div>
+</section>
+
+<!-- SHARE ROW -->
+<div style="padding:0 5%;">
+  <div class="container">
+    <div class="share-row">
+      <span class="share-label lang-en">Share this article:</span>
+      <span class="share-label lang-id" style="display:none">Bagikan artikel ini:</span>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsolusindotama.com%2Fblog%2F20260527.html" target="_blank" rel="noopener" class="share-btn linkedin">LinkedIn</a>
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsolusindotama.com%2Fblog%2F20260527.html&text=Digital%20Transformation%20with%20ZOHO" target="_blank" rel="noopener" class="share-btn twitter">Twitter/X</a>
+      <a href="https://wa.me/?text=https%3A%2F%2Fsolusindotama.com%2Fblog%2F20260527.html" target="_blank" rel="noopener" class="share-btn wa">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- AUTHOR BOX -->
+<div style="padding:0 5% 40px;">
+  <div class="container">
+    <div class="author-box">
+      <div class="author-avatar">M</div>
+      <div>
+        <h4>STT Solusindo Editorial Team</h4>
+        <p class="role">ZOHO Authorized Partner Indonesia · Digital Transformation Consultants</p>
+        <p class="lang-en">STT Solusindo is Indonesia's trusted ZOHO partner, helping mid-size and enterprise companies design, implement, and optimize their digital transformation journey with ZOHO's integrated suite. With hands-on implementation expertise across CRM, Finance, HR, and Analytics, we deliver business outcomes — not just software installations.</p>
+        <p class="lang-id" style="display:none">STT Solusindo adalah mitra ZOHO terpercaya Indonesia, membantu perusahaan menengah dan enterprise merancang, mengimplementasikan, dan mengoptimalkan perjalanan transformasi digital mereka dengan suite terintegrasi ZOHO. Dengan keahlian implementasi langsung di CRM, Keuangan, SDM, dan Analitik, kami menghadirkan hasil bisnis — bukan sekadar instalasi perangkat lunak.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="lang-en">
+    <h2>Ready to Transform Your Enterprise?</h2>
+    <p>Book a free 60-minute consultation with STT Solusindo's ZOHO specialists. We'll map your transformation journey and show you a live ZOHO demo tailored to your industry.</p>
+  </div>
+  <div class="lang-id" style="display:none">
+    <h2>Siap Mentransformasi Perusahaan Anda?</h2>
+    <p>Pesan konsultasi gratis 60 menit dengan spesialis ZOHO STT Solusindo. Kami akan memetakan perjalanan transformasi Anda dan menampilkan demo ZOHO langsung yang disesuaikan dengan industri Anda.</p>
+  </div>
+  <div class="cta-buttons">
+    <a href="https://solusindotama.com/contact" class="cta-btn-primary lang-en">📅 Book Free Consultation</a>
+    <a href="https://solusindotama.com/contact" class="cta-btn-primary lang-id" style="display:none">📅 Pesan Konsultasi Gratis</a>
+    <a href="https://solusindotama.com/contact" class="cta-btn-secondary lang-en">🎬 Request ZOHO Demo</a>
+    <a href="https://solusindotama.com/contact" class="cta-btn-secondary lang-id" style="display:none">🎬 Minta Demo ZOHO</a>
+  </div>
+</div>
+
+<div style="padding:0 5% 40px;">
+  <div class="container">
+    <div class="article-nav">
+      <a href="/blog/">← Kembali ke Blog</a>
+      <a href="/">Beranda Solusindo →</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="https://solusindotama.com">solusindotama.com</a>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (hamburger) {
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+  }
+
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick*="setLang(\'' + lang + '\')"], .lang-btn[onclick*="setLang(&#39;' + lang + '&#39;)"]').forEach(b => b.classList.add('active'));
+
+    document.querySelectorAll('.lang-en').forEach(el => {
+      el.style.display = (lang === 'en') ? '' : 'none';
+    });
+    document.querySelectorAll('.lang-id').forEach(el => {
+      el.style.display = (lang === 'id') ? '' : 'none';
+    });
+
+    document.documentElement.lang = (lang === 'en') ? 'en' : 'id';
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) {
+      pref = navigator.language && navigator.language.startsWith('id') ? 'id' : 'en';
+    }
+    if (pref === 'id') setLang('id');
+  })();
+</script>
+</body>
+</html>

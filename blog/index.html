@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Insight Digital Transformation | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Artikel dan panduan seputar implementasi Zoho, integrasi ERP, migrasi cloud, dan transformasi digital untuk perusahaan di Indonesia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://solusindotama.com/blog/" />
+  <meta property="og:title" content="Blog Transformasi Digital — Solusindo" />
+  <meta property="og:description" content="Panduan implementasi Zoho, integrasi ERP, migrasi cloud, dan strategi transformasi digital untuk enterprise Indonesia." />
+  <meta property="og:image" content="https://solusindotama.com/assets/blog/hero-blog.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Blog Transformasi Digital — Solusindo" />
+  <meta name="twitter:description" content="Panduan implementasi Zoho, integrasi ERP, migrasi cloud, dan strategi transformasi digital untuk enterprise Indonesia." />
+  <meta name="twitter:image" content="https://solusindotama.com/assets/blog/hero-blog.jpg" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://solusindotama.com/blog/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #6366F1; --accent-lt: #818CF8; --accent-glow: rgba(99,102,241,.12);
+      --cta: #F59E0B; --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt);
+      line-height: 1.7; overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: #D97706; }
+    .lang-toggle { display: flex; align-items: center; gap: 6px; margin-left: 1rem; }
+    .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,.15); border-radius: 6px; cursor: pointer; padding: 4px 7px; display: inline-flex; align-items: center; gap: 5px; color: var(--txt-muted); font-size: .75rem; font-weight: 600; transition: border-color .2s, color .2s; }
+    .lang-btn.active { border-color: var(--accent); color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 18px; height: 12px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+    .page-header {
+      padding: 140px 5% 60px; text-align: center; max-width: 720px; margin: 0 auto;
+      position: relative;
+    }
+    .page-header::before {
+      content: ''; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+      width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .page-header .label {
+      font-size: .78rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--accent); margin-bottom: .9rem;
+    }
+    .page-header h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; letter-spacing: -1px; margin-bottom: 1rem; line-height: 1.15; }
+    .page-header p { color: var(--txt-muted); font-size: 1.05rem; line-height: 1.8; max-width: 580px; margin: 0 auto; }
+    .hero-featured {
+      max-width: 1100px; margin: -30px auto 0; padding: 0 5%;
+      border-radius: var(--radius); overflow: hidden;
+    }
+    .hero-featured img {
+      width: 100%; height: auto; border-radius: var(--radius);
+      display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    }
+    @media (min-width: 641px) {
+      .hero-featured { margin-top: -40px; }
+      .hero-featured img { aspect-ratio: 21/9; object-fit: cover; border-radius: var(--radius); }
+    }
+    .blog-grid {
+      max-width: 1100px; margin: 0 auto; padding: 0 5% 80px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem;
+    }
+    .blog-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden;
+      transition: transform .25s, border-color .25s, box-shadow .25s;
+    }
+    .blog-card:hover { transform: translateY(-4px); border-color: rgba(99,102,241,.3); box-shadow: 0 12px 40px rgba(99,102,241,.08); }
+    .blog-card-thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .blog-card-body { padding: 1.75rem 1.75rem 1.75rem; margin-top: .5rem; }
+    .blog-card .tag {
+      display: inline-block; font-size: .65rem; font-weight: 800; letter-spacing: .08em;
+      text-transform: uppercase; background: rgba(99,102,241,.15); color: var(--accent-lt);
+      border-radius: 999px; padding: .2rem .6rem; margin-bottom: .65rem;
+    }
+    .blog-card .date { font-size: .75rem; color: var(--txt-muted); margin-bottom: .5rem; display: block; }
+    .blog-card h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: .6rem; line-height: 1.3; }
+    .blog-card h2 a { color: var(--txt); text-decoration: none; transition: color .2s; }
+    .blog-card h2 a:hover { color: var(--accent-lt); }
+    .blog-card p { color: var(--txt-muted); font-size: .85rem; line-height: 1.7; margin-bottom: 1rem; }
+    .blog-card .read-more {
+      font-size: .8rem; font-weight: 700; color: var(--accent-lt);
+      text-decoration: none; display: inline-flex; align-items: center; gap: .4rem; transition: gap .2s;
+    }
+    .blog-card .read-more:hover { gap: .65rem; }
+    .blog-empty {
+      text-align: center; padding: 4rem 2rem;
+      background: var(--bg-card); border: 1px dashed var(--border);
+      border-radius: var(--radius); grid-column: 1 / -1;
+    }
+    .blog-empty p { color: var(--txt-muted); font-size: .9rem; margin-bottom: .25rem; }
+    footer {
+      padding: 2.5rem 5%; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+    }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile {
+        display: none; position: fixed; top: 68px; left: 0; right: 0;
+        background: rgba(8,11,20,.97); backdrop-filter: blur(20px);
+        padding: 1.5rem 5%; border-bottom: 1px solid var(--border);
+        flex-direction: column; gap: 1rem; z-index: 99;
+      }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a {
+        color: var(--txt-muted); text-decoration: none; font-size: 1rem;
+        font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border);
+        transition: color .2s;
+      }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+      .blog-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog Transformasi Digital — Solusindo",
+    "url": "https://solusindotama.com/blog/",
+    "description": "Artikel dan panduan seputar implementasi Zoho, integrasi ERP, migrasi cloud, dan transformasi digital untuk perusahaan di Indonesia.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "PT Solusindo Total Teknikatama",
+      "url": "https://solusindotama.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://solusindotama.com/assets/logo-stt-palm.png"
+      }
+    },
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "position": 1,
+        "url": "https://solusindotama.com/blog/20260623.html",
+        "headline": "Satu Platform, Satu Juta Bisnis: Mengapa Zoho One Mengubah Lanskap Perusahaan Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 2,
+        "url": "https://solusindotama.com/blog/20260616.html",
+        "headline": "Zoho One: Platform Terpadu yang Menggerakkan Transformasi Digital Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 3,
+        "url": "https://solusindotama.com/blog/20260609.html",
+        "headline": "Zoho Analytics & AI: Revolusi Kecerdasan Bisnis Enterprise 2026"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 4,
+        "url": "https://solusindotama.com/blog/20260528.html",
+        "headline": "5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 5,
+        "url": "https://solusindotama.com/blog/20260602.html",
+        "headline": "Berhenti Menebak, Mulai Memahami: Zoho Analytics & Zia AI untuk Perusahaan Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 6,
+        "url": "https://solusindotama.com/blog/20260526.html",
+        "headline": "Era HR Lebih Cerdas: Bagaimana Zoho People, Recruit & Cliq Mengubah Manajemen Tenaga Kerja Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 7,
+        "url": "https://solusindotama.com/blog/zoho-implementation-indonesia/",
+        "headline": "Panduan Implementasi Zoho untuk Perusahaan Indonesia"
+      },
+      {
+        "@type": "BlogPosting",
+        "position": 8,
+        "url": "https://solusindotama.com/blog/20260527.html",
+        "headline": "Transformasi Digital dengan ZOHO — Dari Strategi ke Skala"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/"><span class="lang-id">Beranda</span><span class="lang-en">Home</span></a></li>
+    <li><a href="/#services"><span class="lang-id">Layanan</span><span class="lang-en">Services</span></a></li>
+    <li><a href="/#contact"><span class="lang-id">Kontak</span><span class="lang-en">Contact</span></a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.75rem;">
+    <a class="nav-cta" href="/#contact"><span class="lang-id">Konsultasi Gratis</span><span class="lang-en">Free Consultation</span></a>
+    <div class="lang-toggle">
+      <button class="lang-btn" id="btnId" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+      <button class="lang-btn" id="btnEn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+    </div>
+  </div>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/"><span class="lang-id">Beranda</span><span class="lang-en">Home</span></a>
+  <a href="/#services"><span class="lang-id">Layanan</span><span class="lang-en">Services</span></a>
+  <a href="/#contact"><span class="lang-id">Kontak</span><span class="lang-en">Contact</span></a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;"><span class="lang-id">Konsultasi Gratis</span><span class="lang-en">Free Consultation</span></a>
+</div>
+
+<div class="page-header">
+  <div class="label">Blog &amp; Insight</div>
+  <h1><span class="lang-id">Transformasi Digital untuk Enterprise Indonesia</span><span class="lang-en">Digital Transformation for Indonesian Enterprise</span></h1>
+  <p><span class="lang-id">Panduan praktis, studi kasus, dan strategi seputar implementasi Zoho, integrasi sistem, migrasi cloud, dan otomatisasi bisnis.</span><span class="lang-en">Practical guides, case studies, and strategies for Zoho implementation, systems integration, cloud migration, and business automation.</span></p>
+</div>
+
+<div class="hero-featured">
+  <picture>
+    <source srcset="/assets/blog/hero-blog.webp" type="image/webp" />
+    <img src="/assets/blog/hero-blog.jpg" alt="Tim konsultan IT sedang berdiskusi transformasi digital" loading="lazy" width="1100" height="734" />
+  </picture>
+</div>
+
+<div class="blog-grid">
+  <article class="blog-card">
+    <a href="/blog/zoho-erp-ai-trends-2026/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-ai-erp-trends-2026-09-20.jpg" alt="Playbook ERP 2026: Enam Tren AI yang Mengubah Sistem Enterprise — dan Bagaimana Zoho Sudah Mewujudkannya" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">ERP</span>
+        <span class="date">20 September 2026</span>
+        <h2>Playbook ERP 2026: Enam Tren AI yang Mengubah Sistem Enterprise — dan Bagaimana Zoho Sudah Mewujudkannya</h2>
+        <p>Para analis sepakat ERP kini dibangun ulang di sekitar agen AI yang bertindak. Kami mencocokkan prediksi McKinsey, Gartner, CIO &amp; IntelligentCIO dengan apa yang benar-benar sudah dirilis Zoho di 2026.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/skills-based-workforce-zoho-people-recruit/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/generated/skills-based-workforce-zoho-people-recruit-cover.svg" alt="Dari Jabatan ke Keterampilan: Membangun Tenaga Kerja Berbasis Data dengan Zoho People &amp; Recruit" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">HR &amp; People</span>
+        <span class="date">8 September 2026</span>
+        <h2>Dari Jabatan ke Keterampilan: Membangun Tenaga Kerja Berbasis Data dengan Zoho People &amp; Recruit</h2>
+        <p>Job titles are poor predictors of performance. Discover how Indonesian mid-enterprises can shift to skills-based hiring and development using Zoho People &amp; Recruit.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/otomasi-ap-ar-zoho-books-arus-kas/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/generated/otomasi-ap-ar-zoho-books-arus-kas-cover.svg" alt="Arus Kas Tanpa Tebak-tebakan: Otomasi AP/AR dengan Zoho" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">FinReport</span>
+        <span class="date">1 September 2026</span>
+        <h2>Arus Kas Tanpa Tebak-tebakan: Otomasi AP/AR dengan Zoho</h2>
+        <p>Tim keuangan yang menghubungkan Zoho Books, Expense, dan Inventory mendapatkan posisi kas real-time — bukan tebakan akhir bulan. Data benchmark 2026 dan panduan implementasi 90 hari.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/ai-crm-sales-intelligence-zoho-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/generated/ai-crm-sales-intelligence-zoho-indonesia-cover.svg" alt="Lebih dari Sekadar Pipeline: Bagaimana CRM Bertenaga AI Mengubah Kecerdasan Penjualan di 2026" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date">25 Agustus 2026</span>
+        <h2>Lebih dari Sekadar Pipeline: Bagaimana CRM Bertenaga AI Mengubah Kecerdasan Penjualan di 2026</h2>
+        <p>Tim penjualan yang memadukan CRM terpadu dengan AI agentic kini bisa memprediksi peluang terbaik sebelum deal dibuka. Pelajari cara Zoho CRM, SalesIQ, dan Desk bekerja bersama untuk perusahaan menengah Indonesia.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-one-transformasi-digital-perusahaan-menengah/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/generated/zoho-one-transformasi-digital-perusahaan-menengah-cover.svg" alt="Satu Platform, Satu Indonesia: Peta Jalan Transformasi Digital 2026 untuk Perusahaan Menengah" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date">18 Agustus 2026</span>
+        <h2>Satu Platform, Satu Indonesia: Peta Jalan Transformasi Digital 2026 untuk Perusahaan Menengah</h2>
+        <p>Pasar transformasi digital Indonesia tumbuh pesat — temukan bagaimana perusahaan menengah menggunakan Zoho One sebagai platform operasional terpadu di 2026.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-analytics-dataprep-zia-ai-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg" alt="Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Analytics</span>
+        <span class="date">11 Agustus 2026</span>
+        <h2>Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan</h2>
+        <p>Laporan statis kini digantikan analitik berbasis AI. Pelajari bagaimana Zoho Analytics, DataPrep, dan Zia AI membentuk satu alur otomatis dari data mentah hingga keputusan bisnis.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-people-recruit-cliq-hr-agentik/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/HR with AI Agent.png" alt="Dari Bot ke HR Agentik: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Siklus Hidup Karyawan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">HR &amp; People</span>
+        <span class="date">4 Agustus 2026</span>
+        <h2>Dari Bot ke HR Agentik: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Siklus Hidup Karyawan</h2>
+        <p>Tim HR Indonesia mulai meninggalkan admin manual menuju alur kerja otonom berbasis AI. Pelajari perubahan besar di 2026 dan rencana peluncuran 90 hari dengan Zoho People, Recruit &amp; Cliq.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-finance-close-otomasi-ai-2026/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/AI for Finance Ops - dark.jpeg" alt="Agen AI Bertemu Buku Besar: Panduan Zoho 2026 untuk Tutup Buku Lebih Cepat &amp; Minim Kesalahan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">FinReport</span>
+        <span class="date">28 Juli 2026</span>
+        <h2>Agen AI Bertemu Buku Besar: Panduan Zoho 2026 untuk Tutup Buku Lebih Cepat &amp; Minim Kesalahan</h2>
+        <p>How Zoho Books, Expense, Payroll, and Inventory work together in 2026 to automate the finance close cycle — fewer errors, faster reporting, and real AI-driven insights.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-people-plus-ai-hr-zia/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/0001-7743323827408395387.jpg" alt="Zia di Dalamnya: Bagaimana Zoho People Plus Mengubah HR Menjadi Mesin Pengalaman Karyawan Bertenaga AI" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">HR &amp; People</span>
+        <span class="date">23 Juli 2026</span>
+        <h2>Zia di Dalamnya: Bagaimana Zoho People Plus Mengubah HR Menjadi Mesin Pengalaman Karyawan Bertenaga AI</h2>
+        <p>Zoho People Plus now runs on Zia AI — covering every stage from hiring to exit, automating workflows, answering employee questions, and delivering workforce analytics in one connected platform.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-crm-hospitality-perhotelan-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg" alt="Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date">21 Juli 2026</span>
+        <h2>Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia</h2>
+        <p>Hotel Indonesia sudah punya booking engine — tapi data dari OTA, WhatsApp, dan deal korporat tetap terpisah. Zoho CRM menyatukannya menjadi satu lapisan sales yang terukur.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/rasa-group-private-ecommerce-platform/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/dripp-rasa-hero.jpg" alt="Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">ERP</span>
+        <span class="date">19 Juli 2026</span>
+        <h2>Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group</h2>
+        <p>Studi kasus: Solusindo membangun platform eCommerce privat RasaConnect untuk Rasa Group — sinkronisasi ganda ERP, harga bertingkat distributor, dan program afiliasi Driippreneurs.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-one-zia-agentic-ai-2026/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-one-zia-agentic-ai-2026-07-14.jpg" alt="Pergeseran Agentic: Bagaimana Agen Zia Otonom Menulis Ulang Playbook Zoho One" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date">14 Juli 2026</span>
+        <h2>Pergeseran Agentic: Bagaimana Agen Zia Otonom Menulis Ulang Playbook Zoho One</h2>
+        <p>Transformasi digital 2026 kini soal agen AI otonom yang bertindak sendiri di Zoho One — bukan sekadar dashboard. Panduan adopsi governance-first untuk perusahaan menengah Indonesia.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-dataprep-ai-kualitas-data-analytics/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/AI predictions.jpg" alt="Data Kotor, Keputusan Kotor: Menyelesaikan Krisis Kualitas Data Sebelum Sampai ke Dashboard" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Analytics</span>
+        <span class="date">7 Juli 2026</span>
+        <h2>Data Kotor, Keputusan Kotor: Menyelesaikan Krisis Kualitas Data Sebelum Sampai ke Dashboard</h2>
+        <p>Proyek BI sering gagal bukan karena dashboardnya buruk, melainkan karena datanya tidak dapat dipercaya. Pelajari bagaimana AI-powered data preparation menjadi lapisan terpenting dalam analytics stack perusahaan.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-finance-suite-otomasi-keuangan/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-finance-automation-2026-06-30.jpg" alt="Bagaimana Suite Keuangan ZOHO Menghapus Pekerjaan Manual dan Memangkas Biaya 76%" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date">30 Juni 2026</span>
+        <h2>Bagaimana Suite Keuangan ZOHO Menghapus Pekerjaan Manual dan Memangkas Biaya 76%</h2>
+        <p>ZOHO Books, Expense, Payroll, dan Inventory bekerja bersama untuk mengotomasi operasi keuangan — memangkas biaya faktur 76% dan mempercepat siklus 70%.</p>
+        <span class="read-more">Baca Selengkapnya &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260623.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-platform-transformation-2026-06-23.jpg" alt="Satu Platform, Satu Juta Bisnis: Mengapa Zoho One Mengubah Lanskap Perusahaan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date"><span class="lang-id">23 Juni 2026</span><span class="lang-en">June 23, 2026</span></span>
+        <h2><span class="lang-id">Satu Platform, Satu Juta Bisnis: Mengapa Zoho One Mengubah Lanskap Perusahaan Indonesia</span><span class="lang-en">One Platform, One Million Businesses: Why Zoho One Is Reshaping Indonesia's Enterprise Landscape</span></h2>
+        <p><span class="lang-id">Zoho melampaui 1 juta pelanggan berbayar di 2026 — pelajari apa artinya bagi perusahaan Indonesia yang menghadapi gelombang transformasi digital senilai $29 miliar.</span><span class="lang-en">Zoho surpassed 1 million paid customers in 2026 — learn what it means for Indonesian companies facing a $29 billion digital transformation wave.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260616.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-one-ekosistem-bisnis-2026-06-16.jpg" alt="Zoho One: Platform Terpadu yang Menggerakkan Transformasi Digital Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date"><span class="lang-id">16 Juni 2026</span><span class="lang-en">June 16, 2026</span></span>
+        <h2><span class="lang-id">Zoho One: Platform Terpadu yang Menggerakkan Transformasi Digital Indonesia</span><span class="lang-en">Zoho One: The Unified Platform Driving Indonesia's Digital Transformation</span></h2>
+        <p><span class="lang-id">Bagaimana ekosistem terpadu Zoho One membantu perusahaan Indonesia meraih ROI 439%, menghapus silo data, dan mengungguli kompetitor di era digital 2026.</span><span class="lang-en">How Zoho One's unified ecosystem helps Indonesian companies achieve 439% ROI, eliminate data silos, and outpace competitors in the 2026 digital era.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260609.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-analytics-bi-2026-06-09.jpg" alt="Zoho Analytics &amp; AI: Revolusi Kecerdasan Bisnis Enterprise 2026" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Analytics</span>
+        <span class="date"><span class="lang-id">9 Juni 2026</span><span class="lang-en">June 9, 2026</span></span>
+        <h2><span class="lang-id">Zoho Analytics &amp; AI: Revolusi Kecerdasan Bisnis Enterprise 2026</span><span class="lang-en">Zoho Analytics &amp; AI: The Enterprise Business Intelligence Revolution 2026</span></h2>
+        <p><span class="lang-id">Bagaimana Zoho Analytics, DataPrep, dan Zia AI mengubah pengambilan keputusan enterprise di 2026 — dilengkapi data ROI, studi kasus nyata, dan peta jalan implementasi 90 hari.</span><span class="lang-en">How Zoho Analytics, DataPrep, and Zia AI are transforming enterprise decision-making in 2026 — with real ROI data, live case studies, and a 90-day implementation roadmap.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260528.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg" alt="5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date"><span class="lang-id">28 Mei 2026</span><span class="lang-en">May 28, 2026</span></span>
+        <h2><span class="lang-id">5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia</span><span class="lang-en">5 Proven Zoho Analytics Dashboard Blueprints for Indonesia's Mid-Market</span></h2>
+        <p><span class="lang-id">Template siap pakai dan panduan konfigurasi nyata untuk tim Finance, Sales, HR, Operasional, dan Eksekutif — dibangun di Zoho Analytics dengan Zia AI.</span><span class="lang-en">Ready-to-use templates and real configuration guides for Finance, Sales, HR, Operations, and Executive teams — built on Zoho Analytics with Zia AI.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260602.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/hero-dashboard-v3.jpg" alt="Berhenti Menebak, Mulai Memahami: Zoho Analytics &amp; Zia AI untuk Perusahaan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Analytics</span>
+        <span class="date"><span class="lang-id">2 Juni 2026</span><span class="lang-en">June 2, 2026</span></span>
+        <h2><span class="lang-id">Berhenti Menebak, Mulai Memahami: Zoho Analytics &amp; Zia AI untuk Perusahaan Indonesia</span><span class="lang-en">Stop Guessing, Start Understanding: Zoho Analytics &amp; Zia AI for Indonesian Companies</span></h2>
+        <p><span class="lang-id">Bagaimana platform business intelligence berbasis AI mengubah data mentah menjadi keunggulan kompetitif — dengan angka ROI nyata dari laporan pasar BI 2026.</span><span class="lang-en">How AI-driven business intelligence transforms raw data into competitive advantage — backed by real ROI figures from the 2026 BI market report.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260526.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/assets/blog/hero-consulting.jpg" alt="Era HR Lebih Cerdas: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Manajemen Tenaga Kerja Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">HR &amp; People</span>
+        <span class="date"><span class="lang-id">26 Mei 2026</span><span class="lang-en">May 26, 2026</span></span>
+        <h2><span class="lang-id">Era HR Lebih Cerdas: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Manajemen Tenaga Kerja Indonesia</span><span class="lang-en">Smarter HR: How Zoho People, Recruit &amp; Cliq Are Transforming Indonesia's Workforce Management</span></h2>
+        <p><span class="lang-id">Temukan bagaimana Zoho People 5.0, Zoho Recruit, dan Zoho Cliq membantu perusahaan Indonesia memodernisasi HR — dari rekrutmen berbasis AI hingga payroll otomatis dan keterlibatan karyawan.</span><span class="lang-en">Discover how Zoho People 5.0, Zoho Recruit, and Zoho Cliq help Indonesian companies modernize HR — from AI-powered recruiting to automated payroll and employee engagement.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> &rarr;</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/zoho-implementation-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <source srcset="/assets/blog/thumb-zoho.webp" type="image/webp" />
+        <img src="/assets/blog/thumb-zoho.jpg" alt="Dashboard analitik Zoho CRM" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date"><span class="lang-id">25 Mei 2026</span><span class="lang-en">May 25, 2026</span></span>
+        <h2><span class="lang-id">Panduan Implementasi Zoho untuk Perusahaan Indonesia</span><span class="lang-en">Zoho Implementation Guide for Indonesian Companies</span></h2>
+        <p><span class="lang-id">Panduan lengkap implementasi Zoho CRM, Zoho Books, dan Zoho One untuk perusahaan menengah dan besar di Indonesia — dari tahap audit hingga go-live.</span><span class="lang-en">A complete guide to implementing Zoho CRM, Zoho Books, and Zoho One for mid-to-large enterprises in Indonesia — from audit to go-live.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> →</span>
+      </div>
+    </a>
+  </article>
+  <article class="blog-card">
+    <a href="/blog/20260527.html" style="text-decoration:none;color:inherit;display:block;">
+      <picture>
+        <img src="/blog/img/hero-strategy.jpg" alt="Tim diskusi strategi transformasi digital" class="blog-card-thumb" loading="lazy" width="600" height="400" />
+      </picture>
+      <div class="blog-card-body">
+        <span class="tag">Zoho</span>
+        <span class="date"><span class="lang-id">27 Mei 2026</span><span class="lang-en">May 27, 2026</span></span>
+        <h2><span class="lang-id">Transformasi Digital dengan ZOHO — Dari Strategi ke Skala</span><span class="lang-en">Digital Transformation with ZOHO — From Strategy to Scale</span></h2>
+        <p><span class="lang-id">Bagaimana platform terintegrasi dengan 55+ aplikasi menyelesaikan tantangan nyata transformasi digital perusahaan — dari CRM hingga Keuangan, SDM hingga Analitik.</span><span class="lang-en">How an integrated platform with 55+ applications solves real enterprise digital transformation challenges — from CRM to Finance, HR to Analytics.</span></p>
+        <span class="read-more"><span class="lang-id">Baca Selengkapnya</span><span class="lang-en">Read More</span> →</span>
+      </div>
+    </a>
+  </article>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="/">← <span class="lang-id">Kembali ke Beranda</span><span class="lang-en">Back to Home</span></a>
+</footer>
+</body>
+</html>
