@@ -9,7 +9,7 @@ Branch `main` diterbitkan ke Hostinger.
   `blog/index.html`; gambar di `blog/img/`. Blog dipindahkan dari solusindotama.com/blog pada 19 Desember 2026.
   Artikel baru: tambahkan folder, tambahkan kartunya, lalu jalankan `python3 tools/agentize.py`.
 - `.htaccess`: redirect dari URL blog lama berbasis tanggal ke URL slug
-- `stories/`, `use-cases/`: cerita sukses dan skenario solusi
+- `use-cases/`: skenario solusi
 - `agent-data.json`: layanan, cerita sukses dan kontak untuk MCP dan WebMCP
 
 Tampilan mengikuti solusindotama.com: semua halaman memakai `style.css` (tema gelap, font Inter), tanpa CSS di dalam

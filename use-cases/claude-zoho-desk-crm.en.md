@@ -19,7 +19,7 @@ A solution scenario, not a client story. Names and situations in the examples ar
 - Claude AI prepares summaries and drafts, the agent approves
 - Two integration patterns: the agent asks directly, or a new ticket triggers automation
 
-STT has already delivered Zoho Desk, chatbot integration and automation for an insurance client. See the  [Taspen Life story](../stories/taspen-life.html) .
+STT has already delivered Zoho Desk, chatbot integration and automation for an insurance client.
 
 One complaint, from arrival to resolution
 

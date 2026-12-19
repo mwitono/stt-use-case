@@ -19,7 +19,7 @@ Skenario solusi, bukan cerita klien. Nama dan situasi pada contoh bersifat fikti
 - Claude AI menyiapkan ringkasan dan draf, agen yang menyetujui
 - Dua pola integrasi: agen bertanya langsung, atau tiket baru memicu otomatisasi
 
-STT sudah menjalankan Zoho Desk, integrasi chatbot, dan otomasi untuk klien asuransi. Lihat  [cerita Taspen Life](../stories/taspen-life.html) .
+STT sudah menjalankan Zoho Desk, integrasi chatbot, dan otomasi untuk klien asuransi.
 
 Satu keluhan, dari masuk sampai selesai
 
