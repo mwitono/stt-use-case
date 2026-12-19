@@ -58,7 +58,7 @@
     .lang-btn .flag-wrap { display: block; width: 18px; height: 12px; border-radius: 2px; overflow: hidden; }
     .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
     .page-header {
-      padding: 140px 5% 60px; text-align: center; max-width: 720px; margin: 0 auto;
+      padding: 136px 5% 44px; text-align: center; max-width: 760px; margin: 0 auto;
       position: relative;
     }
     .page-header::before {
@@ -73,43 +73,42 @@
     }
     .page-header h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; letter-spacing: -1px; margin-bottom: 1rem; line-height: 1.15; }
     .page-header p { color: var(--txt-muted); font-size: 1.05rem; line-height: 1.8; max-width: 580px; margin: 0 auto; }
-    .hero-featured {
-      max-width: 1100px; margin: -30px auto 0; padding: 0 5%;
-      border-radius: var(--radius); overflow: hidden;
-    }
+    .hero-featured { max-width: 1100px; margin: 0 auto 3rem; padding: 0 5%; }
     .hero-featured img {
-      width: 100%; height: auto; border-radius: var(--radius);
-      display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+      width: 100%; height: auto; display: block;
+      aspect-ratio: 16/9; object-fit: cover; object-position: center 35%;
+      border-radius: var(--radius); box-shadow: 0 20px 60px rgba(0,0,0,.5);
     }
-    @media (min-width: 641px) {
-      .hero-featured { margin-top: -40px; }
-      .hero-featured img { aspect-ratio: 21/9; object-fit: cover; border-radius: var(--radius); }
-    }
+    @media (min-width: 641px) { .hero-featured img { aspect-ratio: 21/9; } }
     .blog-grid {
-      max-width: 1100px; margin: 0 auto; padding: 0 5% 80px;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem;
+      max-width: 1100px; margin: 0 auto; padding: 0 5% 5rem;
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; align-items: stretch;
     }
     .blog-card {
+      display: flex; flex-direction: column; min-width: 0;
       background: var(--bg-card); border: 1px solid var(--border);
       border-radius: var(--radius); overflow: hidden;
       transition: transform .25s, border-color .25s, box-shadow .25s;
     }
     .blog-card:hover { transform: translateY(-4px); border-color: rgba(99,102,241,.3); box-shadow: 0 12px 40px rgba(99,102,241,.08); }
-    .blog-card-thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
-    .blog-card-body { padding: 1.75rem 1.75rem 1.75rem; margin-top: .5rem; }
+    .blog-card > a { display: flex; flex-direction: column; flex: 1; color: inherit; text-decoration: none; }
+    .blog-card picture { display: block; }
+    .blog-card-thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: var(--bg-card2); }
+    .blog-card-body { display: flex; flex-direction: column; flex: 1; padding: 1.5rem 1.75rem 1.75rem; }
     .blog-card .tag {
       display: inline-block; font-size: .65rem; font-weight: 800; letter-spacing: .08em;
       text-transform: uppercase; background: rgba(99,102,241,.15); color: var(--accent-lt);
-      border-radius: 999px; padding: .2rem .6rem; margin-bottom: .65rem;
+      border-radius: 999px; padding: .2rem .6rem; margin-bottom: .65rem; align-self: flex-start;
     }
     .blog-card .date { font-size: .75rem; color: var(--txt-muted); margin-bottom: .5rem; display: block; }
-    .blog-card h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: .6rem; line-height: 1.3; }
+    .blog-card h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: .75rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .blog-card h2 a { color: var(--txt); text-decoration: none; transition: color .2s; }
     .blog-card h2 a:hover { color: var(--accent-lt); }
-    .blog-card p { color: var(--txt-muted); font-size: .85rem; line-height: 1.7; margin-bottom: 1rem; }
+    .blog-card p { color: var(--txt-muted); font-size: .875rem; line-height: 1.7; margin-bottom: 1.25rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .blog-card .read-more {
       font-size: .8rem; font-weight: 700; color: var(--accent-lt);
       text-decoration: none; display: inline-flex; align-items: center; gap: .4rem; transition: gap .2s;
+      margin-top: auto; align-self: flex-start;
     }
     .blog-card .read-more:hover { gap: .65rem; }
     .blog-empty {
@@ -145,7 +144,10 @@
       }
       .nav-mobile a:last-child { border-bottom: none; }
       .nav-mobile a:hover { color: var(--txt); }
-      .blog-grid { grid-template-columns: 1fr; }
+      .page-header { padding: 108px 5% 32px; }
+      .hero-featured { margin-bottom: 2rem; }
+      .blog-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-bottom: 3.5rem; }
+      .blog-card-body { padding: 1.25rem 1.25rem 1.5rem; }
       footer { flex-direction: column; text-align: center; }
     }
   </style>
@@ -267,7 +269,7 @@
 
 <div class="blog-grid">
   <article class="blog-card">
-    <a href="/blog/zoho-erp-ai-trends-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-erp-ai-trends-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-ai-erp-trends-2026-09-20.jpg" alt="Playbook ERP 2026: Enam Tren AI yang Mengubah Sistem Enterprise — dan Bagaimana Zoho Sudah Mewujudkannya" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -281,7 +283,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/skills-based-workforce-zoho-people-recruit/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/skills-based-workforce-zoho-people-recruit/">
       <picture>
         <img src="/blog/img/generated/skills-based-workforce-zoho-people-recruit-cover.svg" alt="Dari Jabatan ke Keterampilan: Membangun Tenaga Kerja Berbasis Data dengan Zoho People &amp; Recruit" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -295,7 +297,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/otomasi-ap-ar-zoho-books-arus-kas/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/otomasi-ap-ar-zoho-books-arus-kas/">
       <picture>
         <img src="/blog/img/generated/otomasi-ap-ar-zoho-books-arus-kas-cover.svg" alt="Arus Kas Tanpa Tebak-tebakan: Otomasi AP/AR dengan Zoho" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -309,7 +311,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/ai-crm-sales-intelligence-zoho-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/ai-crm-sales-intelligence-zoho-indonesia/">
       <picture>
         <img src="/blog/img/generated/ai-crm-sales-intelligence-zoho-indonesia-cover.svg" alt="Lebih dari Sekadar Pipeline: Bagaimana CRM Bertenaga AI Mengubah Kecerdasan Penjualan di 2026" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -323,7 +325,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-one-transformasi-digital-perusahaan-menengah/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-one-transformasi-digital-perusahaan-menengah/">
       <picture>
         <img src="/blog/img/generated/zoho-one-transformasi-digital-perusahaan-menengah-cover.svg" alt="Satu Platform, Satu Indonesia: Peta Jalan Transformasi Digital 2026 untuk Perusahaan Menengah" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -337,7 +339,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-analytics-dataprep-zia-ai-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-analytics-dataprep-zia-ai-indonesia/">
       <picture>
         <img src="/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg" alt="Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -351,7 +353,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-people-recruit-cliq-hr-agentik/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-people-recruit-cliq-hr-agentik/">
       <picture>
         <img src="/blog/img/HR with AI Agent.png" alt="Dari Bot ke HR Agentik: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Siklus Hidup Karyawan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -365,7 +367,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-finance-close-otomasi-ai-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-finance-close-otomasi-ai-2026/">
       <picture>
         <img src="/blog/img/AI for Finance Ops - dark.jpeg" alt="Agen AI Bertemu Buku Besar: Panduan Zoho 2026 untuk Tutup Buku Lebih Cepat &amp; Minim Kesalahan" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -379,7 +381,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-people-plus-ai-hr-zia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-people-plus-ai-hr-zia/">
       <picture>
         <img src="/blog/img/0001-7743323827408395387.jpg" alt="Zia di Dalamnya: Bagaimana Zoho People Plus Mengubah HR Menjadi Mesin Pengalaman Karyawan Bertenaga AI" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -393,7 +395,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-crm-hospitality-perhotelan-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-crm-hospitality-perhotelan-indonesia/">
       <picture>
         <img src="/blog/img/cover-image-zoho-crm-hospitality-2026-07-22.jpg" alt="Melampaui Mesin Reservasi: Bagaimana Zoho CRM Menjadi Lapisan Penjualan yang Hilang di Industri Perhotelan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -407,7 +409,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/rasa-group-private-ecommerce-platform/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/rasa-group-private-ecommerce-platform/">
       <picture>
         <img src="/blog/img/dripp-rasa-hero.jpg" alt="Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -421,7 +423,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-one-zia-agentic-ai-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-one-zia-agentic-ai-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-one-zia-agentic-ai-2026-07-14.jpg" alt="Pergeseran Agentic: Bagaimana Agen Zia Otonom Menulis Ulang Playbook Zoho One" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -435,7 +437,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-dataprep-ai-kualitas-data-analytics/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-dataprep-ai-kualitas-data-analytics/">
       <picture>
         <img src="/blog/img/AI predictions.jpg" alt="Data Kotor, Keputusan Kotor: Menyelesaikan Krisis Kualitas Data Sebelum Sampai ke Dashboard" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -449,7 +451,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-finance-suite-otomasi-keuangan/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-finance-suite-otomasi-keuangan/">
       <picture>
         <img src="/blog/img/cover-image-zoho-finance-automation-2026-06-30.jpg" alt="Bagaimana Suite Keuangan ZOHO Menghapus Pekerjaan Manual dan Memangkas Biaya 76%" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -463,7 +465,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-one-platform-indonesia-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-one-platform-indonesia-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-platform-transformation-2026-06-23.jpg" alt="Satu Platform, Satu Juta Bisnis: Mengapa Zoho One Mengubah Lanskap Perusahaan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -477,7 +479,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-one-ekosistem-bisnis-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-one-ekosistem-bisnis-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-one-ekosistem-bisnis-2026-06-16.jpg" alt="Zoho One: Platform Terpadu yang Menggerakkan Transformasi Digital Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -491,7 +493,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-analytics-bi-dashboard-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-analytics-bi-dashboard-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-analytics-bi-2026-06-09.jpg" alt="Zoho Analytics &amp; AI: Revolusi Kecerdasan Bisnis Enterprise 2026" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -505,7 +507,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-dashboard-blueprints-2026/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-dashboard-blueprints-2026/">
       <picture>
         <img src="/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg" alt="5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -519,7 +521,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-crm-omnichannel-integration/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-crm-omnichannel-integration/">
       <picture>
         <img src="/blog/img/hero-dashboard-v3.jpg" alt="Berhenti Menebak, Mulai Memahami: Zoho Analytics &amp; Zia AI untuk Perusahaan Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -533,7 +535,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/transformasi-digital-zoho-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/transformasi-digital-zoho-indonesia/">
       <picture>
         <img src="/assets/blog/hero-consulting.jpg" alt="Era HR Lebih Cerdas: Bagaimana Zoho People, Recruit &amp; Cliq Mengubah Manajemen Tenaga Kerja Indonesia" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
@@ -547,7 +549,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/zoho-implementation-indonesia/" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/zoho-implementation-indonesia/">
       <picture>
         <source srcset="/assets/blog/thumb-zoho.webp" type="image/webp" />
         <img src="/assets/blog/thumb-zoho.jpg" alt="Dashboard analitik Zoho CRM" class="blog-card-thumb" loading="lazy" width="600" height="400" />
@@ -562,7 +564,7 @@
     </a>
   </article>
   <article class="blog-card">
-    <a href="/blog/20260527.html" style="text-decoration:none;color:inherit;display:block;">
+    <a href="/blog/20260527.html">
       <picture>
         <img src="/blog/img/hero-strategy.jpg" alt="Tim diskusi strategi transformasi digital" class="blog-card-thumb" loading="lazy" width="600" height="400" />
       </picture>
