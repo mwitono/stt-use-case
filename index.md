@@ -2,53 +2,13 @@ Zoho Authorized Partner · System Integrator · Sejak 2000
 
 # Satukan sistem Anda. Percepat keputusan.
 
-STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cloud dan omnichannel dalam satu operasi yang terhubung.  [Konsultasi gratis](#kontak)  [Lihat cerita sukses](#cerita)  [Lihat use case](#usecase)
+STT membantu perusahaan menengah dan besar di Indonesia menyatukan Zoho, ERP, cloud dan omnichannel dalam satu operasi yang terhubung.  [Konsultasi gratis](#kontak)  [Lihat use case](#usecase)
 
 2000Berdiri sejak
 
 600+Proyek diselesaikan
 
 15Kemitraan teknologi
-
-Layanan
-
-## Dari konsultasi sampai dukungan
-
-### Implementasi Zoho
-
-CRM, Books, Desk, People, Campaigns dan Zoho One: konfigurasi, migrasi data, pelatihan dan dukungan go-live.
-
-### Integrasi ERP & Sistem
-
-Menyambungkan ERP dan aplikasi bisnis lewat API agar data konsisten antar departemen.
-
-### Integrasi Pembayaran
-
-Menghubungkan kanal online dan offline dengan penyedia pembayaran digital, termasuk QRIS.
-
-### Omnichannel
-
-WhatsApp, email, web, marketplace dan call center (3CX) dalam satu layanan pelanggan.
-
-### Migrasi Cloud
-
-Perencanaan, eksekusi dan pengamanan migrasi ke Google Cloud atau penyedia cloud lain.
-
-### Analitik & Managed IT
-
-Dashboard dan analitik SAS, serta dukungan IT berkelanjutan dengan kerangka ITIL.
-
-Cerita sukses
-
-## Hasil di klien kami
-
-30%
-
-### PT Asuransi Jiwa Taspen (Taspen Life)
-
-Zoho Desk, integrasi chatbot dan otomasi meningkatkan efisiensi SLA layanan. [Selengkapnya →](https://solusindotama.com/case-studies/taspen-life-zoho-desk-omnichannel/)
-
-Klien kami antara lain: Standard Chartered · Citibank · BTN · BTPN · Resona · Taspen · Heinz · Nike · Shafira
 
 Use case
 
@@ -89,22 +49,6 @@ Absensi, cuti dan penggajian dalam satu alur. [Selengkapnya →](use-cases/hr-pa
 ### Migrasi ke cloud
 
 Pindah bertahap dari server sendiri dengan rencana cutover dan pemulihan. [Selengkapnya →](use-cases/migrasi-cloud.html)
-
-Produk kami
-
-## Dikembangkan oleh STT
-
-### HRIS
-
-Absensi GPS, cuti, serta payroll dengan BPJS dan PPh 21. [Selengkapnya →](https://hris-landing.stt.co.id/)
-
-### FinReport
-
-Laporan keuangan kustom dari data Zoho Books: KPI, umur piutang dan rekonsiliasi PPN. [Selengkapnya →](https://finrepo.stt.co.id/)
-
-### IDX Trader
-
-Analisis teknikal saham IDX berbantuan AI untuk investor ritel. Bukan nasihat investasi. [Selengkapnya →](https://idx-trader.stt.co.id/)
 
 ## Ceritakan proses yang ingin Anda rapikan
 
