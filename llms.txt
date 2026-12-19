@@ -22,6 +22,10 @@ Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; Engli
 - [AI Agent untuk Bisnis Trading & FMCG](https://use-case.solusindotama.com/posts/2026-12-04-ai-agent-trading-fmcg/index.md): 5 cara menerapkan AI agent di perusahaan trading dan FMCG. Panduan untuk direktur dan manajer IT.
 - [Zoho CRM to Improve Sales Team Performance](https://use-case.solusindotama.com/posts/2026-12-04-zoho-crm-tim-sales/en.md): How to use Zoho CRM for pipeline, follow-up and sales reporting in trading and FMCG companies.
 - [Zoho CRM untuk Tingkatkan Kinerja Tim Sales](https://use-case.solusindotama.com/posts/2026-12-04-zoho-crm-tim-sales/index.md): Cara memakai Zoho CRM untuk pipeline, follow-up dan laporan sales di perusahaan trading dan FMCG.
+- [Card and bank details in support tickets: masking and redaction in Zoho Desk](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-masking-redaction/en.md): How trading and FMCG support teams can hide sensitive data in Zoho Desk tickets without deleting conversation history, using the new masking and redaction features.
+- [Data kartu dan rekening nasabah di tiket support: masking dan redaksi di Zoho Desk](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-masking-redaction/index.md): Cara tim support perusahaan trading dan FMCG menyembunyikan data sensitif di tiket Zoho Desk tanpa menghapus riwayat percakapan, memakai fitur masking dan redaksi terbaru.
+- [Zia AI agents for L1 ticket triage: save support time without losing control](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-zia-agents-l1-triage/en.md): Zoho Desk use case: build Zia AI agents to classify, prioritize and reply to L1 tickets with guardrails and per-department permissions.
+- [Agen AI Zia untuk triase tiket L1: hemat waktu tim support tanpa kehilangan kendali](https://use-case.solusindotama.com/posts/2026-12-19-zoho-desk-zia-agents-l1-triage/index.md): Use case Zoho Desk: membangun agen AI Zia untuk mengklasifikasi, memprioritaskan, dan membalas tiket L1 dengan guardrails dan izin per departemen.
 
 ## More
 - [Company website](https://solusindotama.com/)

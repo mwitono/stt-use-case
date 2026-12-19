@@ -54,6 +54,14 @@ Use case
 
 ## Masalah yang bisa kami bantu
 
+### Agen AI Zia untuk triase tiket L1
+
+Klasifikasi, prioritas dan balasan awal tiket, dengan guardrails dan izin per departemen. [Selengkapnya →](posts/2026-12-19-zoho-desk-zia-agents-l1-triage/index.html)
+
+### Masking dan redaksi data sensitif di Zoho Desk
+
+Sembunyikan atau hapus data kartu dan rekening di tiket tanpa menghapus riwayat. [Selengkapnya →](posts/2026-12-19-zoho-desk-masking-redaction/index.html)
+
 ### Claude AI untuk Zoho CRM dan Zoho Desk
 
 Ringkasan tiket dan draf balasan dari data CRM, disetujui agen. [Selengkapnya →](use-cases/claude-zoho-desk-crm.html)

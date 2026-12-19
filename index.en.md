@@ -54,6 +54,14 @@ Use case
 
 ## Problems we can help solve
 
+### Zia AI agents for L1 ticket triage
+
+Classification, priority and first replies on tickets, with guardrails and per-department permissions. [Read more →](posts/2026-12-19-zoho-desk-zia-agents-l1-triage/en.html)
+
+### Masking and redacting sensitive data in Zoho Desk
+
+Hide or erase card and account data in tickets without deleting the history. [Read more →](posts/2026-12-19-zoho-desk-masking-redaction/en.html)
+
 ### Claude AI for Zoho CRM and Zoho Desk
 
 Ticket summaries and draft replies from CRM data, approved by the agent. [Read more →](use-cases/claude-zoho-desk-crm.html)
