@@ -17,7 +17,7 @@ Zoho documents two mechanisms, enabled per department:
 | Data | Stays stored, hidden in the ticket and API responses | Permanently erased
 | Later access | Permitted users can unmask temporarily; it is masked again on refresh or reopen | Cannot be viewed or restored
 
-The ticket and the rest of the conversation remain. Masked data also stays hidden in quoted replies and forwards, so it is not shared by accident. Every action (mask, view, unmask, redact) is recorded in the audit log with who and when.
+The ticket and the rest of the conversation remain. Masked data also stays hidden in quoted replies and forwards, so it is not shared by accident. Every action (mask, view, unmask, redact) is recorded in the audit log with who and when.Illustration of a ticket: masked (hatched) and redacted (black) fields. An STT-made example, not a Zoho screenshot and not client data.
 
 ## The workflow we suggestA process illustration, not client data. Based on scenarios in Zoho documentation.
 

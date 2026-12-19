@@ -17,7 +17,7 @@ Zoho mendokumentasikan dua mekanisme yang dipasang per departemen:
 | Data | Tetap tersimpan, tersembunyi di tiket dan respons API | Terhapus permanen
 | Akses lanjutan | Pengguna berizin dapat membuka sementara; masking kembali saat tiket dimuat ulang | Tidak bisa dilihat atau dipulihkan
 
-Tiket dan sisa riwayat percakapan tetap ada. Data yang di-mask juga tetap tersembunyi di balasan kutipan dan forward, sehingga tidak terkirim tidak sengaja. Semua tindakan (mask, lihat, unmask, redaksi) tercatat di audit log lengkap dengan pelaku dan waktunya.
+Tiket dan sisa riwayat percakapan tetap ada. Data yang di-mask juga tetap tersembunyi di balasan kutipan dan forward, sehingga tidak terkirim tidak sengaja. Semua tindakan (mask, lihat, unmask, redaksi) tercatat di audit log lengkap dengan pelaku dan waktunya.Ilustrasi tampilan tiket: kolom di-mask (terarsir) dan di-redaksi (hitam). Contoh buatan STT, bukan tangkapan layar Zoho dan bukan data klien.
 
 ## Alur kerja yang kami sarankanAlur proses untuk ilustrasi, bukan data klien. Dasar: skenario dalam dokumentasi Zoho.
 
