@@ -2,7 +2,7 @@
   "name": "stt-solusindo",
   "version": "1.0.0",
   "protocolVersion": "2025-06-18",
-  "description": "Read-only information about STT Solusindo services, success stories and contacts.",
+  "description": "Read-only information about STT Solusindo contact details.",
   "serverInfo": {
     "name": "stt-solusindo",
     "version": "1.0.0"

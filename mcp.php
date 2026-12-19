@@ -21,8 +21,6 @@ if (!array_key_exists('id', $msg)) send(202);
 $id = $msg['id'];
 $params = is_array($msg['params'] ?? null) ? $msg['params'] : [];
 $tools = [
-    'get_services' => ['List the services STT Solusindo offers.', 'services'],
-    'get_success_stories' => ['List published client success stories.', 'stories'],
     'get_contact' => ['Get email, phone, WhatsApp and office address.', 'contact'],
 ];
 switch ($msg['method']) {

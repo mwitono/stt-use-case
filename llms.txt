@@ -10,7 +10,6 @@ Contact: marketing@sttindo.com, +62-21-294-91975. Pages are in Indonesian; Engli
 - [Contact](https://use-case.solusindotama.com/contact.md): Contact PT Solusindo Total Teknikatama by email, phone or WhatsApp.
 - [Zoho Partner & System Integrator Jakarta](https://use-case.solusindotama.com/index.md): STT: Zoho Authorized Partner and system integrator in Jakarta since 2000.
 - [Privacy Policy](https://use-case.solusindotama.com/privacy.md): How PT Solusindo Total Teknikatama handles personal data on this website.
-- [Taspen Life](https://use-case.solusindotama.com/stories/taspen-life.md): STT deployed Zoho Desk, chatbot integration and automation for Taspen Life.
 - [Terms of Use](https://use-case.solusindotama.com/terms.md): Terms for using the PT Solusindo Total Teknikatama website.
 - [Claude AI with Zoho CRM and Zoho Desk](https://use-case.solusindotama.com/use-cases/claude-zoho-desk-crm.md): How Claude AI summarises tickets, pulls account context from Zoho CRM and drafts replies in Zoho Desk, so agents resolve customer complaints and requests faster.
 - [HR and payroll](https://use-case.solusindotama.com/use-cases/hr-payroll.md): Attendance, leave and payroll in one flow.

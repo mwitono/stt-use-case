@@ -8,7 +8,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.environ.get("SITE_URL", "https://use-case.solusindotama.com/")
 DATA = json.load(open(os.path.join(ROOT, "agent-data.json"), encoding="utf-8"))
 DESC = DATA["about"]
-SERVICES = [(s["name"], s["description"]) for s in DATA["services"]]
 MAIL, TEL = DATA["contact"]["email"], DATA["contact"]["telephone"]
 SAME_AS = ["https://www.linkedin.com/company/solusindo-total-teknikatama", "https://www.instagram.com/solusindotama",
            "https://www.facebook.com/solusindotama", "https://twitter.com/Solusindotama"]
@@ -98,10 +97,7 @@ def jsonld(rel, title, desc):
               "inLanguage": ["id", "en"], "publisher": {"@id": ENTITY + "#organization"}},
              {"@type": kind, "@id": url + "#webpage", "url": url, "name": title, "description": desc,
               "isPartOf": {"@id": BASE + "#website"}, "about": {"@id": ENTITY + "#organization"}}]
-    if rel == "index.html":
-        graph += [{"@type": "Service", "name": n, "description": d, "provider": {"@id": ENTITY + "#organization"}}
-                  for n, d in SERVICES]
-    else:
+    if rel != "index.html":
         graph.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
             {"@type": "ListItem", "position": 2, "name": title, "item": url}]})
@@ -153,7 +149,7 @@ with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
         "## More", f"- [Company website]({ENTITY})", f"- [Blog]({BASE}blog/)", f"- [Sitemap]({BASE}sitemap.xml)", ""]))
 os.makedirs(os.path.join(ROOT, ".well-known/mcp"), exist_ok=True)
 card = {"name": "stt-solusindo", "version": "1.0.0", "protocolVersion": "2025-06-18",
-        "description": "Read-only information about STT Solusindo services, success stories and contacts.",
+        "description": "Read-only information about STT Solusindo contact details.",
         "serverInfo": {"name": "stt-solusindo", "version": "1.0.0"}, "endpoint": BASE + "mcp",
         "transport": {"type": "streamable-http", "endpoint": "/mcp"}, "capabilities": {"tools": {}}}
 with open(os.path.join(ROOT, ".well-known/mcp/server-card.json"), "w", encoding="utf-8") as f:
