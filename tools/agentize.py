@@ -42,6 +42,8 @@ class Markdown(HTMLParser):
                 self.out.append("\n")
             return
         other = tag != "html" and a.get("lang") not in (None, self.lang)
+        # blog pages mark languages with lang-id / lang-en classes instead
+        other = other or f"lang-{'en' if self.lang == 'id' else 'id'}" in (a.get("class") or "").split()
         self.stack.append((tag, tag in self.SKIP or other))
         if self.hidden():
             return
@@ -108,7 +110,7 @@ def jsonld(rel, title, desc):
                       "author": {"@id": ENTITY + "#organization"}, "publisher": {"@id": ENTITY + "#organization"}})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
 
-patterns = ["*.html", "stories/*.html", "use-cases/*.html", "posts/*/*.html"]
+patterns = ["*.html", "stories/*.html", "use-cases/*.html", "posts/*/*.html", "blog/index.html", "blog/20260527.html", "blog/*/index.html"]
 pages = sorted(os.path.relpath(p, ROOT).replace(os.sep, "/") for g in patterns for p in glob.glob(os.path.join(ROOT, g)))
 titles = {}
 for rel in pages:
@@ -128,9 +130,11 @@ for rel in pages:
         open(os.path.join(ROOT, rel[:-5] + ".en.md"), "w", encoding="utf-8").write(to_md(src, "en"))
     up = "../" * rel.count("/")
     canonical = "" if 'rel="canonical"' in src else f'<link rel="canonical" href="{url_of(rel)}">\n'
+    # blog articles ship their own structured data
+    own_ld = "application/ld+json" in src
     head = ("<!--agent-->\n" + canonical
             + f'<link rel="alternate" type="text/markdown" href="{up}{md_of(rel)}">\n'
-            + f'<script type="application/ld+json">{jsonld(rel, title, desc)}</script>\n'
+            + ("" if own_ld else f'<script type="application/ld+json">{jsonld(rel, title, desc)}</script>\n')
             + f'<script src="{up}webmcp.js" defer></script>\n<!--/agent-->\n')
     open(path, "w", encoding="utf-8").write(src.replace("</head>", head + "</head>", 1))
 
@@ -139,13 +143,14 @@ with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
             + "".join(f"  <url><loc>{url_of(r)}</loc></url>\n" for r in pages) + "</urlset>\n")
 with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
     f.write(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+is_article = lambda r: r.startswith("posts/") or (r.startswith("blog/") and r != "blog/index.html")
 link = lambda r: f"- [{titles[r][0]}]({BASE}{md_of(r)}): {titles[r][1]}"
 with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
     f.write("\n".join(["# PT Solusindo Total Teknikatama (STT Solusindo)", "", "> " + DESC, "",
         f"Contact: {MAIL}, {TEL}. Pages are in Indonesian; English versions are the .en.md files (articles: en.md).", "",
-        "## Pages", *[link(r) for r in pages if not r.startswith("posts/")], "",
-        "## Articles", *[link(r) for r in pages if r.startswith("posts/")], "",
-        "## More", f"- [Company website]({ENTITY})", f"- [Blog]({ENTITY}blog/)", f"- [Sitemap]({BASE}sitemap.xml)", ""]))
+        "## Pages", *[link(r) for r in pages if not is_article(r)], "",
+        "## Articles", *[link(r) for r in pages if is_article(r)], "",
+        "## More", f"- [Company website]({ENTITY})", f"- [Blog]({BASE}blog/)", f"- [Sitemap]({BASE}sitemap.xml)", ""]))
 os.makedirs(os.path.join(ROOT, ".well-known/mcp"), exist_ok=True)
 card = {"name": "stt-solusindo", "version": "1.0.0", "protocolVersion": "2025-06-18",
         "description": "Read-only information about STT Solusindo services, success stories and contacts.",

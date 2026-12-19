@@ -16,6 +16,26 @@ AddType text/markdown .md
   RewriteEngine On
   RewriteRule ^(\.git|tools)(/|$) - [F]
   RewriteRule ^mcp/?$ mcp.php [L]
+  # Old date-based blog URLs, carried over from solusindotama.com
+  RewriteRule ^blog/20260526\.html$ /blog/transformasi-digital-zoho-indonesia/ [R=301,L]
+  RewriteRule ^blog/20260528\.html$ /blog/zoho-dashboard-blueprints-2026/ [R=301,L]
+  RewriteRule ^blog/20260602\.html$ /blog/zoho-crm-omnichannel-integration/ [R=301,L]
+  RewriteRule ^blog/20260609\.html$ /blog/zoho-analytics-bi-dashboard-2026/ [R=301,L]
+  RewriteRule ^blog/20260616\.html$ /blog/zoho-one-ekosistem-bisnis-2026/ [R=301,L]
+  RewriteRule ^blog/20260623\.html$ /blog/zoho-one-platform-indonesia-2026/ [R=301,L]
+  RewriteRule ^blog/20260630\.html$ /blog/zoho-finance-suite-otomasi-keuangan/ [R=301,L]
+  RewriteRule ^blog/20260707\.html$ /blog/zoho-dataprep-ai-kualitas-data-analytics/ [R=301,L]
+  RewriteRule ^blog/20260714\.html$ /blog/zoho-one-zia-agentic-ai-2026/ [R=301,L]
+  RewriteRule ^blog/20260721\.html$ /blog/zoho-crm-hospitality-perhotelan-indonesia/ [R=301,L]
+  RewriteRule ^blog/20260723\.html$ /blog/zoho-people-plus-ai-hr-zia/ [R=301,L]
+  RewriteRule ^blog/20260728\.html$ /blog/zoho-finance-close-otomasi-ai-2026/ [R=301,L]
+  RewriteRule ^blog/20260804\.html$ /blog/zoho-people-recruit-cliq-hr-agentik/ [R=301,L]
+  RewriteRule ^blog/20260811\.html$ /blog/zoho-analytics-dataprep-zia-ai-indonesia/ [R=301,L]
+  RewriteRule ^blog/20260818\.html$ /blog/zoho-one-transformasi-digital-perusahaan-menengah/ [R=301,L]
+  RewriteRule ^blog/20260825\.html$ /blog/ai-crm-sales-intelligence-zoho-indonesia/ [R=301,L]
+  RewriteRule ^blog/20260901\.html$ /blog/otomasi-ap-ar-zoho-books-arus-kas/ [R=301,L]
+  RewriteRule ^blog/20260908\.html$ /blog/skills-based-workforce-zoho-people-recruit/ [R=301,L]
+  RewriteRule ^blog/20260920\.html$ /blog/zoho-erp-ai-trends-2026/ [R=301,L]
   RewriteCond %{HTTP_ACCEPT} text/markdown
   RewriteCond %{REQUEST_FILENAME}/index.md -f
   RewriteRule ^(.*/)?$ $1index.md [L]
