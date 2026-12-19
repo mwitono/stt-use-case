@@ -10,4 +10,13 @@
   <rect width="1200" height="630" fill="url(#g)"/>
   <circle cx="634" cy="-141" r="260" fill="#34D399" opacity=".18"/>
   <circle cx="566" cy="771" r="200" fill="#10B981" opacity=".22"/>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="100" y="110" width="318" height="44" rx="22" fill="#6366F1" fill-opacity=".25" stroke="#818CF8" stroke-opacity=".5"/>
+    <text x="259" y="140" font-size="21" font-weight="800" letter-spacing="2.5" fill="#C7D2FE" text-anchor="middle">ANALYTICS &amp; AI</text>
+    <text x="100" y="272" font-size="72" font-weight="800" fill="#F1F5F9" letter-spacing="-1.5">Dari Dasbor ke</text>
+    <text x="100" y="356" font-size="72" font-weight="800" fill="#F1F5F9" letter-spacing="-1.5">Decision Intelligence</text>
+    <rect x="100" y="394" width="72" height="5" rx="2.5" fill="#F59E0B"/>
+    <text x="100" y="450" font-size="30" font-weight="500" fill="#94A3B8">Zoho Analytics, DataPrep &amp; Zia AI</text>
+    <text x="100" y="548" font-size="22" font-weight="700" fill="#818CF8" letter-spacing="1">SOLUSINDO TOTAL TEKNIKATAMA</text>
+  </g>
 </svg>
