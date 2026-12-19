@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Studi kasus: Solusindo membangun platform eCommerce privat RasaConnect untuk Rasa Group — sinkronisasi ganda ERP, harga bertingkat distributor, dan program afiliasi Driippreneurs." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://solusindotama.com/blog/rasa-group-private-ecommerce-platform/" />
+  <meta property="og:title" content="Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group" />
+  <meta property="og:description" content="Studi kasus: Solusindo membangun platform eCommerce privat RasaConnect untuk Rasa Group — sinkronisasi ganda ERP, harga bertingkat distributor, dan program afiliasi Driippreneurs." />
+  <meta property="og:image" content="https://solusindotama.com/blog/img/dripp-rasa-hero.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group" />
+  <meta name="twitter:description" content="Studi kasus: Solusindo membangun platform eCommerce privat RasaConnect untuk Rasa Group — sinkronisasi ganda ERP, harga bertingkat distributor, dan program afiliasi Driippreneurs." />
+  <meta name="twitter:image" content="https://solusindotama.com/blog/img/dripp-rasa-hero.jpg" />
+  <meta name="theme-color" content="#F2E7D5" />
+  <link rel="canonical" href="https://solusindotama.com/blog/rasa-group-private-ecommerce-platform/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group",
+    "description": "Studi kasus: Solusindo membangun platform eCommerce privat RasaConnect untuk Rasa Group — sinkronisasi ganda ERP, harga bertingkat distributor, dan program afiliasi Driippreneurs.",
+    "image": "https://solusindotama.com/blog/img/dripp-rasa-hero.jpg",
+    "author": {
+      "@type": "Person",
+      "name": "Muljo Witono",
+      "jobTitle": "CEO",
+      "url": "https://solusindo.stt.co.id/about/muljo-witono/",
+      "worksFor": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"}
+    },
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-07-19",
+    "dateModified": "2026-07-20",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindotama.com/blog/rasa-group-private-ecommerce-platform/"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindotama.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindotama.com/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Dari Sampel ke Penjualan: Bagaimana Solusindo Membangun eCommerce Privat untuk Rasa Group", "item": "https://solusindotama.com/blog/rasa-group-private-ecommerce-platform/"}
+    ]
+  }
+  </script>
+<style>
+  :root{
+    --cream:#F2E7D5;
+    --paper:#FBF6EA;
+    --maroon:#6E1220;
+    --maroon-ink:#4C0C16;
+    --amber:#C4842E;
+    --ink:#241C13;
+    --ink-soft:#5C5245;
+    --rule: rgba(36,28,19,0.18);
+    --max: 1120px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Fraunces', serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--amber); color:var(--paper); }
+  img{ max-width:100%; }
+
+  .mono{ font-family:'IBM Plex Mono', monospace; letter-spacing:.04em; }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:.72rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  a{ color:inherit; }
+
+  .wrap{ max-width:var(--max); margin:0 auto; padding:0 28px; }
+
+  /* language toggle (site-wide behaviour, do not alter setLang()) */
+  span.lang-en, span.lang-id{ display:inline; }
+  .lang-toggle{ display:flex; align-items:center; gap:6px; background:rgba(36,28,19,0.07); border-radius:20px; padding:3px; }
+  .lang-btn{ background:transparent; border:none; padding:4px 8px; border-radius:16px; cursor:pointer; transition:all .2s; }
+  .lang-btn.active{ background:var(--maroon); }
+  .lang-btn .flag-wrap{ display:block; width:20px; height:14px; border-radius:2px; overflow:hidden; }
+  .lang-btn .flag-wrap svg{ display:block; width:100%; height:100%; }
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:sticky; top:0; z-index:40;
+    background:rgba(242,231,213,0.9);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--rule);
+  }
+  .nav-inner{
+    max-width:var(--max); margin:0 auto; padding:14px 28px;
+    display:flex; align-items:center; justify-content:space-between; gap:20px;
+  }
+  .nav-brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); flex-shrink:0; }
+  .nav-brand img{ height:28px; width:auto; display:block; }
+  .nav-brand span{ font-size:.78rem; font-weight:600; }
+  .nav-links{ display:flex; gap:22px; list-style:none; margin:0; padding:0; }
+  .nav-links a{ font-size:.78rem; color:var(--ink-soft); text-decoration:none; transition:color .2s; }
+  .nav-links a:hover{ color:var(--maroon); }
+  .nav-right{ display:flex; align-items:center; gap:16px; }
+  .nav-cta{
+    background:var(--maroon); color:var(--paper); font-family:'IBM Plex Mono', monospace;
+    font-size:.72rem; letter-spacing:.04em; font-weight:600; text-decoration:none;
+    padding:9px 16px; border-radius:2px; white-space:nowrap;
+  }
+  .nav-hamburger{ display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:4px; }
+  .nav-hamburger span{ display:block; width:20px; height:2px; background:var(--ink); }
+  .nav-mobile{ display:none; }
+  .nav-mobile.open{
+    display:flex; flex-direction:column; gap:14px;
+    position:fixed; top:62px; left:0; right:0; z-index:39;
+    background:var(--paper); border-bottom:1px solid var(--rule);
+    padding:20px 28px;
+  }
+  .nav-mobile a{ font-size:.85rem; color:var(--ink-soft); text-decoration:none; }
+
+  /* ---------- HERO ---------- */
+  .hero{ position:relative; padding:64px 0 0; overflow:hidden; }
+  .hero-grid{ display:grid; grid-template-columns: 1.05fr .95fr; gap:64px; align-items:center; padding-bottom:56px; }
+  .hero-eyebrow{ color:var(--maroon); display:flex; align-items:center; gap:10px; margin-bottom:24px; }
+  .hero-eyebrow .dot{ width:6px; height:6px; border-radius:50%; background:var(--amber); }
+  .hero h1{
+    font-family:'Fraunces', serif; font-weight:500; font-style:normal; color:var(--ink);
+    font-size:clamp(2.1rem, 4.4vw, 3.7rem); line-height:1.06; letter-spacing:-.01em;
+    margin:0 0 24px; max-width:16ch;
+  }
+  .hero h1 em{ font-style:italic; font-weight:400; color:var(--maroon); }
+  .hero p{ color:var(--ink-soft); max-width:46ch; font-size:1.06rem; margin:0; }
+  .hero-frame{ position:relative; border:1px solid var(--rule); background:var(--paper); padding:14px 14px 20px; }
+  .hero-frame .pic{ position:relative; overflow:hidden; aspect-ratio: 4 / 5; }
+  .hero-frame img{ width:100%; height:100%; object-fit:cover; object-position:50% 34%; display:block; }
+  .hero-frame::before, .hero-frame::after{ content:""; position:absolute; width:11px; height:11px; border:1.4px solid var(--amber); }
+  .hero-frame::before{ top:8px; left:8px; border-right:none; border-bottom:none; }
+  .hero-frame::after{ bottom:8px; right:8px; border-left:none; border-top:none; }
+  .hero-caption{ display:flex; justify-content:space-between; padding-top:14px; font-family:'IBM Plex Mono', monospace; font-size:.68rem; letter-spacing:.04em; color:var(--ink-soft); }
+  .hero-caption span:last-child{ color:var(--amber); }
+  .hero-bottom-rule{ height:1px; background:var(--rule); }
+
+  /* ---------- SECTION SHELLS ---------- */
+  section{ padding:96px 0; }
+  section.tight{ padding:64px 0; }
+  .section-head{
+    display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
+    margin-bottom:44px; border-bottom:1px solid var(--rule); padding-bottom:18px;
+  }
+  .section-head .eyebrow{ color:var(--maroon); }
+  .section-head h2{
+    font-family:'Fraunces', serif; font-weight:500; font-size:clamp(1.6rem, 3vw, 2.4rem);
+    margin:8px 0 0; letter-spacing:-.01em;
+  }
+  .section-head .idx{ font-family:'IBM Plex Mono', monospace; font-size:.75rem; color:var(--ink-soft); white-space:nowrap; padding-bottom:6px; }
+
+  /* ---------- MOMENT SECTION ---------- */
+  .moment{ display:grid; grid-template-columns: .82fr 1fr; gap:56px; align-items:center; }
+  .moment-media{ position:relative; border-radius:2px; overflow:hidden; background:var(--ink); box-shadow:0 26px 50px -22px rgba(36,28,19,.45); }
+  .moment-media video{ display:block; width:100%; aspect-ratio: 464 / 832; object-fit:cover; }
+  .moment-media .tag{
+    position:absolute; top:14px; left:14px; background:rgba(20,12,8,.55); color:#F2E7D5;
+    font-family:'IBM Plex Mono', monospace; font-size:.66rem; letter-spacing:.1em;
+    padding:6px 10px; border-radius:20px; text-transform:uppercase;
+  }
+  .moment-text .drop{ font-family:'Fraunces', serif; font-style:italic; font-weight:500; font-size:1.3rem; color:var(--maroon); margin:0 0 18px; line-height:1.4; }
+  .moment-text p{ color:var(--ink-soft); margin:0 0 16px; font-size:1.02rem; }
+  .moment-text p:last-child{ margin-bottom:0; }
+  .moment-text strong{ color:var(--ink); font-weight:600; }
+
+  /* ---------- PULL / GAP ---------- */
+  .gap{ text-align:center; }
+  .gap .pull{ font-family:'Fraunces', serif; font-weight:400; font-size:clamp(1.4rem, 2.8vw, 2.05rem); line-height:1.35; max-width:22ch; margin:0 auto 26px; color:var(--ink); }
+  .gap .pull em{ color:var(--maroon); font-style:italic; }
+  .gap p.sub{ max-width:60ch; margin:0 auto; color:var(--ink-soft); font-size:1rem; }
+
+  /* ---------- LABEL CARDS ---------- */
+  .label-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; }
+  .label-card{ background:var(--paper); border:1px solid var(--rule); border-radius:3px; padding:26px 24px 22px; position:relative; }
+  .label-card::before, .label-card::after{ content:""; position:absolute; width:9px; height:9px; border:1.4px solid var(--amber); }
+  .label-card::before{ top:8px; left:8px; border-right:none; border-bottom:none; }
+  .label-card::after{ bottom:8px; right:8px; border-left:none; border-top:none; }
+  .label-card .no{ font-family:'IBM Plex Mono', monospace; font-size:.68rem; color:var(--amber); letter-spacing:.1em; display:block; margin-bottom:10px; }
+  .label-card h3{
+    font-family:'IBM Plex Mono', monospace; font-size:.88rem; letter-spacing:.03em; text-transform:uppercase;
+    font-weight:600; margin:0 0 12px; color:var(--maroon-ink); border-bottom:1px solid var(--rule); padding-bottom:12px;
+  }
+  .label-card p{ font-size:.94rem; color:var(--ink-soft); margin:0; line-height:1.55; }
+  .label-card p strong{ color: var(--ink); font-weight: 600; }
+
+  /* ---------- COMPARISON ---------- */
+  .compare{ display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--rule); border-radius:3px; overflow:hidden; }
+  .compare .col{ padding:34px 32px; }
+  .compare .col.public{ background:var(--paper); }
+  .compare .col.private{ background:var(--maroon); color:#F2E7D5; }
+  .compare h4{ font-family:'IBM Plex Mono', monospace; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; margin:0 0 20px; }
+  .compare .col.public h4{ color:var(--maroon); }
+  .compare .col.private h4{ color:#EFC98B; }
+  .compare ul{ list-style:none; margin:0; padding:0; }
+  .compare li{ padding:11px 0; border-top:1px solid rgba(36,28,19,0.12); font-size:.95rem; }
+  .compare .col.private li{ border-top:1px solid rgba(242,231,213,0.18); color:#EDE1CB; }
+  .compare li:first-child{ border-top:none; }
+
+  /* ---------- FLOW ---------- */
+  .flow{ display:grid; grid-template-columns:repeat(4, 1fr); gap:0; }
+  .flow-step{ position:relative; padding:0 22px 0 0; }
+  .flow-step:not(:last-child)::after{ content:"→"; position:absolute; right:-4px; top:6px; font-family:'IBM Plex Mono', monospace; color:var(--amber); font-size:1.1rem; }
+  .flow-step .k{ font-family:'IBM Plex Mono', monospace; font-size:.7rem; color:var(--amber); letter-spacing:.1em; display:block; margin-bottom:10px; }
+  .flow-step h5{ font-family:'Fraunces', serif; font-size:1.08rem; font-weight:600; margin:0 0 8px; }
+  .flow-step p{ font-size:.87rem; color:var(--ink-soft); margin:0; line-height:1.5; }
+
+  /* ---------- QUOTE STRIP ---------- */
+  .strip{ background:var(--ink); color:#F2E7D5; padding:64px 0; }
+  .strip .wrap{ text-align:center; }
+  .strip p{ font-family:'Fraunces', serif; font-style:italic; font-weight:400; font-size:clamp(1.2rem,2.4vw,1.8rem); max-width:28ch; margin:0 auto; line-height:1.5; }
+  .strip .who{ display:block; margin-top:22px; font-family:'IBM Plex Mono', monospace; font-style:normal; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:#C9924E; }
+
+  /* ---------- AUTHOR / TEAM ---------- */
+  .author-box{ display:flex; gap:20px; background:var(--paper); border:1px solid var(--rule); border-radius:3px; padding:26px; align-items:flex-start; }
+  .author-avatar{
+    width:52px; height:52px; border-radius:50%; background:var(--maroon); color:#F2E7D5;
+    font-family:'Fraunces', serif; font-size:1.3rem; font-weight:600;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .author-name{ font-family:'Fraunces', serif; font-weight:600; font-size:1.02rem; color:var(--ink); margin:0 0 3px; }
+  .author-role{ font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.04em; color:var(--maroon); margin:0 0 10px; }
+  .author-bio{ font-size:.92rem; color:var(--ink-soft); line-height:1.65; margin:0; }
+  .team-figure{ max-width:480px; margin:0 auto; }
+  .team-figure img{ border-radius:2px; border:1px solid var(--rule); display:block; }
+  .team-figure figcaption{ text-align:center; font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.06em; color:var(--ink-soft); margin-top:12px; }
+  .team-copy{ max-width:60ch; margin:24px auto 0; text-align:center; color:var(--ink-soft); font-size:.98rem; }
+
+  /* ---------- FOOTER / CTA ---------- */
+  .cta{ background:var(--maroon); color:#F6ECD8; padding:88px 0 0; position:relative; }
+  .cta-inner{ display:flex; justify-content:space-between; align-items:flex-end; gap:40px; flex-wrap:wrap; padding-bottom:56px; border-bottom:1px solid rgba(246,236,216,0.2); }
+  .cta h2{ font-family:'Fraunces', serif; font-weight:500; font-size:clamp(1.7rem, 3.6vw, 2.8rem); max-width:15ch; margin:0; line-height:1.1; }
+  .cta-side p{ max-width:36ch; color:#E7CFAF; margin:0 0 22px; font-size:.98rem; }
+  .btn{
+    display:inline-flex; align-items:center; gap:10px; background:var(--amber); color:#241606;
+    font-family:'IBM Plex Mono', monospace; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase;
+    font-weight:600; padding:14px 22px; border-radius:2px; text-decoration:none;
+  }
+  .barcode{
+    height:34px; margin-top:0;
+    background-image:repeating-linear-gradient(90deg, #F6ECD8 0 2px, transparent 2px 5px, #F6ECD8 5px 6px, transparent 6px 11px, #F6ECD8 11px 14px, transparent 14px 17px);
+    opacity:.5;
+  }
+  .foot-bottom{
+    max-width:var(--max); margin:0 auto; padding:26px 28px 32px;
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;
+    font-family:'IBM Plex Mono', monospace; font-size:.7rem; letter-spacing:.05em; color:#D8B58A;
+  }
+  footer.site-foot{
+    background:var(--cream); padding:28px 0; border-top:1px solid var(--rule);
+  }
+  footer.site-foot .wrap{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+  footer.site-foot p{ margin:0; color:var(--ink-soft); font-size:.78rem; }
+  footer.site-foot a{ color:var(--maroon); text-decoration:none; font-size:.78rem; font-weight:600; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 860px){
+    .nav-links{ display:none; }
+    .nav-hamburger{ display:flex; }
+    .hero-grid{ grid-template-columns:1fr; gap:36px; padding-bottom:36px; }
+    .hero{ padding-top:32px; }
+    .moment{ grid-template-columns:1fr; gap:32px; }
+    .moment-media video{ max-height:60vh; }
+    .label-grid{ grid-template-columns:1fr 1fr; }
+    .compare{ grid-template-columns:1fr; }
+    .flow{ grid-template-columns:1fr 1fr; row-gap:32px; }
+    .flow-step:nth-child(2)::after{ display:none; }
+    .cta-inner{ flex-direction:column; align-items:flex-start; }
+    .author-box{ flex-direction:column; align-items:flex-start; }
+  }
+  @media (max-width: 540px){
+    .label-grid{ grid-template-columns:1fr; }
+    .flow{ grid-template-columns:1fr; }
+    .flow-step::after{ display:none; }
+    section{ padding:56px 0; }
+    .nav-right .nav-cta{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="/"><span class="lang-en">Home</span><span class="lang-id">Beranda</span></a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#services"><span class="lang-en">Services</span><span class="lang-id">Layanan</span></a></li>
+      <li><a href="/#contact"><span class="lang-en">Contact</span><span class="lang-id">Kontak</span></a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+        <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+      </div>
+      <a class="nav-cta" href="/#contact"><span class="lang-en">Free Consultation</span><span class="lang-id">Konsultasi Gratis</span></a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="/"><span class="lang-en">Home</span><span class="lang-id">Beranda</span></a>
+    <a href="/blog/">Blog</a>
+    <a href="/#services"><span class="lang-en">Services</span><span class="lang-id">Layanan</span></a>
+    <a href="/#contact"><span class="lang-en">Contact</span><span class="lang-id">Kontak</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow eyebrow"><span class="dot"></span>
+          <span class="lang-en">Private eCommerce, engineered around a real business</span>
+          <span class="lang-id">eCommerce privat, dirancang mengikuti bisnis nyata</span>
+        </div>
+        <h1 class="lang-en">From a sample <em>in hand</em> to a hub that ships.</h1>
+        <h1 class="lang-id">Dari sampel <em>di tangan</em> ke hub yang mengirim.</h1>
+        <p class="lang-en">How Solusindo Total Teknikatama built the private eCommerce platform behind Rasa Group's DRiPP and Multibev — turning one bottle at a tasting table into a repeatable, distributor-ready sales channel.</p>
+        <p class="lang-id">Bagaimana Solusindo Total Teknikatama membangun platform eCommerce privat di balik DRiPP dan Multibev milik Rasa Group — mengubah satu botol di meja tasting menjadi kanal penjualan yang berulang dan siap distributor.</p>
+      </div>
+      <div class="hero-frame">
+        <div class="pic">
+          <img src="/blog/img/dripp-rasa-hero.jpg" alt="Tangan memegang botol sirup DRiPP Elderflower pada acara tasting brand Rasa Group, dengan kartu penukaran sampel dan deretan rasa DRiPP di latar belakang." loading="eager" />
+        </div>
+        <div class="hero-caption mono">
+          <span>FIG. 01 — TASTING ACTIVATION</span>
+          <span>DRiPP · RASA GROUP</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bottom-rule"></div>
+</header>
+
+<main>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="moment">
+        <div class="moment-media">
+          <span class="tag mono"><span class="lang-en">on site · brand activation</span><span class="lang-id">di lapangan · aktivasi brand</span></span>
+          <video controls preload="metadata" poster="/blog/img/dripp-rasa-showcase-poster.jpg">
+            <source src="/blog/img/dripp-rasa-showcase.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="moment-text">
+          <p class="drop lang-en">This is where every eCommerce project actually starts — not with a login screen, but with a table full of bottles and someone deciding, on taste, whether they'll order again.</p>
+          <p class="drop lang-id">Di sinilah setiap proyek eCommerce sebenarnya dimulai — bukan di layar login, melainkan di meja penuh botol, saat seseorang memutuskan, dari rasa yang dicicipinya, apakah ia akan memesan lagi.</p>
+          <p class="lang-en">The photo and clip above are from a recent DRiPP tasting activation: rows of syrup, a redemption card for a free sample, a QR code printed right on the label pointing curious hands "for more inspiration." It's a good afternoon for the brand.</p>
+          <p class="lang-id">Foto dan klip di atas diambil dari aktivasi tasting DRiPP baru-baru ini: deretan sirup, kartu penukaran sampel gratis, dan kode QR yang tercetak langsung di label mengarahkan tangan yang penasaran "untuk inspirasi lebih lanjut." Sore yang baik untuk brand ini.</p>
+          <p class="lang-en">The question Solusindo gets asked after afternoons like this one is rarely about design. It's <strong>"how do we make sure this person can order this exact bottle again next week — and that the right warehouse ships it?"</strong> That's the private eCommerce problem, and it's the one we built Rasa Group's platform to solve.</p>
+          <p class="lang-id">Pertanyaan yang paling sering diterima Solusindo setelah sore seperti ini jarang soal desain. Justru <strong>"bagaimana memastikan orang ini bisa memesan botol yang sama persis minggu depan — dan gudang yang tepat yang mengirimkannya?"</strong> Itulah masalah eCommerce privat, dan itulah yang kami bangun platform Rasa Group untuk menyelesaikannya.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gap">
+    <div class="wrap">
+      <p class="pull lang-en">A tasting event proves the product. <em>The platform is what proves it again</em>, at scale, without a booth.</p>
+      <p class="pull lang-id">Acara tasting membuktikan produknya. <em>Platform-lah yang membuktikannya lagi</em>, dalam skala besar, tanpa perlu booth.</p>
+      <p class="sub lang-en">Rasa Group sells through HORECA distributors, café partners, and direct buyers, each with different pricing, different stock locations, and different reasons to reorder. A generic storefront couldn't hold that shape. So we didn't build one — we built a private marketplace that mirrors how Rasa Group actually operates, from the warehouse floor to the checkout button.</p>
+      <p class="sub lang-id">Rasa Group menjual melalui distributor HORECA, mitra kafe, dan pembeli langsung — masing-masing dengan harga, lokasi stok, dan alasan repeat order yang berbeda. Storefront generik tidak bisa menampung bentuk bisnis seperti itu. Karena itu kami tidak membangun storefront biasa — kami membangun marketplace privat yang mencerminkan cara Rasa Group benar-benar beroperasi, dari lantai gudang hingga tombol checkout.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="lang-en">What Solusindo built</span><span class="lang-id">Apa yang dibangun Solusindo</span></div>
+          <h2 class="lang-en">One platform, read differently by everyone who touches it</h2>
+          <h2 class="lang-id">Satu platform, dibaca berbeda oleh setiap penggunanya</h2>
+        </div>
+        <div class="idx mono">dev.rasaconnect.com</div>
+      </div>
+
+      <div class="label-grid">
+        <div class="label-card">
+          <span class="no mono">ING. 01</span>
+          <h3 class="lang-en">Multi-hub buyer experience</h3>
+          <h3 class="lang-id">Pengalaman pembeli multi-hub</h3>
+          <p class="lang-en">Buyers pick a delivery Hub before they shop, and stock, pricing, and courier cost update live from that warehouse — so a café in Bekasi never sees inventory sitting in a hub it can't reach affordably.</p>
+          <p class="lang-id">Pembeli memilih Hub pengiriman sebelum berbelanja, dan stok, harga, serta biaya kurir langsung diperbarui dari gudang tersebut — sehingga kafe di Bekasi tidak pernah melihat stok yang ada di hub yang biayanya tidak terjangkau.</p>
+        </div>
+        <div class="label-card">
+          <span class="no mono">ING. 02</span>
+          <h3 class="lang-en">Distributor self-service</h3>
+          <h3 class="lang-id">Layanan mandiri distributor</h3>
+          <p class="lang-en">Partners get their own dashboard: incoming orders, stock counts they control, a built-in Point of Sale for walk-in customers, and a running view of their monthly restock target — no phone calls to HQ required.</p>
+          <p class="lang-id">Mitra mendapat dashboard sendiri: pesanan masuk, jumlah stok yang mereka kendalikan, Point of Sale bawaan untuk pelanggan walk-in, dan pemantauan target restock bulanan — tanpa perlu menelepon kantor pusat.</p>
+        </div>
+        <div class="label-card">
+          <span class="no mono">ING. 03</span>
+          <h3 class="lang-en">Dual ERP synchronisation</h3>
+          <h3 class="lang-id">Sinkronisasi ganda ERP</h3>
+          <p class="lang-en">Every order can sync into <strong>Jubelio</strong> as a real sales order, while <strong>QAD</strong> keeps hub, product, and distributor master data aligned — so the website's stock number is the warehouse's stock number.</p>
+          <p class="lang-id">Setiap pesanan dapat tersinkron ke <strong>Jubelio</strong> sebagai sales order sungguhan, sementara <strong>QAD</strong> menjaga data master hub, produk, dan distributor tetap selaras — sehingga angka stok di website sama dengan angka stok di gudang.</p>
+        </div>
+        <div class="label-card">
+          <span class="no mono">ING. 04</span>
+          <h3 class="lang-en">Courier booking, built in</h3>
+          <h3 class="lang-id">Pemesanan kurir bawaan</h3>
+          <p class="lang-en">Admins book pickups with Lion Parcel, J&amp;T, JNE, or Lalamove straight from the order screen through an EkspedisiKu integration — booking, pickup, and tracking, without leaving the back office.</p>
+          <p class="lang-id">Admin memesan penjemputan lewat Lion Parcel, J&amp;T, JNE, atau Lalamove langsung dari layar pesanan melalui integrasi EkspedisiKu — pemesanan, penjemputan, dan pelacakan, tanpa meninggalkan back office.</p>
+        </div>
+        <div class="label-card">
+          <span class="no mono">ING. 05</span>
+          <h3 class="lang-en">Tiered distributor pricing</h3>
+          <h3 class="lang-id">Harga bertingkat distributor</h3>
+          <p class="lang-en">Discount levels are configured once in Master Data and applied automatically, so a Level 2 partner sees their 15% without anyone manually adjusting a single invoice.</p>
+          <p class="lang-id">Tingkat diskon dikonfigurasi sekali di Master Data dan diterapkan otomatis, sehingga mitra Level 2 langsung melihat diskon 15% tanpa ada yang menyesuaikan invoice secara manual.</p>
+        </div>
+        <div class="label-card">
+          <span class="no mono">ING. 06</span>
+          <h3 class="lang-en">Growth loops, not just a store</h3>
+          <h3 class="lang-id">Growth loop, bukan sekadar toko</h3>
+          <p class="lang-en">Menu Paket bundles turn products into ready-to-use HORECA recipes, scheduled Promo pricing keeps campaigns honest, and the Driippreneurs affiliate program pays real people to keep bringing buyers back.</p>
+          <p class="lang-id">Bundel Menu Paket mengubah produk menjadi resep HORECA siap pakai, harga Promo terjadwal menjaga kampanye tetap konsisten, dan program afiliasi Driippreneurs membayar orang sungguhan untuk terus membawa pembeli kembali.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="lang-en">Why private, not marketplace</span><span class="lang-id">Kenapa privat, bukan marketplace</span></div>
+          <h2 class="lang-en">Renting shelf space vs. owning the aisle</h2>
+          <h2 class="lang-id">Menyewa rak vs. memiliki lorong toko</h2>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="col public">
+          <h4 class="mono"><span class="lang-en">Public marketplace</span><span class="lang-id">Marketplace publik</span></h4>
+          <ul>
+            <li><span class="lang-en">Shared pricing rules across every seller on the platform</span><span class="lang-id">Aturan harga yang sama untuk semua penjual di platform</span></li>
+            <li><span class="lang-en">Customer data belongs to the marketplace, not the brand</span><span class="lang-id">Data pelanggan milik marketplace, bukan milik brand</span></li>
+            <li><span class="lang-en">One storefront for every buyer type, regardless of relationship</span><span class="lang-id">Satu storefront untuk semua tipe pembeli, tanpa membedakan relasi</span></li>
+            <li><span class="lang-en">Distributors and retail buyers compete for the same listing</span><span class="lang-id">Distributor dan pembeli retail bersaing di listing yang sama</span></li>
+            <li><span class="lang-en">Growth features (affiliates, bundles, tiers) live outside your control</span><span class="lang-id">Fitur growth (afiliasi, bundel, tingkatan) berada di luar kendali Anda</span></li>
+          </ul>
+        </div>
+        <div class="col private">
+          <h4 class="mono"><span class="lang-en">Rasa Group's private eCommerce</span><span class="lang-id">eCommerce privat Rasa Group</span></h4>
+          <ul>
+            <li><span class="lang-en">Pricing tiers set by Rasa Group, enforced automatically per level</span><span class="lang-id">Tingkat harga ditentukan Rasa Group, diberlakukan otomatis per level</span></li>
+            <li><span class="lang-en">Every buyer, order, and reorder pattern is Rasa Group's own data</span><span class="lang-id">Setiap pembeli, pesanan, dan pola reorder adalah data milik Rasa Group sendiri</span></li>
+            <li><span class="lang-en">Separate buyer, distributor, and admin experiences, one shared backend</span><span class="lang-id">Pengalaman terpisah untuk pembeli, distributor, dan admin, satu backend bersama</span></li>
+            <li><span class="lang-en">Hub-aware inventory keeps distributor stock and HQ stock distinct</span><span class="lang-id">Inventori berbasis hub menjaga stok distributor dan stok HQ tetap terpisah</span></li>
+            <li><span class="lang-en">Affiliate, promo, and bundling logic built to the brand's own rules</span><span class="lang-id">Logika afiliasi, promo, dan bundling dibangun sesuai aturan brand sendiri</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="lang-en">The loop this event feeds</span><span class="lang-id">Loop yang diberi makan acara ini</span></div>
+          <h2 class="lang-en">What happens after someone likes the sample</h2>
+          <h2 class="lang-id">Yang terjadi setelah seseorang menyukai sampel</h2>
+        </div>
+      </div>
+
+      <div class="flow">
+        <div class="flow-step">
+          <span class="k mono"><span class="lang-en">01 · TABLE</span><span class="lang-id">01 · MEJA</span></span>
+          <h5 class="lang-en">Taste it</h5>
+          <h5 class="lang-id">Mencicipi</h5>
+          <p class="lang-en">A buyer meets DRiPP Elderflower in person — at an activation like this one, or across a café counter.</p>
+          <p class="lang-id">Pembeli bertemu langsung dengan DRiPP Elderflower — di aktivasi seperti ini, atau di meja kafe.</p>
+        </div>
+        <div class="flow-step">
+          <span class="k mono"><span class="lang-en">02 · SCAN</span><span class="lang-id">02 · PINDAI</span></span>
+          <h5 class="lang-en">Find it</h5>
+          <h5 class="lang-id">Menemukan</h5>
+          <p class="lang-en">The QR code on the label, or a distributor's own referral link, points straight back to the platform.</p>
+          <p class="lang-id">Kode QR di label, atau tautan referral milik distributor, langsung mengarah ke platform.</p>
+        </div>
+        <div class="flow-step">
+          <span class="k mono">03 · HUB</span>
+          <h5 class="lang-en">Stock it</h5>
+          <h5 class="lang-id">Menyediakan stok</h5>
+          <p class="lang-en">Their nearest Hub is selected automatically, showing real stock and real shipping cost — not a guess.</p>
+          <p class="lang-id">Hub terdekat dipilih otomatis, menampilkan stok dan biaya pengiriman yang nyata — bukan perkiraan.</p>
+        </div>
+        <div class="flow-step">
+          <span class="k mono"><span class="lang-en">04 · REORDER</span><span class="lang-id">04 · REORDER</span></span>
+          <h5 class="lang-en">Repeat it</h5>
+          <h5 class="lang-id">Mengulang</h5>
+          <p class="lang-en">Order history, saved addresses, and (for distributors) a restock dashboard make the second order a two-minute job.</p>
+          <p class="lang-id">Riwayat pesanan, alamat tersimpan, dan (untuk distributor) dashboard restock membuat pesanan kedua selesai dalam dua menit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <p class="lang-en">The best eCommerce platform is the one that disappears — <em>it just makes the next order feel inevitable.</em></p>
+      <p class="lang-id">Platform eCommerce terbaik adalah yang tidak terasa ada — <em>ia hanya membuat pesanan berikutnya terasa pasti terjadi.</em></p>
+      <span class="who">Solusindo Total Teknikatama</span>
+    </div>
+  </div>
+
+  <section class="tight">
+    <div class="wrap" style="max-width:760px;">
+      <div class="author-box">
+        <a href="/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+        <div>
+          <p class="author-name"><a href="/about/muljo-witono/" style="color:inherit;text-decoration:none;">Muljo Witono</a></p>
+          <p class="author-role mono">CEO, PT Solusindo Total Teknikatama · Zoho Authorized Partner Indonesia</p>
+          <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Jakarta-based systems integrator building private eCommerce, ERP-integrated commerce, and distributor platforms for FMCG and F&amp;B brands across Indonesia — Rasa Group's RasaConnect platform among them.</p>
+          <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, systems integrator berbasis di Jakarta yang membangun eCommerce privat, commerce terintegrasi ERP, dan platform distributor untuk brand FMCG dan F&amp;B di seluruh Indonesia — termasuk platform RasaConnect milik Rasa Group.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><span class="lang-en">A partnership built at the counter</span><span class="lang-id">Kemitraan yang dibangun di meja counter</span></div>
+          <h2 class="lang-en">Not just in a contract</h2>
+          <h2 class="lang-id">Bukan sekadar di kontrak</h2>
+        </div>
+      </div>
+      <figure class="team-figure">
+        <img src="/blog/img/dripp-rasa-team.jpg" alt="Muljo Witono dari Solusindo Total Teknikatama bersama tim Rasa Group di counter retail House of Rasa" loading="lazy" />
+        <figcaption>House of Rasa — Solusindo &amp; Rasa Group</figcaption>
+      </figure>
+      <p class="team-copy lang-en">Solusindo's team meets Rasa Group where the brand actually lives — at House of Rasa's flagship counter — so the platform gets built around how the business really sells, not a spec sheet read from a distance.</p>
+      <p class="team-copy lang-id">Tim Solusindo bertemu Rasa Group di tempat brand ini sesungguhnya hidup — di counter flagship House of Rasa — sehingga platform dibangun sesuai cara bisnis ini benar-benar berjualan, bukan dari spec sheet yang dibaca dari jauh.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-inner">
+        <h2 class="lang-en">Built a brand people reach for. Let's build the shelf that never closes.</h2>
+        <h2 class="lang-id">Sudah membangun brand yang dicari orang. Mari bangun rak yang tidak pernah tutup.</h2>
+        <div class="cta-side">
+          <p class="lang-en">Solusindo designs and builds private eCommerce and ERP-integrated commerce platforms for FMCG and F&amp;B brands — this is what that looks like for Rasa Group, from the buyer's cart to the distributor's warehouse.</p>
+          <p class="lang-id">Solusindo merancang dan membangun platform eCommerce privat serta commerce terintegrasi ERP untuk brand FMCG dan F&amp;B — inilah wujudnya untuk Rasa Group, dari keranjang pembeli hingga gudang distributor.</p>
+          <a class="btn" href="/#contact"><span class="lang-en">Talk to Solusindo ↗</span><span class="lang-id">Jadwalkan Konsultasi ↗</span></a>
+        </div>
+      </div>
+      <div class="barcode" aria-hidden="true"></div>
+      <div class="foot-bottom">
+        <span>PT SOLUSINDO TOTAL TEKNIKATAMA</span>
+        <span>PRIVATE ECOMMERCE · ERP INTEGRATION · DISTRIBUTOR PLATFORMS</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+    <a href="/blog/"><span class="lang-en">← All Articles</span><span class="lang-id">← Semua Artikel</span></a>
+  </div>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+</body>
+</html>

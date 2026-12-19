@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Template siap pakai dan panduan konfigurasi nyata untuk tim Finance, Sales, HR, Operasional, dan Eksekutif — dibangun di Zoho Analytics dengan Zia AI." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://solusindotama.com/blog/zoho-dashboard-blueprints-2026/" />
+  <meta property="og:title" content="5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia" />
+  <meta property="og:description" content="Template siap pakai dan panduan konfigurasi nyata untuk tim Finance, Sales, HR, Operasional, dan Eksekutif — dibangun di Zoho Analytics dengan Zia AI." />
+  <meta property="og:image" content="/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia" />
+  <meta name="twitter:description" content="Template siap pakai dan panduan konfigurasi nyata untuk tim Finance, Sales, HR, Operasional, dan Eksekutif — dibangun di Zoho Analytics dengan Zia AI." />
+  <meta name="twitter:image" content="/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://solusindotama.com/blog/zoho-dashboard-blueprints-2026/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #6366F1; --accent-lt: #818CF8; --accent-glow: rgba(99,102,241,0.12);
+      --cta: #F59E0B; --cta-hover: #D97706;
+      --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px; --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.8; overflow-x: hidden; }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--cta-hover); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    .article-wrapper { position: relative; }
+    .article-wrapper::before {
+      content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .article-container { max-width: 960px; margin: 0 auto; padding: 120px 5% 60px; position: relative; }
+    .article-meta { font-size: .8rem; color: var(--txt-muted); margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-meta .tag {
+      font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--accent-glow); color: var(--accent-lt);
+      border-radius: 999px; padding: .25rem .7rem;
+    }
+    .article-container h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 2rem; }
+    .hero-frame { position: relative; margin-bottom: 2.5rem; padding: 10px; }
+    .hero-frame::before, .hero-frame::after { content: ''; position: absolute; width: 18px; height: 18px; border: 2px solid var(--accent-lt); pointer-events: none; }
+    .hero-frame::before { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .hero-frame::after { bottom: 0; right: 0; border-left: none; border-top: none; }
+    .article-hero { width: 100%; border-radius: var(--radius); margin-bottom: 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5); aspect-ratio: 21/9; object-fit: cover; }
+    .article-container h2 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; margin: 2.5rem 0 1rem; letter-spacing: -.005em; }
+    .article-container h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .75rem; }
+    .article-container p { color: #CBD5E1; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.85; }
+    .article-container ul, .article-container ol { color: #CBD5E1; font-size: 1.05rem; margin: 0 0 1.5rem 1.5rem; line-height: 1.8; }
+    .article-container li { margin-bottom: .5rem; }
+    .article-container strong { color: var(--txt); }
+    .article-container a { color: var(--accent-lt); }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.2); border-left: 3px solid var(--accent);
+      border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 1.75rem 0;
+    }
+    .highlight-box p:last-child { margin-bottom: 0; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin: 2rem 0;
+    }
+    .stat-card { background: var(--bg-card); padding: 1.5rem 1rem; text-align: center; }
+    .stat-card .stat-num { display: block; font-size: 2.25rem; font-weight: 900; color: var(--cta); letter-spacing: -1.5px; line-height: 1; }
+    .stat-card .stat-label { display: block; font-size: .78rem; color: var(--txt-muted); margin-top: .5rem; line-height: 1.4; }
+    .diagram-wrap { margin: 2rem 0; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; text-align: center; }
+    .diagram-wrap h3 { font-family: var(--font-mono); font-size: .78rem; font-weight: 600; color: var(--txt-muted); margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: .08em; }
+    .diagram-wrap svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .card-item { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.5rem; transition: transform .2s; }
+    .card-item:hover { transform: translateY(-3px); }
+    .card-item.cta   { border-top-color: var(--cta); }
+    .card-item.green { border-top-color: #10B981; }
+    .card-item.red   { border-top-color: #E8272E; }
+    .card-item .card-icon { width: 38px; height: 38px; margin-bottom: .75rem; color: var(--accent-lt); }
+    .card-item .card-icon svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .card-item h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .65rem; color: var(--txt); }
+    .card-item p  { font-size: .925rem; color: #94A3B8; margin-bottom: 0; line-height: 1.7; }
+    .card-item .big-num { display: block; font-size: 2.25rem; font-weight: 900; letter-spacing: -1.5px; line-height: 1; margin-bottom: .5rem; }
+    .article-container table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: .9rem; overflow-x: auto; display: block; }
+    .article-container thead th { background: var(--bg-card2); color: var(--txt); font-weight: 700; padding: .875rem 1rem; text-align: left; border-bottom: 2px solid var(--accent); white-space: nowrap; }
+    .article-container tbody td { padding: .75rem 1rem; border-bottom: 1px solid var(--border); color: #CBD5E1; vertical-align: top; }
+    .article-container tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+    .badge { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: .22rem .7rem; white-space: nowrap; }
+    .badge-green { background: rgba(16,185,129,.15); color: #34D399; border: 1px solid rgba(16,185,129,.25); }
+    .badge-amber { background: rgba(245,158,11,.15); color: #F59E0B; border: 1px solid rgba(245,158,11,.25); }
+    .badge-red   { background: rgba(239,68,68,.15);  color: #F87171; border: 1px solid rgba(239,68,68,.25); }
+    .roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .roadmap-phase { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .phase-label { font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--cta); margin-bottom: .5rem; }
+    blockquote.pull-quote { margin: 2.25rem 0; padding-left: 1.25rem; border-left: 3px solid var(--accent-lt); }
+    blockquote.pull-quote p { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.15rem, 2.2vw, 1.5rem); line-height: 1.5; color: var(--txt); margin-bottom: .4rem; }
+    blockquote.pull-quote p:last-child { margin-bottom: 0; }
+    .roadmap-phase h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .85rem; color: var(--txt); }
+    .roadmap-phase ul { list-style: none; margin: 0; padding: 0; }
+    .roadmap-phase li { font-size: .875rem; color: var(--txt-muted); padding: .35rem 0; border-bottom: 1px dashed var(--border); display: flex; gap: .5rem; align-items: flex-start; line-height: 1.5; }
+    .roadmap-phase li::before { content: '→'; color: var(--cta); flex-shrink: 0; font-weight: 700; }
+    .roadmap-phase li:last-child { border-bottom: none; }
+    .author-box { display: flex; gap: 1.25rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin: 2.5rem 0; align-items: flex-start; }
+    .author-avatar { width: 52px; height: 52px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+    .author-name { font-weight: 700; font-size: 1rem; color: var(--txt); margin-bottom: .25rem; }
+    .author-role { font-size: .78rem; color: var(--accent-lt); margin-bottom: .6rem; }
+    .author-bio { font-size: .875rem; color: var(--txt-muted); line-height: 1.7; margin: 0; }
+    .sources-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 2rem 0; }
+    .sources-box p { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--txt-muted); margin-bottom: .75rem; }
+    .sources-box ul { list-style: none; margin: 0; padding: 0; }
+    .sources-box li { font-size: .8rem; color: var(--txt-muted); padding: .3rem 0; border-bottom: 1px solid var(--border); }
+    .sources-box li:last-child { border-bottom: none; }
+    .sources-box a { color: var(--accent-lt); }
+    .article-cta {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.3); border-radius: var(--radius);
+      padding: 2.25rem; margin: 3rem 0; text-align: center;
+    }
+    .article-cta h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: .5rem; color: var(--txt); }
+    .article-cta p { font-size: .95rem; margin-bottom: 1.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .article-cta .btn {
+      display: inline-block; background: var(--cta); color: #000; font-weight: 800;
+      padding: .8rem 1.85rem; border-radius: 10px; font-size: .9rem;
+      text-decoration: none; transition: all .2s;
+    }
+    .article-cta .btn:hover { background: var(--cta-hover); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(245,158,11,.25); }
+    .article-nav {
+      display: flex; justify-content: space-between; margin-top: 3rem;
+      padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem;
+    }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+    footer { padding: 2.5rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    /* Language toggle */
+    .lang-en { display: block; }
+    .lang-id { display: block; }
+    span.lang-en { display: inline; }
+    span.lang-id { display: inline; }
+    .lang-toggle { display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.06); border-radius: 20px; padding: 3px; }
+    .lang-btn { background: transparent; border: none; color: var(--txt-muted); padding: 4px 7px; border-radius: 6px; cursor: pointer; font-size: 11px; font-weight: 700; transition: all 0.2s; font-family: inherit; }
+    .lang-btn.active { background: var(--accent); color: white; }
+    .lang-btn:hover { color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 20px; height: 14px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(8,11,20,.97); backdrop-filter: blur(20px); padding: 1.5rem 5%; border-bottom: 1px solid var(--border); flex-direction: column; gap: 1rem; z-index: 99; }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a { color: var(--txt-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border); transition: color .2s; }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia",
+    "description": "Template siap pakai dan panduan konfigurasi nyata untuk tim Finance, Sales, HR, Operasional, dan Eksekutif — dibangun di Zoho Analytics dengan Zia AI.",
+    "image": "https://solusindotama.com/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg",
+    "author": {"@type": "Person", "name": "Muljo Witono", "jobTitle": "CEO", "url": "https://solusindotama.com/about/muljo-witono/", "worksFor": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"}},
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-05-28",
+    "dateModified": "2026-06-10",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindotama.com/blog/zoho-dashboard-blueprints-2026/"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindotama.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindotama.com/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "5 Blueprint Dashboard Zoho Analytics", "item": "https://solusindotama.com/blog/zoho-dashboard-blueprints-2026/"}
+    ]
+  }
+  </script>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Beranda</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#services">Layanan</a></li>
+    <li><a href="/#contact">Kontak</a></li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+  <a class="nav-cta" href="/#contact">Konsultasi Gratis</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/">Beranda</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#services">Layanan</a>
+  <a href="/#contact">Kontak</a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+  <div class="lang-toggle" style="margin-top:.5rem;">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+</div>
+
+<div class="article-wrapper">
+<article class="article-container">
+  <div class="article-meta">
+    <span class="tag">Zoho</span>
+    <span>28 Mei 2026</span>
+    <span>10 menit baca</span>
+  </div>
+  <div class="hero-frame"><img src="/blog/img/cover-image-zoho-dashboard-blueprints-2026-05-28.jpg" alt="5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia" class="article-hero" loading="eager" /></div>
+  <h1 class="lang-en">5 Zoho Analytics Dashboard Blueprints Already Working in Indonesian Mid-Market</h1>
+  <h1 class="lang-id">5 Blueprint Dashboard Zoho Analytics yang Sudah Terbukti di Pasar Menengah Indonesia</h1>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <span class="stat-num">5</span>
+    <span class="stat-label lang-en">Ready-to-use blueprints</span>
+    <span class="stat-label lang-id">Blueprint siap pakai</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">2–4</span>
+    <span class="stat-label lang-en">Weeks to first live dashboard</span>
+    <span class="stat-label lang-id">Minggu hingga dashboard pertama tayang</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">112%</span>
+    <span class="stat-label lang-en">Average ROI from BI tools</span>
+    <span class="stat-label lang-id">Rata-rata ROI dari alat BI</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">Rp 0</span>
+    <span class="stat-label lang-en">Extra license cost if on Zoho One</span>
+    <span class="stat-label lang-id">Biaya lisensi tambahan jika pakai Zoho One</span>
+  </div>
+</div>
+
+<p class="lang-en">Our <a href="blog-zoho-analytics-bi-2026-06-02.html">BI Fundamentals Guide</a> explained <em>why</em> Indonesian enterprises need a modern analytics platform. This companion article answers the more practical question: <strong>what does a good dashboard actually look like, and how do you build it in two weeks?</strong></p>
+<p class="lang-id">Panduan <a href="blog-zoho-analytics-bi-2026-06-02.html">BI Fundamentals</a> kami menjelaskan <em>mengapa</em> perusahaan Indonesia membutuhkan platform analitik modern. Artikel pendamping ini menjawab pertanyaan yang lebih praktis: <strong>seperti apa tampilan dashboard yang baik, dan bagaimana cara membangunnya dalam dua minggu?</strong></p>
+
+<p class="lang-en">Over the past 18 months, STT Solusindo has deployed Zoho Analytics for 30+ Indonesian companies across manufacturing, distribution, and professional services. We've distilled the most impactful configurations into five proven blueprints — each with exact data sources, KPIs, Zia AI settings, and implementation time estimates.</p>
+<p class="lang-id">Selama 18 bulan terakhir, STT Solusindo telah menerapkan Zoho Analytics untuk lebih dari 30 perusahaan Indonesia di sektor manufaktur, distribusi, dan layanan profesional. Kami merangkum konfigurasi paling berdampak menjadi lima blueprint yang telah terbukti — masing-masing dilengkapi sumber data yang tepat, KPI, pengaturan Zia AI, dan estimasi waktu implementasi.</p>
+
+<p class="lang-en">These aren't generic templates. Every blueprint reflects a real deployment at a company like yours — from a 120-person FMCG distributor in Surabaya tracking cash flow to a 400-person logistics firm in Jakarta running daily workforce analytics. The goal: give your team a concrete starting point so you're looking at live data within your first month, not your third quarter.</p>
+<p class="lang-id">Ini bukan template generik. Setiap blueprint mencerminkan implementasi nyata di perusahaan seperti milik Anda — mulai dari distributor FMCG 120 karyawan di Surabaya yang memantau arus kas, hingga perusahaan logistik 400 karyawan di Jakarta yang menjalankan analitik tenaga kerja harian. Tujuannya: memberi tim Anda titik awal yang konkret agar Anda bisa melihat data langsung dalam bulan pertama, bukan kuartal ketiga.</p>
+
+<h2 class="lang-en" id="bp1">Blueprint 1 · Finance: Cash Flow, AR/AP Aging &amp; Working Capital Dashboard</h2>
+<h2 class="lang-id" id="bp1-id">Blueprint 1 · Keuangan: Dashboard Arus Kas, AR/AP Aging &amp; Modal Kerja</h2>
+
+<p class="lang-en"><strong>Department:</strong> Finance</p>
+<p class="lang-id"><strong>Departemen:</strong> Keuangan</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Finance Command Center Dashboard</h3>
+  <h3 class="lang-id">Dashboard Pusat Komando Keuangan</h3>
+  <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="f1line" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#E8272E" stop-opacity="0.5"/>
+        <stop offset="60%" stop-color="#E8272E"/>
+        <stop offset="100%" stop-color="#E8272E" stop-opacity="0.7"/>
+      </linearGradient>
+      <linearGradient id="f1area" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#E8272E" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#E8272E" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="f1line2" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#0D9488" stop-opacity="0.5"/>
+        <stop offset="100%" stop-color="#0D9488"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="#0F1427"/>
+    <rect width="480" height="36" fill="#141B33"/>
+    <text x="14" y="23" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(255,255,255,0.9)" font-weight="600">Finance Command Center · June 2026</text>
+    <rect x="408" y="10" width="58" height="16" rx="8" fill="#E8272E" opacity="0.2"/>
+    <rect x="411" y="13" width="30" height="10" rx="5" fill="#E8272E"/>
+    <text x="426" y="22" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#fff" font-weight="600">LIVE</text>
+    <rect x="8" y="44" width="100" height="50" rx="8" fill="#1C2340"/>
+    <rect x="8" y="44" width="100" height="3" rx="2" fill="#E8272E"/>
+    <text x="14" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Cash Position</text>
+    <text x="14" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 2.1B</text>
+    <text x="14" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+14% MoM</text>
+    <rect x="116" y="44" width="100" height="50" rx="8" fill="#1C2340"/>
+    <rect x="116" y="44" width="100" height="3" rx="2" fill="#F59E0B"/>
+    <text x="122" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">AR Outstanding</text>
+    <text x="122" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 874M</text>
+    <text x="122" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#FBBF24">32 invoices open</text>
+    <rect x="224" y="44" width="100" height="50" rx="8" fill="#1C2340"/>
+    <rect x="224" y="44" width="100" height="3" rx="2" fill="#0D9488"/>
+    <text x="230" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">AP Due 30d</text>
+    <text x="230" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 412M</text>
+    <text x="230" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="rgba(255,255,255,0.5)">11 vendors pending</text>
+    <rect x="332" y="44" width="140" height="50" rx="8" fill="#1C2340"/>
+    <rect x="332" y="44" width="140" height="3" rx="2" fill="#7C3AED"/>
+    <text x="338" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Working Capital Ratio</text>
+    <text x="338" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">2.41×</text>
+    <text x="338" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">Above 2.0× target ✓</text>
+    <rect x="8" y="104" width="292" height="150" rx="8" fill="#1C2340"/>
+    <text x="18" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">CASH INFLOW VS OUTFLOW</text>
+    <line x1="18" y1="145" x2="292" y2="145" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <line x1="18" y1="165" x2="292" y2="165" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <line x1="18" y1="185" x2="292" y2="185" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <line x1="18" y1="205" x2="292" y2="205" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <path d="M24 220 L24 190 C52 182 80 168 108 155 C136 142 164 135 192 125 C220 115 248 108 292 104 L292 220 Z" fill="url(#f1area)"/>
+    <path d="M24 190 C52 182 80 168 108 155 C136 142 164 135 192 125 C220 115 248 108 292 104" fill="none" stroke="url(#f1line)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M24 215 C52 210 80 205 108 200 C136 195 164 192 192 188 C220 183 248 180 292 176" fill="none" stroke="url(#f1line2)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 2"/>
+    <text x="296" y="108" font-family="DM Sans,sans-serif" font-size="7" fill="#E8272E">← Inflow</text>
+    <text x="296" y="180" font-family="DM Sans,sans-serif" font-size="7" fill="#0D9488">← Outflow</text>
+    <text x="18" y="238" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">Jan  Feb  Mar  Apr  May  Jun</text>
+    <rect x="308" y="104" width="164" height="150" rx="8" fill="#1C2340"/>
+    <text x="318" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">AR AGING</text>
+    <text x="318" y="143" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">0–30 days</text>
+    <rect x="318" y="148" width="120" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="318" y="148" width="96" height="9" rx="4" fill="#34D399" opacity="0.8"/>
+    <text x="318" y="170" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">31–60 days</text>
+    <rect x="318" y="175" width="120" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="318" y="175" width="60" height="9" rx="4" fill="#F59E0B" opacity="0.8"/>
+    <text x="318" y="197" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">61–90 days</text>
+    <rect x="318" y="202" width="120" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="318" y="202" width="30" height="9" rx="4" fill="#E8272E" opacity="0.9"/>
+    <text x="318" y="224" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">&gt;90 days</text>
+    <rect x="318" y="229" width="120" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="318" y="229" width="12" height="9" rx="4" fill="#7C3AED" opacity="0.9"/>
+    <rect x="8" y="262" width="464" height="46" rx="8" fill="rgba(232,39,46,0.1)" stroke="rgba(232,39,46,0.3)" stroke-width="0.5"/>
+    <rect x="8" y="262" width="4" height="46" rx="2" fill="#E8272E"/>
+    <text x="20" y="279" font-family="DM Sans,sans-serif" font-size="8" fill="#FF7A7F" font-weight="600">⚡ ZIA AI ALERT</text>
+    <text x="20" y="294" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">3 invoices from PT. Maju Bersama exceed 90-day threshold. Predicted DSO increase of 4.2 days next quarter.</text>
+    <text x="20" y="305" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Detected 2h ago · Confidence 94% · Recommended action: escalate to collections</text>
+  </svg>
+</div>
+
+<p class="lang-en">The Finance dashboard gives your CFO and finance director a single view of cash position, AR aging, AP obligations, and working capital ratio — updated every hour from Zoho Books. Zia's anomaly detection flags invoices approaching 90 days before they become write-off risks.</p>
+<p class="lang-id">Dashboard Keuangan memberi CFO dan direktur keuangan Anda satu tampilan terpadu untuk posisi kas, AR aging, kewajiban AP, dan rasio modal kerja — diperbarui setiap jam dari Zoho Books. Deteksi anomali Zia menandai faktur yang mendekati 90 hari sebelum menjadi risiko penghapusan.</p>
+
+<h3 class="lang-en">Key KPIs: Finance Dashboard</h3>
+<h3 class="lang-id">KPI Utama: Dashboard Keuangan</h3>
+
+<ul>
+  <li><span class="lang-en"><strong>Cash Position (real-time)</strong> — Bank balance from Zoho Books banking feed</span><span class="lang-id"><strong>Posisi Kas (real-time)</strong> — Saldo bank dari feed perbankan Zoho Books</span></li>
+  <li><span class="lang-en"><strong>AR Aging Buckets (0–30, 31–60, 61–90, 90+)</strong> — Auto-segmented from open invoices</span><span class="lang-id"><strong>Kelompok AR Aging (0–30, 31–60, 61–90, 90+)</strong> — Otomatis tersegmentasi dari faktur terbuka</span></li>
+  <li><span class="lang-en"><strong>AP Due Next 30 Days</strong> — Vendor payment forecast from Bills module</span><span class="lang-id"><strong>AP Jatuh Tempo 30 Hari ke Depan</strong> — Proyeksi pembayaran vendor dari modul Bills</span></li>
+  <li><span class="lang-en"><strong>Working Capital Ratio</strong> — Current assets ÷ current liabilities, live</span><span class="lang-id"><strong>Rasio Modal Kerja</strong> — Aset lancar ÷ kewajiban lancar, langsung</span></li>
+  <li><span class="lang-en"><strong>Zia Cash Flow Forecast (30-day)</strong> — ML projection based on 12-month historical</span><span class="lang-id"><strong>Proyeksi Arus Kas Zia (30 hari)</strong> — Proyeksi ML berdasarkan historis 12 bulan</span></li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Item</span><span class="lang-id">Item</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lang-en">Data Source</span><span class="lang-id">Sumber Data</span></td>
+      <td><span class="lang-en">Zoho Books</span><span class="lang-id">Zoho Books</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Setup Time</span><span class="lang-id">Waktu Pemasangan</span></td>
+      <td><span class="lang-en">1–2 weeks</span><span class="lang-id">1–2 minggu</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Plan Tier</span><span class="lang-id">Tingkatan Paket</span></td>
+      <td><span class="badge badge-green"><span class="lang-en">Zoho Analytics Basic+</span><span class="lang-id">Zoho Analytics Basic+</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="lang-en" id="bp2">Blueprint 2 · Sales: Pipeline Health, Win-Rate Analysis &amp; Revenue Forecast</h2>
+<h2 class="lang-id" id="bp2-id">Blueprint 2 · Penjualan: Kesehatan Pipeline, Analisis Win-Rate &amp; Proyeksi Pendapatan</h2>
+
+<p class="lang-en"><strong>Department:</strong> Sales</p>
+<p class="lang-id"><strong>Departemen:</strong> Penjualan</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Sales Pipeline Intelligence Dashboard</h3>
+  <h3 class="lang-id">Dashboard Intelijen Pipeline Penjualan</h3>
+  <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="s2bar1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#F59E0B"/>
+        <stop offset="100%" stop-color="#D97706"/>
+      </linearGradient>
+      <linearGradient id="s2fore" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#F59E0B"/>
+        <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.3"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="#0F1427"/>
+    <rect width="480" height="36" fill="#141B33"/>
+    <text x="14" y="23" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(255,255,255,0.9)" font-weight="600">Sales Pipeline Intelligence · Q2 2026</text>
+    <rect x="8" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="8" y="44" width="108" height="3" rx="2" fill="#F59E0B"/>
+    <text x="14" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Pipeline Value</text>
+    <text x="14" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 18.7B</text>
+    <text x="14" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+8% vs Q1</text>
+    <rect x="124" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="124" y="44" width="108" height="3" rx="2" fill="#E8272E"/>
+    <text x="130" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Win Rate</text>
+    <text x="130" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">28.4%</text>
+    <text x="130" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#FBBF24">↑ 3.1pp vs target</text>
+    <rect x="240" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="240" y="44" width="108" height="3" rx="2" fill="#0D9488"/>
+    <text x="246" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Avg Deal Size</text>
+    <text x="246" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 312M</text>
+    <text x="246" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+22% YoY</text>
+    <rect x="356" y="44" width="116" height="50" rx="8" fill="#1C2340"/>
+    <rect x="356" y="44" width="116" height="3" rx="2" fill="#7C3AED"/>
+    <text x="362" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Q2 Forecast (Zia)</text>
+    <text x="362" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 5.3B</text>
+    <text x="362" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#C4B5FD">±6% confidence</text>
+    <rect x="8" y="104" width="210" height="150" rx="8" fill="#1C2340"/>
+    <text x="18" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">PIPELINE FUNNEL</text>
+    <text x="18" y="140" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Leads (412)</text>
+    <rect x="18" y="144" width="180" height="12" rx="6" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="144" width="180" height="12" rx="6" fill="url(#s2bar1)" opacity="0.9"/>
+    <text x="18" y="172" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Qualified (187)</text>
+    <rect x="18" y="176" width="180" height="12" rx="6" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="176" width="130" height="12" rx="6" fill="url(#s2bar1)" opacity="0.75"/>
+    <text x="18" y="204" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Proposal (89)</text>
+    <rect x="18" y="208" width="180" height="12" rx="6" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="208" width="78" height="12" rx="6" fill="url(#s2bar1)" opacity="0.6"/>
+    <text x="18" y="236" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Negotiation (34)</text>
+    <rect x="18" y="240" width="180" height="12" rx="6" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="240" width="36" height="12" rx="6" fill="url(#s2bar1)" opacity="0.45"/>
+    <rect x="226" y="104" width="246" height="150" rx="8" fill="#1C2340"/>
+    <text x="236" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">ZIA REVENUE FORECAST</text>
+    <rect x="240" y="185" width="18" height="50" rx="4" fill="#F59E0B" opacity="0.9"/>
+    <rect x="264" y="170" width="18" height="65" rx="4" fill="#F59E0B" opacity="0.9"/>
+    <rect x="288" y="160" width="18" height="75" rx="4" fill="#F59E0B" opacity="0.9"/>
+    <rect x="312" y="150" width="18" height="85" rx="4" fill="#F59E0B" opacity="0.5" stroke="#F59E0B" stroke-width="1" stroke-dasharray="2 2"/>
+    <rect x="336" y="135" width="18" height="100" rx="4" fill="#F59E0B" opacity="0.4" stroke="#F59E0B" stroke-width="1" stroke-dasharray="2 2"/>
+    <rect x="360" y="120" width="18" height="115" rx="4" fill="#F59E0B" opacity="0.3" stroke="#F59E0B" stroke-width="1" stroke-dasharray="2 2"/>
+    <path d="M312 140 L378 105" fill="none" stroke="rgba(245,158,11,0.3)" stroke-width="8" stroke-linecap="round"/>
+    <line x1="312" y1="118" x2="312" y2="248" stroke="rgba(255,255,255,0.15)" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="313" y="115" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Forecast →</text>
+    <text x="236" y="256" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">Q1     Apr  May  Jun  Jul  Aug  Sep</text>
+    <rect x="8" y="262" width="464" height="46" rx="8" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.25)" stroke-width="0.5"/>
+    <rect x="8" y="262" width="4" height="46" rx="2" fill="#F59E0B"/>
+    <text x="20" y="279" font-family="DM Sans,sans-serif" font-size="8" fill="#FBBF24" font-weight="600">🎯 ZIA INSIGHT</text>
+    <text x="20" y="294" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Rep Andi Prasetyo has 14 deals stalled &gt;21 days in Proposal stage. Recommended: manager coaching session.</text>
+    <text x="20" y="305" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Pattern detected from 8 months of historical deal velocity data · Accuracy 89%</text>
+  </svg>
+</div>
+
+<p class="lang-en">Built on Zoho CRM + Analytics, this dashboard gives your sales manager a complete view of pipeline health — from lead volume down to individual rep performance. Zia Forecast projects quarterly revenue with ML confidence bands so you're never caught off guard at QBR time.</p>
+<p class="lang-id">Dibangun di atas Zoho CRM + Analytics, dashboard ini memberi manajer penjualan Anda tampilan lengkap kesehatan pipeline — dari volume lead hingga kinerja individu. Zia Forecast memproyeksikan pendapatan kuartalan dengan batas kepercayaan ML agar Anda tidak pernah terkejut saat sesi QBR.</p>
+
+<h3 class="lang-en">Key KPIs: Sales Dashboard</h3>
+<h3 class="lang-id">KPI Utama: Dashboard Penjualan</h3>
+
+<ul>
+  <li><span class="lang-en"><strong>Pipeline Stage Conversion Rates</strong> — Where deals are dropping and why</span><span class="lang-id"><strong>Tingkat Konversi Tahap Pipeline</strong> — Di mana deal menghilang dan mengapa</span></li>
+  <li><span class="lang-en"><strong>Win Rate by Rep, Product, Region</strong> — Multi-dimensional breakdown from CRM deal data</span><span class="lang-id"><strong>Win Rate per Rep, Produk, Wilayah</strong> — Rincian multi-dimensi dari data deal CRM</span></li>
+  <li><span class="lang-en"><strong>Zia Quarterly Revenue Forecast</strong> — ML model with ±confidence band</span><span class="lang-id"><strong>Proyeksi Pendapatan Kuartalan Zia</strong> — Model ML dengan batas kepercayaan ±</span></li>
+  <li><span class="lang-en"><strong>Deal Velocity (Days to Close)</strong> — Average and per-stage time, by rep</span><span class="lang-id"><strong>Kecepatan Deal (Hari hingga Tutup)</strong> — Rata-rata dan waktu per tahap, per rep</span></li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Item</span><span class="lang-id">Item</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lang-en">Data Source</span><span class="lang-id">Sumber Data</span></td>
+      <td><span class="lang-en">Zoho CRM</span><span class="lang-id">Zoho CRM</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Setup Time</span><span class="lang-id">Waktu Pemasangan</span></td>
+      <td><span class="lang-en">1–2 weeks</span><span class="lang-id">1–2 minggu</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Plan Tier</span><span class="lang-id">Tingkatan Paket</span></td>
+      <td><span class="badge badge-amber"><span class="lang-en">Zoho Analytics Enterprise</span><span class="lang-id">Zoho Analytics Enterprise</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="lang-en" id="bp3">Blueprint 3 · HR: Workforce Cost, Headcount &amp; Attrition Risk Monitor</h2>
+<h2 class="lang-id" id="bp3-id">Blueprint 3 · SDM: Biaya Tenaga Kerja, Jumlah Karyawan &amp; Monitor Risiko Atrisi</h2>
+
+<p class="lang-en"><strong>Department:</strong> Human Resources</p>
+<p class="lang-id"><strong>Departemen:</strong> Sumber Daya Manusia</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">HR Analytics — Workforce Intelligence Dashboard</h3>
+  <h3 class="lang-id">Analitik SDM — Dashboard Intelijen Tenaga Kerja</h3>
+  <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="h3teal" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0D9488"/>
+        <stop offset="100%" stop-color="#0F766E"/>
+      </linearGradient>
+      <linearGradient id="h3area" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0D9488" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="#0F1427"/>
+    <rect width="480" height="36" fill="#141B33"/>
+    <text x="14" y="23" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(255,255,255,0.9)" font-weight="600">HR Analytics · Workforce Intelligence</text>
+    <rect x="8" y="44" width="104" height="50" rx="8" fill="#1C2340"/>
+    <rect x="8" y="44" width="104" height="3" rx="2" fill="#0D9488"/>
+    <text x="14" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Total Headcount</text>
+    <text x="14" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">347</text>
+    <text x="14" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+12 new hires Jun</text>
+    <rect x="120" y="44" width="104" height="50" rx="8" fill="#1C2340"/>
+    <rect x="120" y="44" width="104" height="3" rx="2" fill="#E8272E"/>
+    <text x="126" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Attrition Rate (YTD)</text>
+    <text x="126" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">6.2%</text>
+    <text x="126" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#FBBF24">↑ Watch threshold 7%</text>
+    <rect x="232" y="44" width="104" height="50" rx="8" fill="#1C2340"/>
+    <rect x="232" y="44" width="104" height="3" rx="2" fill="#F59E0B"/>
+    <text x="238" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Total Payroll Cost</text>
+    <text x="238" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">Rp 2.3B</text>
+    <text x="238" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="rgba(255,255,255,0.5)">Jun 2026 monthly</text>
+    <rect x="344" y="44" width="128" height="50" rx="8" fill="#1C2340"/>
+    <rect x="344" y="44" width="128" height="3" rx="2" fill="#7C3AED"/>
+    <text x="350" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Avg Training Hours/EE</text>
+    <text x="350" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">18.4h</text>
+    <text x="350" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+6h vs target 12h</text>
+    <rect x="8" y="104" width="220" height="150" rx="8" fill="#1C2340"/>
+    <text x="18" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">ATTRITION RISK BY DEPT</text>
+    <text x="18" y="140" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Operations (42)</text>
+    <rect x="18" y="144" width="180" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="144" width="144" height="9" rx="4" fill="#E8272E" opacity="0.85"/>
+    <text x="164" y="152" font-family="DM Mono,monospace" font-size="7" fill="#FF7A7F">High</text>
+    <text x="18" y="167" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Sales (28)</text>
+    <rect x="18" y="171" width="180" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="171" width="90" height="9" rx="4" fill="#F59E0B" opacity="0.8"/>
+    <text x="110" y="179" font-family="DM Mono,monospace" font-size="7" fill="#FBBF24">Med</text>
+    <text x="18" y="194" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Finance (15)</text>
+    <rect x="18" y="198" width="180" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="198" width="45" height="9" rx="4" fill="#0D9488" opacity="0.8"/>
+    <text x="65" y="206" font-family="DM Mono,monospace" font-size="7" fill="#34D399">Low</text>
+    <text x="18" y="221" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">IT (12)</text>
+    <rect x="18" y="225" width="180" height="9" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="18" y="225" width="27" height="9" rx="4" fill="#0D9488" opacity="0.7"/>
+    <text x="47" y="233" font-family="DM Mono,monospace" font-size="7" fill="#34D399">Low</text>
+    <rect x="236" y="104" width="236" height="150" rx="8" fill="#1C2340"/>
+    <text x="246" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">HEADCOUNT TREND</text>
+    <line x1="246" y1="155" x2="460" y2="155" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <line x1="246" y1="180" x2="460" y2="180" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <line x1="246" y1="205" x2="460" y2="205" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <path d="M252 225 L252 210 L288 202 L324 196 L360 188 L396 175 L432 165 L460 155" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round"/>
+    <path d="M252 225 L252 210 L288 202 L324 196 L360 188 L396 175 L432 165 L460 155 L460 248 L252 248 Z" fill="url(#h3area)"/>
+    <text x="246" y="244" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">Jan Feb Mar Apr May Jun Jul</text>
+    <rect x="8" y="262" width="464" height="46" rx="8" fill="rgba(232,39,46,0.1)" stroke="rgba(232,39,46,0.3)" stroke-width="0.5"/>
+    <rect x="8" y="262" width="4" height="46" rx="2" fill="#E8272E"/>
+    <text x="20" y="279" font-family="DM Sans,sans-serif" font-size="8" fill="#FF7A7F" font-weight="600">⚡ ZIA ANOMALY DETECTED</text>
+    <text x="20" y="294" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Operations dept attrition spiked 2.1× in May. Correlated with OT hours &gt;20% above avg. Predict 3 more exits in July.</text>
+    <text x="20" y="305" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Based on 14 months of pattern data · Action: schedule stay interviews before Jul 15</text>
+  </svg>
+</div>
+
+<p class="lang-en">Blend Zoho People payroll data with department performance to surface people analytics your HR director can act on. Zia's anomaly detection catches unusual attrition spikes and correlates them with overtime hours, engagement scores, and team tenure patterns before a crisis develops.</p>
+<p class="lang-id">Gabungkan data penggajian Zoho People dengan kinerja departemen untuk menghadirkan analitik SDM yang dapat ditindaklanjuti oleh direktur HR Anda. Deteksi anomali Zia menangkap lonjakan atrisi yang tidak biasa dan mengkorelasikannya dengan jam lembur, skor keterlibatan, dan pola masa kerja tim sebelum krisis berkembang.</p>
+
+<h3 class="lang-en">Key KPIs: HR Dashboard</h3>
+<h3 class="lang-id">KPI Utama: Dashboard SDM</h3>
+
+<ul>
+  <li><span class="lang-en"><strong>Headcount by Department (trended)</strong> — Live from Zoho People employee records</span><span class="lang-id"><strong>Jumlah Karyawan per Departemen (tren)</strong> — Langsung dari data karyawan Zoho People</span></li>
+  <li><span class="lang-en"><strong>Attrition Rate &amp; Risk Score by Dept</strong> — Zia ML model, updated monthly</span><span class="lang-id"><strong>Tingkat Atrisi &amp; Skor Risiko per Departemen</strong> — Model ML Zia, diperbarui bulanan</span></li>
+  <li><span class="lang-en"><strong>Total Payroll Cost vs Budget</strong> — Variance alert when &gt;5% off-plan</span><span class="lang-id"><strong>Total Biaya Penggajian vs Anggaran</strong> — Peringatan varians jika &gt;5% di luar rencana</span></li>
+  <li><span class="lang-en"><strong>Training Hours &amp; Certification Rates</strong> — Compliance readiness per department</span><span class="lang-id"><strong>Jam Pelatihan &amp; Tingkat Sertifikasi</strong> — Kesiapan kepatuhan per departemen</span></li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Item</span><span class="lang-id">Item</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lang-en">Data Source</span><span class="lang-id">Sumber Data</span></td>
+      <td><span class="lang-en">Zoho People</span><span class="lang-id">Zoho People</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Setup Time</span><span class="lang-id">Waktu Pemasangan</span></td>
+      <td><span class="lang-en">2–3 weeks</span><span class="lang-id">2–3 minggu</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Plan Tier</span><span class="lang-id">Tingkatan Paket</span></td>
+      <td><span class="badge badge-amber"><span class="lang-en">Zoho Analytics Enterprise</span><span class="lang-id">Zoho Analytics Enterprise</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="lang-en" id="bp4">Blueprint 4 · Operations: SLA Performance, Ticket Resolution &amp; Delivery Tracking</h2>
+<h2 class="lang-id" id="bp4-id">Blueprint 4 · Operasional: Kinerja SLA, Resolusi Tiket &amp; Pelacakan Pengiriman</h2>
+
+<p class="lang-en"><strong>Department:</strong> Operations &amp; Customer Support</p>
+<p class="lang-id"><strong>Departemen:</strong> Operasional &amp; Dukungan Pelanggan</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Operations Command — SLA &amp; Delivery Dashboard</h3>
+  <h3 class="lang-id">Pusat Komando Operasional — Dashboard SLA &amp; Pengiriman</h3>
+  <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="v4bar" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#7C3AED"/>
+        <stop offset="100%" stop-color="#5B21B6"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="#0F1427"/>
+    <rect width="480" height="36" fill="#141B33"/>
+    <text x="14" y="23" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(255,255,255,0.9)" font-weight="600">Operations Command · SLA &amp; Delivery</text>
+    <rect x="8" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="8" y="44" width="108" height="3" rx="2" fill="#7C3AED"/>
+    <text x="14" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">SLA Compliance</text>
+    <text x="14" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">94.2%</text>
+    <text x="14" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">Above 92% target ✓</text>
+    <rect x="124" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="124" y="44" width="108" height="3" rx="2" fill="#0D9488"/>
+    <text x="130" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Avg Resolution Time</text>
+    <text x="130" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">3.8h</text>
+    <text x="130" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#FBBF24">Target: 4h ↓ improve</text>
+    <rect x="240" y="44" width="108" height="50" rx="8" fill="#1C2340"/>
+    <rect x="240" y="44" width="108" height="3" rx="2" fill="#E8272E"/>
+    <text x="246" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">Open Tickets</text>
+    <text x="246" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">247</text>
+    <text x="246" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#FBBF24">↑ 18 breached SLA</text>
+    <rect x="356" y="44" width="116" height="50" rx="8" fill="#1C2340"/>
+    <rect x="356" y="44" width="116" height="3" rx="2" fill="#F59E0B"/>
+    <text x="362" y="62" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.45)">CSAT Score</text>
+    <text x="362" y="79" font-family="Playfair Display,serif" font-size="15" fill="#FFF" font-weight="700">4.3/5</text>
+    <text x="362" y="90" font-family="DM Sans,sans-serif" font-size="6" fill="#34D399">+0.2 vs last month</text>
+    <rect x="8" y="104" width="280" height="150" rx="8" fill="#1C2340"/>
+    <text x="18" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">TICKET VOLUME BY DAY (JUN)</text>
+    <rect x="20" y="195" width="14" height="55" rx="3" fill="url(#v4bar)" opacity="0.6"/>
+    <rect x="38" y="175" width="14" height="75" rx="3" fill="url(#v4bar)" opacity="0.7"/>
+    <rect x="56" y="185" width="14" height="65" rx="3" fill="url(#v4bar)" opacity="0.7"/>
+    <rect x="74" y="190" width="14" height="60" rx="3" fill="url(#v4bar)" opacity="0.65"/>
+    <rect x="92" y="160" width="14" height="90" rx="3" fill="url(#v4bar)" opacity="0.85"/>
+    <rect x="110" y="168" width="14" height="82" rx="3" fill="url(#v4bar)" opacity="0.8"/>
+    <rect x="128" y="155" width="14" height="95" rx="3" fill="url(#v4bar)" opacity="0.9"/>
+    <rect x="146" y="165" width="14" height="85" rx="3" fill="url(#v4bar)" opacity="0.8"/>
+    <rect x="164" y="180" width="14" height="70" rx="3" fill="url(#v4bar)" opacity="0.7"/>
+    <rect x="182" y="170" width="14" height="80" rx="3" fill="url(#v4bar)" opacity="0.75"/>
+    <rect x="200" y="140" width="14" height="110" rx="3" fill="#E8272E" opacity="0.9"/>
+    <rect x="218" y="155" width="14" height="95" rx="3" fill="url(#v4bar)" opacity="0.75"/>
+    <rect x="236" y="175" width="14" height="75" rx="3" fill="url(#v4bar)" opacity="0.65"/>
+    <rect x="254" y="168" width="14" height="82" rx="3" fill="url(#v4bar)" opacity="0.7"/>
+    <text x="200" y="135" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="7" fill="#FF7A7F">Peak</text>
+    <line x1="200" y1="137" x2="207" y2="140" stroke="#FF7A7F" stroke-width="0.8"/>
+    <line x1="14" y1="175" x2="278" y2="175" stroke="rgba(245,158,11,0.5)" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="280" y="179" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(245,158,11,0.7)">SLA</text>
+    <text x="14" y="262" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">W1   W2   W3   W4</text>
+    <rect x="296" y="104" width="176" height="150" rx="8" fill="#1C2340"/>
+    <text x="306" y="121" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">STATUS BREAKDOWN</text>
+    <rect x="306" y="130" width="12" height="12" rx="2" fill="#34D399" opacity="0.8"/>
+    <text x="322" y="141" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Resolved (168)</text>
+    <text x="442" y="141" text-anchor="end" font-family="DM Mono,monospace" font-size="8" fill="#34D399">68%</text>
+    <rect x="306" y="154" width="12" height="12" rx="2" fill="#7C3AED" opacity="0.8"/>
+    <text x="322" y="165" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">In Progress (41)</text>
+    <text x="442" y="165" text-anchor="end" font-family="DM Mono,monospace" font-size="8" fill="#C4B5FD">17%</text>
+    <rect x="306" y="178" width="12" height="12" rx="2" fill="#F59E0B" opacity="0.8"/>
+    <text x="322" y="189" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Open (20)</text>
+    <text x="442" y="189" text-anchor="end" font-family="DM Mono,monospace" font-size="8" fill="#FBBF24">8%</text>
+    <rect x="306" y="202" width="12" height="12" rx="2" fill="#E8272E" opacity="0.8"/>
+    <text x="322" y="213" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">Breached (18)</text>
+    <text x="442" y="213" text-anchor="end" font-family="DM Mono,monospace" font-size="8" fill="#FF7A7F">7%</text>
+    <rect x="8" y="262" width="464" height="46" rx="8" fill="rgba(124,58,237,0.1)" stroke="rgba(124,58,237,0.3)" stroke-width="0.5"/>
+    <rect x="8" y="262" width="4" height="46" rx="2" fill="#7C3AED"/>
+    <text x="20" y="279" font-family="DM Sans,sans-serif" font-size="8" fill="#C4B5FD" font-weight="600">🔮 ZIA PREDICTION</text>
+    <text x="20" y="294" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.7)">SLA breach risk elevated this Friday: predicted 34 open tickets at end-of-day. Consider adding 2 agents on afternoon shift.</text>
+    <text x="20" y="305" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Based on 6-month Friday volume patterns · Zoho Desk + Analytics integration · Confidence 87%</text>
+  </svg>
+</div>
+
+<p class="lang-en">For companies using Zoho Desk, this dashboard surfaces SLA compliance, ticket volume by agent and priority, and CSAT trends in one view. The real power is Zia's predictive alerting — it flags upcoming breach risk 48 hours before it happens so operations managers can proactively staff up.</p>
+<p class="lang-id">Untuk perusahaan yang menggunakan Zoho Desk, dashboard ini menampilkan kepatuhan SLA, volume tiket per agen dan prioritas, serta tren CSAT dalam satu tampilan. Kekuatan sesungguhnya adalah peringatan prediktif Zia — menandai risiko pelanggaran 48 jam sebelum terjadi agar manajer operasional dapat menambah staf secara proaktif.</p>
+
+<h3 class="lang-en">Key KPIs: Operations Dashboard</h3>
+<h3 class="lang-id">KPI Utama: Dashboard Operasional</h3>
+
+<ul>
+  <li><span class="lang-en"><strong>SLA Compliance % (real-time)</strong> — By account, priority tier, and department</span><span class="lang-id"><strong>Kepatuhan SLA % (real-time)</strong> — Per akun, tingkat prioritas, dan departemen</span></li>
+  <li><span class="lang-en"><strong>Ticket Volume Heatmap by Day/Hour</strong> — Staffing optimization signal from Zoho Desk</span><span class="lang-id"><strong>Heatmap Volume Tiket per Hari/Jam</strong> — Sinyal optimasi staf dari Zoho Desk</span></li>
+  <li><span class="lang-en"><strong>SLA Breach Risk Forecast (Zia)</strong> — 48-hour predictive alert system</span><span class="lang-id"><strong>Proyeksi Risiko Pelanggaran SLA (Zia)</strong> — Sistem peringatan prediktif 48 jam</span></li>
+  <li><span class="lang-en"><strong>CSAT Trend &amp; Agent Leaderboard</strong> — Customer satisfaction scoring from Desk surveys</span><span class="lang-id"><strong>Tren CSAT &amp; Peringkat Agen</strong> — Skor kepuasan pelanggan dari survei Desk</span></li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Item</span><span class="lang-id">Item</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lang-en">Data Source</span><span class="lang-id">Sumber Data</span></td>
+      <td><span class="lang-en">Zoho Desk</span><span class="lang-id">Zoho Desk</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Setup Time</span><span class="lang-id">Waktu Pemasangan</span></td>
+      <td><span class="lang-en">1 week</span><span class="lang-id">1 minggu</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Plan Tier</span><span class="lang-id">Tingkatan Paket</span></td>
+      <td><span class="badge badge-green"><span class="lang-en">Zoho Analytics Basic+</span><span class="lang-id">Zoho Analytics Basic+</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="lang-en" id="bp5">Blueprint 5 · Executive: KPI Command Center — One Screen, All Decisions</h2>
+<h2 class="lang-id" id="bp5-id">Blueprint 5 · Eksekutif: Pusat Komando KPI — Satu Layar, Semua Keputusan</h2>
+
+<p class="lang-en"><strong>Department:</strong> C-Suite / Board</p>
+<p class="lang-id"><strong>Departemen:</strong> C-Suite / Dewan Direksi</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Executive Command Center Dashboard</h3>
+  <h3 class="lang-id">Dashboard Pusat Komando Eksekutif</h3>
+  <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="e5rev" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#E11D48" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="#0F1427"/>
+    <rect width="480" height="36" fill="#141B33"/>
+    <text x="14" y="23" font-family="DM Sans,sans-serif" font-size="10" fill="rgba(255,255,255,0.9)" font-weight="600">Executive Command · PT [Company] · Live</text>
+    <rect x="420" y="9" width="52" height="18" rx="9" fill="rgba(232,39,46,0.2)" stroke="rgba(232,39,46,0.5)" stroke-width="0.5"/>
+    <text x="446" y="22" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" fill="#FF7A7F" font-weight="600">● LIVE</text>
+    <rect x="8" y="44" width="148" height="60" rx="8" fill="#1C2340"/>
+    <text x="16" y="63" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Monthly Revenue</text>
+    <text x="16" y="84" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">Rp 4.2B</text>
+    <text x="16" y="97" font-family="DM Sans,sans-serif" font-size="7" fill="#34D399">▲ 12.4% vs May</text>
+    <rect x="164" y="44" width="148" height="60" rx="8" fill="#1C2340"/>
+    <text x="172" y="63" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Gross Margin</text>
+    <text x="172" y="84" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">38.7%</text>
+    <text x="172" y="97" font-family="DM Sans,sans-serif" font-size="7" fill="#34D399">▲ 2.1pp vs Q1</text>
+    <rect x="320" y="44" width="152" height="60" rx="8" fill="#1C2340"/>
+    <text x="328" y="63" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">EBITDA</text>
+    <text x="328" y="84" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">Rp 892M</text>
+    <text x="328" y="97" font-family="DM Sans,sans-serif" font-size="7" fill="#FBBF24">▲ 8.2% vs target</text>
+    <rect x="8" y="112" width="148" height="60" rx="8" fill="#1C2340"/>
+    <text x="16" y="131" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Customer Satisfaction</text>
+    <text x="16" y="152" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">4.3/5</text>
+    <text x="16" y="165" font-family="DM Sans,sans-serif" font-size="7" fill="#34D399">▲ NPS: 42</text>
+    <rect x="164" y="112" width="148" height="60" rx="8" fill="#1C2340"/>
+    <text x="172" y="131" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Pipeline Coverage</text>
+    <text x="172" y="152" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">4.4×</text>
+    <text x="172" y="165" font-family="DM Sans,sans-serif" font-size="7" fill="#34D399">Healthy (&gt;3× target)</text>
+    <rect x="320" y="112" width="152" height="60" rx="8" fill="#1C2340"/>
+    <text x="328" y="131" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">Employee Count</text>
+    <text x="328" y="152" font-family="Playfair Display,serif" font-size="20" fill="#FFFFFF" font-weight="700">347</text>
+    <text x="328" y="165" font-family="DM Sans,sans-serif" font-size="7" fill="#FBBF24">Attrition: 6.2%</text>
+    <rect x="8" y="180" width="464" height="80" rx="8" fill="#1C2340"/>
+    <text x="18" y="197" font-family="DM Sans,sans-serif" font-size="8" fill="rgba(255,255,255,0.45)" font-weight="600" letter-spacing="0.5">12-MONTH REVENUE TREND (Rp Billion)</text>
+    <path d="M18 252 L18 238 C56 235 80 230 112 222 C144 215 168 210 200 204 C232 198 256 192 288 185 C320 178 344 172 376 164 C408 156 432 149 464 140 L464 252 Z" fill="url(#e5rev)"/>
+    <path d="M18 238 C56 235 80 230 112 222 C144 215 168 210 200 204 C232 198 256 192 288 185 C320 178 344 172 376 164 C408 156 432 149 464 140" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="200" cy="204" r="3" fill="#F59E0B"/>
+    <text x="200" y="215" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="6" fill="#F59E0B">Q1</text>
+    <circle cx="376" cy="164" r="3" fill="#F59E0B"/>
+    <text x="376" y="175" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="6" fill="#F59E0B">Q2</text>
+    <text x="18" y="265" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.3)">Jul'25  Aug  Sep  Oct  Nov  Dec  Jan'26  Feb  Mar  Apr  May  Jun</text>
+    <rect x="8" y="267" width="226" height="38" rx="6" fill="rgba(52,211,153,0.08)" stroke="rgba(52,211,153,0.2)" stroke-width="0.5"/>
+    <text x="18" y="282" font-family="DM Sans,sans-serif" font-size="7" fill="#34D399" font-weight="600">✓ Revenue on track vs FY plan</text>
+    <text x="18" y="295" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">Zia: 89% probability of hitting Rp 50B annual</text>
+    <rect x="242" y="267" width="230" height="38" rx="6" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.2)" stroke-width="0.5"/>
+    <text x="252" y="282" font-family="DM Sans,sans-serif" font-size="7" fill="#FBBF24" font-weight="600">⚠ AR aging: review needed</text>
+    <text x="252" y="295" font-family="DM Sans,sans-serif" font-size="7" fill="rgba(255,255,255,0.5)">3 accounts &gt;90 days · total: Rp 124M at risk</text>
+  </svg>
+</div>
+
+<p class="lang-en">Designed for CEOs and directors who need the full business picture in 30 seconds. This dashboard aggregates KPIs from Zoho CRM, Books, People, and Desk into one unified board-ready view. Zia surfaces the 2–3 things that need attention so executives aren't scrolling through 40 widgets.</p>
+<p class="lang-id">Dirancang untuk CEO dan direktur yang membutuhkan gambaran bisnis lengkap dalam 30 detik. Dashboard ini mengagregasi KPI dari Zoho CRM, Books, People, dan Desk menjadi satu tampilan terpadu siap-board. Zia menampilkan 2–3 hal yang membutuhkan perhatian agar eksekutif tidak perlu menggulir 40 widget.</p>
+
+<h3 class="lang-en">Key KPIs: Executive Dashboard</h3>
+<h3 class="lang-id">KPI Utama: Dashboard Eksekutif</h3>
+
+<ul>
+  <li><span class="lang-en"><strong>Revenue, Margin &amp; EBITDA (monthly)</strong> — Cross-source blend from Books + CRM</span><span class="lang-id"><strong>Pendapatan, Margin &amp; EBITDA (bulanan)</strong> — Gabungan lintas sumber dari Books + CRM</span></li>
+  <li><span class="lang-en"><strong>Pipeline Coverage Ratio</strong> — CRM pipeline ÷ revenue target</span><span class="lang-id"><strong>Rasio Cakupan Pipeline</strong> — Pipeline CRM ÷ target pendapatan</span></li>
+  <li><span class="lang-en"><strong>Customer Satisfaction (CSAT + NPS)</strong> — Aggregated from Zoho Desk survey data</span><span class="lang-id"><strong>Kepuasan Pelanggan (CSAT + NPS)</strong> — Diagregasi dari data survei Zoho Desk</span></li>
+  <li><span class="lang-en"><strong>Zia Strategic Alerts (top 3 only)</strong> — AI-curated exceptions requiring C-suite attention</span><span class="lang-id"><strong>Peringatan Strategis Zia (hanya 3 teratas)</strong> — Pengecualian yang dikurasi AI dan memerlukan perhatian C-suite</span></li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Item</span><span class="lang-id">Item</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="lang-en">Data Sources</span><span class="lang-id">Sumber Data</span></td>
+      <td><span class="lang-en">CRM + Books + Desk + People</span><span class="lang-id">CRM + Books + Desk + People</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Setup Time</span><span class="lang-id">Waktu Pemasangan</span></td>
+      <td><span class="lang-en">3–4 weeks</span><span class="lang-id">3–4 minggu</span></td>
+    </tr>
+    <tr>
+      <td><span class="lang-en">Plan Tier</span><span class="lang-id">Tingkatan Paket</span></td>
+      <td><span class="badge badge-amber"><span class="lang-en">Zoho Analytics Enterprise</span><span class="lang-id">Zoho Analytics Enterprise</span></span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 class="lang-en">Before You Build: Your Data Readiness Checklist</h2>
+<h2 class="lang-id">Sebelum Membangun: Daftar Periksa Kesiapan Data Anda</h2>
+
+<p class="lang-en">The difference between a dashboard that gets used daily and one that gets abandoned in week three is almost always data quality, not dashboard design. Run through this checklist first.</p>
+<p class="lang-id">Perbedaan antara dashboard yang digunakan setiap hari dan yang ditinggalkan di minggu ketiga hampir selalu soal kualitas data, bukan desain dashboard. Periksa daftar ini terlebih dahulu.</p>
+
+<div class="card-grid">
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V13a2 2 0 0 0 2 2h2M18 8.5V13a2 2 0 0 0-2 2h-2"/></svg></div>
+    <h3 class="lang-en">Data Sources Connected</h3>
+    <h3 class="lang-id">Sumber Data Terhubung</h3>
+    <ul>
+      <li><span class="lang-en">All Zoho apps on the same organization account</span><span class="lang-id">Semua aplikasi Zoho di akun organisasi yang sama</span></li>
+      <li><span class="lang-en">Zoho Analytics connector enabled in Books, CRM, Desk</span><span class="lang-id">Konektor Zoho Analytics diaktifkan di Books, CRM, Desk</span></li>
+      <li><span class="lang-en">External data uploads (Excel, CSV) standardized</span><span class="lang-id">Unggahan data eksternal (Excel, CSV) distandarisasi</span></li>
+      <li><span class="lang-en">API rate limits understood for real-time sync</span><span class="lang-id">Batas laju API dipahami untuk sinkronisasi real-time</span></li>
+    </ul>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+    <h3 class="lang-en">Data Quality Verified</h3>
+    <h3 class="lang-id">Kualitas Data Terverifikasi</h3>
+    <ul>
+      <li><span class="lang-en">Contact and account records deduplicated in CRM</span><span class="lang-id">Data kontak dan akun dideduplikasi di CRM</span></li>
+      <li><span class="lang-en">Chart of accounts consistent naming in Books</span><span class="lang-id">Penamaan bagan akun konsisten di Books</span></li>
+      <li><span class="lang-en">Date fields standardized (no mixed YYYY-MM / DD-MM)</span><span class="lang-id">Kolom tanggal distandarisasi (tidak ada campuran YYYY-MM / DD-MM)</span></li>
+      <li><span class="lang-en">DataPrep AI run on all source tables</span><span class="lang-id">DataPrep AI dijalankan pada semua tabel sumber</span></li>
+    </ul>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M14.5 20c.2-2.6 1.8-4.3 4-4.3s3.8 1.5 4 3.8"/></svg></div>
+    <h3 class="lang-en">Access Roles Defined</h3>
+    <h3 class="lang-id">Peran Akses Ditentukan</h3>
+    <ul>
+      <li><span class="lang-en">Admin role: Analytics team (2–3 people max)</span><span class="lang-id">Peran admin: tim Analytics (maks. 2–3 orang)</span></li>
+      <li><span class="lang-en">View-only dashboards for department heads</span><span class="lang-id">Dashboard hanya-lihat untuk kepala departemen</span></li>
+      <li><span class="lang-en">Executive dashboard: CEO, CFO, COO access</span><span class="lang-id">Dashboard eksekutif: akses CEO, CFO, COO</span></li>
+      <li><span class="lang-en">Row-level security on sensitive payroll data</span><span class="lang-id">Keamanan tingkat baris pada data penggajian sensitif</span></li>
+    </ul>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="2.5"/><path d="M5 5v14c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></div>
+    <h3 class="lang-en">KPIs Aligned &amp; Defined</h3>
+    <h3 class="lang-id">KPI Selaras &amp; Terdefinisi</h3>
+    <ul>
+      <li><span class="lang-en">Finance: revenue recognition policy documented</span><span class="lang-id">Keuangan: kebijakan pengakuan pendapatan terdokumentasi</span></li>
+      <li><span class="lang-en">Sales: pipeline stage definitions agreed (not assumed)</span><span class="lang-id">Penjualan: definisi tahap pipeline disepakati (tidak diasumsikan)</span></li>
+      <li><span class="lang-en">HR: attrition definition — voluntary only or total?</span><span class="lang-id">SDM: definisi atrisi — hanya sukarela atau total?</span></li>
+      <li><span class="lang-en">Ops: SLA clock start/stop rules agreed with team</span><span class="lang-id">Ops: aturan mulai/berhenti jam SLA disepakati dengan tim</span></li>
+    </ul>
+  </div>
+</div>
+
+<div class="highlight-box">
+  <p class="lang-en">The five blueprints above are free to use as your starting point. However, getting your data architecture right before you build is the single biggest factor that determines whether your dashboards stay relevant after month one. If you're unsure where to start, our consultants can run a free 60-minute data readiness assessment before any configuration begins.</p>
+  <p class="lang-id">Lima blueprint di atas bebas digunakan sebagai titik awal Anda. Namun, memastikan arsitektur data yang benar sebelum membangun adalah faktor tunggal terbesar yang menentukan apakah dashboard Anda tetap relevan setelah bulan pertama. Jika Anda tidak yakin harus mulai dari mana, konsultan kami dapat menjalankan penilaian kesiapan data gratis selama 60 menit sebelum konfigurasi apa pun dimulai.</p>
+</div>
+
+<div class="cta">
+  <p class="lang-en">Ready to build your first dashboard? Our certified Zoho Analytics consultants will map your data sources, configure your first three dashboards, and train your team — all within 30 days. Free 60-minute assessment included.</p>
+  <p class="lang-id">Siap membangun dashboard pertama Anda? Konsultan Zoho Analytics bersertifikat kami akan memetakan sumber data, mengonfigurasi tiga dashboard pertama, dan melatih tim Anda — semua dalam 30 hari. Penilaian gratis 60 menit sudah termasuk.</p>
+  <a href="https://solusindotama.com/contact"><span class="lang-en">Schedule Free Assessment →</span><span class="lang-id">Jadwalkan Penilaian Gratis →</span></a>
+</div>
+
+  <div class="author-box">
+    <a href="/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+    <div>
+      <p class="author-name"><a href="/about/muljo-witono/" style="color:var(--accent-lt);text-decoration:none;">Muljo Witono</a></p>
+      <p class="author-role lang-en">CEO, PT Solusindo Total Teknikatama · 9 Years Zoho Implementation · ZOHO Authorized Partner Indonesia</p>
+      <p class="author-role lang-id">CEO, PT Solusindo Total Teknikatama · 9 Tahun Implementasi Zoho · ZOHO Authorized Partner Indonesia</p>
+      <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Zoho Authorized Partner based in Jakarta. With 9 years implementing Zoho CRM, Books, Analytics, Desk, and One for Indonesian enterprises, he specialises in end-to-end digital transformation for mid-market companies.</p>
+      <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, Zoho Authorized Partner yang berbasis di Jakarta. Dengan 9 tahun implementasi Zoho CRM, Books, Analytics, Desk, dan One untuk perusahaan Indonesia, ia mengkhususkan diri dalam transformasi digital end-to-end untuk perusahaan menengah.</p>
+    </div>
+  </div>
+
+  <div class="article-cta">
+    <h3 class="lang-en">Free 45-Minute Consultation</h3>
+    <h3 class="lang-id">Konsultasi Gratis 45 Menit</h3>
+    <p class="lang-en">Our team will help you design the right implementation strategy for your business needs.</p>
+    <p class="lang-id">Tim kami akan membantu Anda merancang strategi implementasi yang tepat untuk kebutuhan bisnis Anda.</p>
+    <a href="/#contact" class="btn"><span class="lang-en">Schedule Consultation →</span><span class="lang-id">Jadwalkan Konsultasi →</span></a>
+  </div>
+  <div class="article-nav">
+    <a href="/blog/">← Kembali ke Blog</a>
+    <a href="/">Beranda Solusindo →</a>
+  </div>
+</article>
+</div>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="/blog/">← Semua Artikel</a>
+</footer>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+</body>
+</html>

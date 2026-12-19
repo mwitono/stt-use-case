@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Implementasi Zoho untuk Perusahaan Indonesia | Solusindo</title>
+  <meta name="description" content="Panduan lengkap implementasi Zoho CRM, Zoho Books, dan Zoho One untuk perusahaan Indonesia. Termasuk timeline, biaya, migrasi data, dan training tim." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://solusindotama.com/blog/zoho-implementation-indonesia/" />
+  <meta property="og:title" content="Panduan Implementasi Zoho untuk Perusahaan Indonesia" />
+  <meta property="og:description" content="Panduan lengkap implementasi Zoho CRM, Zoho Books, dan Zoho One — dari audit hingga go-live. Cocok untuk perusahaan menengah dan besar di Indonesia." />
+  <meta property="og:image" content="https://solusindotama.com/blog/img/blog 22072026.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Panduan Implementasi Zoho untuk Perusahaan Indonesia" />
+  <meta name="twitter:description" content="Panduan lengkap implementasi Zoho CRM, Zoho Books, dan Zoho One — dari audit hingga go-live." />
+  <meta name="twitter:image" content="https://solusindotama.com/blog/img/blog 22072026.png" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://solusindotama.com/blog/zoho-implementation-indonesia/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Panduan Implementasi Zoho untuk Perusahaan Indonesia",
+    "description": "Panduan lengkap implementasi Zoho CRM, Zoho Books, dan Zoho One untuk perusahaan Indonesia. Termasuk timeline, biaya, migrasi data, dan training tim.",
+    "image": "https://solusindotama.com/blog/img/blog 22072026.png",
+    "author": {"@type": "Person", "name": "Muljo Witono", "jobTitle": "CEO", "url": "https://solusindotama.com/about/muljo-witono/", "worksFor": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"}},
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-05-25",
+    "dateModified": "2026-05-25",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindotama.com/blog/zoho-implementation-indonesia/"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindotama.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindotama.com/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Panduan Implementasi Zoho untuk Perusahaan Indonesia", "item": "https://solusindotama.com/blog/zoho-implementation-indonesia/"}
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #6366F1; --accent-lt: #818CF8; --accent-glow: rgba(99,102,241,0.12);
+      --cta: #F59E0B; --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px; --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt);
+      line-height: 1.8; overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: #D97706; }
+
+    .article-wrapper { position: relative; }
+    .article-wrapper::before {
+      content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .article-container { max-width: 960px; margin: 0 auto; padding: 120px 5% 60px; position: relative; }
+    .article-meta { font-size: .8rem; color: var(--txt-muted); margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-meta .tag {
+      font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--accent-glow); color: var(--accent-lt);
+      border-radius: 999px; padding: .25rem .7rem;
+    }
+    .article-container h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 2rem; }
+    .hero-frame { position: relative; margin-bottom: 2.5rem; padding: 10px; }
+    .hero-frame::before, .hero-frame::after { content: ''; position: absolute; width: 18px; height: 18px; border: 2px solid var(--accent-lt); pointer-events: none; }
+    .hero-frame::before { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .hero-frame::after { bottom: 0; right: 0; border-left: none; border-top: none; }
+    .article-hero { width: 100%; border-radius: var(--radius); margin-bottom: 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5); aspect-ratio: 21/9; object-fit: cover; }
+    .article-container h2 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; margin: 2.5rem 0 1rem; letter-spacing: -.005em; }
+    .article-container h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .75rem; }
+    .article-container p { color: #CBD5E1; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.85; }
+    .article-container ul, .article-container ol { color: #CBD5E1; font-size: 1.05rem; margin: 0 0 1.5rem 1.5rem; line-height: 1.8; }
+    .article-container li { margin-bottom: .5rem; }
+    .article-container strong { color: var(--txt); }
+    .article-container .highlight-box {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.2); border-left: 3px solid var(--accent);
+      border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 1.75rem 0;
+    }
+    .article-container .highlight-box p:last-child { margin-bottom: 0; }
+    .article-cta {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.3); border-radius: var(--radius);
+      padding: 2.25rem; margin: 3rem 0; text-align: center;
+    }
+    .article-cta h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: .5rem; }
+    .article-cta p { font-size: .95rem; margin-bottom: 1.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .article-cta .btn {
+      display: inline-block; background: var(--cta); color: #000; font-weight: 800;
+      padding: .8rem 1.85rem; border-radius: 10px; font-size: .9rem;
+      text-decoration: none; transition: all .2s;
+    }
+    .article-cta .btn:hover { background: #D97706; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(245,158,11,.25); }
+    .article-nav { display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem; }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+    footer {
+      padding: 2.5rem 5%; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+    }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile {
+        display: none; position: fixed; top: 68px; left: 0; right: 0;
+        background: rgba(8,11,20,.97); backdrop-filter: blur(20px);
+        padding: 1.5rem 5%; border-bottom: 1px solid var(--border);
+        flex-direction: column; gap: 1rem; z-index: 99;
+      }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a {
+        color: var(--txt-muted); text-decoration: none; font-size: 1rem;
+        font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border);
+        transition: color .2s;
+      }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+    }
+    @media (max-width: 640px) {
+      .article-container h1 { font-size: 1.6rem; }
+      .article-container p { font-size: 1rem; }
+      .article-hero { aspect-ratio: 16/9; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Beranda</a></li>
+    <li><a href="/#services">Layanan</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#contact">Kontak</a></li>
+  </ul>
+  <a class="nav-cta" href="/#contact">Konsultasi Gratis</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/">Beranda</a>
+  <a href="/#services">Layanan</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#contact">Kontak</a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+</div>
+
+<div class="article-wrapper">
+<article class="article-container">
+  <div class="article-meta">
+    <span class="tag">Zoho</span>
+    <span>25 Mei 2026</span>
+    <span>8 menit baca</span>
+  </div>
+  <picture>
+    <source srcset="/assets/blog/hero-zoho.webp" type="image/webp" />
+    <div class="hero-frame"><img src="/blog/img/blog 22072026.png" alt="Laptop dengan dashboard analitik dan grafik bisnis" class="article-hero" loading="lazy" width="1100" height="733" /></div>
+  </picture>
+  <h1>Panduan Implementasi Zoho untuk Perusahaan Indonesia</h1>
+
+  <p>Zoho One adalah salah satu platform enterprise yang paling cepat berkembang di Indonesia. Dengan lebih dari 40+ aplikasi terintegrasi — dari CRM, akuntansi, HR, hingga help desk — Zoho menawarkan alternatif kuat dibandingkan Salesforce, Microsoft Dynamics, atau Oracle pada <strong>biaya yang jauh lebih terjangkau</strong>.</p>
+
+  <p>Tapi implementasi Zoho yang sukses tidak terjadi begitu saja. Banyak perusahaan Indonesia yang membeli lisensi Zoho namun gagal mengadopsinya karena tidak memiliki <strong>peta jalan implementasi yang jelas</strong>. Artikel ini adalah panduan langkah demi langkah yang kami gunakan sendiri di Solusindo untuk proyek Zoho klien kami.</p>
+
+  <h2>Mengapa Perusahaan Indonesia Beralih ke Zoho</h2>
+
+  <p>Ada tiga alasan utama yang kami lihat dari klien yang memilih Zoho dibandingkan platform lain:</p>
+
+  <ul>
+    <li><strong>Biaya lebih rendah.</strong> Zoho One — seluruh suite 40+ aplikasi — dibanderol sekitar Rp 500.000 per pengguna per bulan. Sebagai perbandingan, Salesforce satu modul saja bisa tiga kali lipatnya.</li>
+    <li><strong>Integrasi native.</strong> Zoho CRM, Zoho Books, Zoho Desk, dan Zoho People sudah terintegrasi secara bawaan. Tidak perlu middleware tambahan untuk menghubungkan data pelanggan, invoice, dan tiket support.</li>
+    <li><strong>Kustomisasi fleksibel.</strong> Zoho Creator dan Deluge scripting memungkinkan pembuatan workflow khusus industri — sesuatu yang mahal dan kompleks dilakukan di platform enterprise lain.</li>
+  </ul>
+
+  <div class="highlight-box">
+    <p><strong>Kata kunci untuk riset Anda:</strong> "Zoho implementation Indonesia", "Zoho One harga", "Zoho CRM untuk perusahaan distribusi", "implementasi Zoho Books", "Zoho Indonesia partner resmi"</p>
+  </div>
+
+  <h2>Fase 1: Audit & Discovery (Minggu 1-2)</h2>
+
+  <p>Sebelum satu baris konfigurasi dilakukan, kami menghabiskan 1-2 minggu untuk memahami proses bisnis klien. Ini adalah fase yang paling sering dilewati oleh implementator yang tergesa-gesa — dan penyebab nomor satu kegagalan adopsi Zoho.</p>
+
+  <h3>Apa yang dilakukan di fase ini:</h3>
+  <ul>
+    <li><strong>Business process mapping:</strong> Memetakan setiap alur kerja — dari leads masuk, proses sales, penagihan, hingga dukungan purna jual.</li>
+    <li><strong>System inventory:</strong> Mendokumentasikan semua aplikasi yang sudah berjalan dan titik integrasi yang diperlukan.</li>
+    <li><strong>Data audit:</strong> Memeriksa kualitas data yang akan dimigrasi — data duplikat, tidak lengkap, atau usang.</li>
+    <li><strong>Stakeholder interview:</strong> Berbicara dengan kepala departemen dan pengguna harian untuk memahami kebutuhan aktual.</li>
+  </ul>
+
+  <p><strong>Output:</strong> Dokumen blueprint implementasi yang mencakup arsitektur sistem, data migration plan, kustomisasi yang diperlukan, dan timeline proyek.</p>
+
+  <h2>Fase 2: Desain & Konfigurasi (Minggu 3-5)</h2>
+
+  <p>Berdasarkan blueprint, kami mulai mengkonfigurasi Zoho sesuai kebutuhan spesifik klien. Fase ini mencakup:</p>
+
+  <ul>
+    <li><strong>Setup organisasi:</strong> Konfigurasi struktur perusahaan, user roles, permission, dan hierarki organisasi di Zoho CRM.</li>
+    <li><strong>Kustomisasi modul:</strong> Menambahkan custom fields, layout, dan pipeline stages sesuai proses bisnis — bukan memaksa proses bisnis menyesuaikan Zoho.</li>
+    <li><strong>Workflow automation:</strong> Membangun aturan otomatis menggunakan Deluge — assignment rules, email notifikasi, update field otomatis, dan approval process.</li>
+    <li><strong>Integrasi:</strong> Menghubungkan Zoho dengan sistem existing (ERP, marketplace, website, WhatsApp) melalui API atau middleware.</li>
+    <li><strong>Data migration:</strong> Migrasi data historis dari spreadsheet atau sistem lama ke Zoho dengan validasi dan deduplikasi.</li>
+  </ul>
+
+  <h2>Fase 3: Uji Coba & Iterasi (Minggu 5-6)</h2>
+
+  <p>Sebelum go-live penuh, kami menjalankan user acceptance testing (UAT) dengan perwakilan dari setiap departemen. Ini adalah safety net yang menangkap 90% masalah sebelum sistem digunakan secara luas.</p>
+
+  <ul>
+    <li><strong>Scenario testing:</strong> Mensimulasikan skenario bisnis nyata — dari leads masuk hingga invoice diterbitkan.</li>
+    <li><strong>Data validation:</strong> Memastikan data yang dimigrasi akurat dan lengkap.</li>
+    <li><strong>Performance check:</strong> Menguji kecepatan sistem dalam kondisi beban normal.</li>
+    <li><strong>Iterasi:</strong> Memperbaiki issue dan melakukan fine tuning berdasarkan feedback pengguna.</li>
+  </ul>
+
+  <h2>Fase 4: Training & Go-Live (Minggu 7-8)</h2>
+
+  <p>Kami tidak percaya pada training "klik di sini, klik di situ". Training kami dirancang berdasarkan peran — setiap pengguna belajar apa yang relevan dengan pekerjaan mereka.</p>
+
+  <ul>
+    <li><strong>Role-based training:</strong> Sales team belajar pipeline management, finance team belajar invoice & AR, customer support belajar ticket handling.</li>
+    <li><strong>Admin training:</strong> Pelatihan khusus untuk internal champion yang akan menjadi admin Zoho setelah kami selesai.</li>
+    <li><strong>Documentation:</strong> Buku panduan pengguna dan admin yang ditulis dalam Bahasa Indonesia.</li>
+    <li><strong>Go-live support:</strong> Pendampingan penuh di hari-hari pertama setelah go-live.</li>
+  </ul>
+
+  <div class="highlight-box">
+    <p><strong>Studi kasus singkat:</strong> Klien kami di sektor distribusi FMCG berhasil go-live dengan Zoho CRM + Zoho Books + Zoho Desk dalam 7 minggu. Hasilnya: pipeline visibility real-time, pengurangan waktu pembuatan invoice dari 3 hari menjadi 15 menit, dan tidak ada lagi komplain pelanggan yang terlewat.</p>
+  </div>
+
+  <h2>Fase 5: Post-Launch & Optimasi Berkelanjutan</h2>
+
+  <p>Implementasi tidak selesai setelah go-live. Tahap ini adalah yang membedakan implementasi yang sukses dengan yang stagnan.</p>
+
+  <ul>
+    <li><strong>Monthly health check:</strong> Review performa sistem, adopsi pengguna, dan identifikasi area optimasi.</li>
+    <li><strong>Continuous improvement:</strong> Menambahkan workflow baru, laporan kustom, dan integrasi tambahan sesuai kebutuhan bisnis yang berkembang.</li>
+    <li><strong>Helpdesk support:</strong> Tim support yang merespon dalam 1x24 jam untuk issue operasional.</li>
+  </ul>
+
+  <h2>Kesalahan Umum Implementasi Zoho yang Harus Dihindari</h2>
+
+  <p>Dari pengalaman menangani puluhan proyek Zoho, berikut kesalahan yang paling sering kami temui:</p>
+
+  <ol>
+    <li><strong>Melewati fase audit.</strong> Langsung konfigurasi tanpa memahami proses bisnis — hasilnya sistem tidak cocok dengan cara tim bekerja dan ditinggalkan.</li>
+    <li><strong>Migrasi data tanpa validasi.</strong> Data kotor dari sistem lama dibawa masuk ke Zoho, mengotori reporting dari hari pertama.</li>
+    <li><strong>Training terlalu umum.</strong> Training yang tidak spesifik peran membuat pengguna bingung dan kembali ke cara lama (Excel, WhatsApp).</li>
+    <li><strong>Tidak ada internal champion.</strong> Tanpa seseorang di internal yang menjadi penggerak adopsi, momentum hilang setelah konsultan selesai.</li>
+  </ol>
+
+  <h2>Mulai Implementasi Zoho Anda</h2>
+
+  <p>Implementasi Zoho yang sukses adalah investasi yang memberikan ROI signifikan — bukan hanya dari efisiensi operasional, tapi juga dari visibilitas data yang memungkinkan pengambilan keputusan yang lebih baik dan lebih cepat.</p>
+
+  <div class="author-box">
+    <a href="/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+    <div>
+      <p class="author-name"><a href="/about/muljo-witono/" style="color:var(--accent-lt);text-decoration:none;">Muljo Witono</a></p>
+      <p class="author-role lang-en">CEO, PT Solusindo Total Teknikatama · 9 Years Zoho Implementation · ZOHO Authorized Partner Indonesia</p>
+      <p class="author-role lang-id">CEO, PT Solusindo Total Teknikatama · 9 Tahun Implementasi Zoho · ZOHO Authorized Partner Indonesia</p>
+      <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Zoho Authorized Partner based in Jakarta. With 9 years implementing Zoho CRM, Books, Analytics, Desk, and One for Indonesian enterprises, he specialises in end-to-end digital transformation for mid-market companies.</p>
+      <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, Zoho Authorized Partner yang berbasis di Jakarta. Dengan 9 tahun implementasi Zoho CRM, Books, Analytics, Desk, dan One untuk perusahaan Indonesia, ia mengkhususkan diri dalam transformasi digital end-to-end untuk perusahaan menengah.</p>
+    </div>
+  </div>
+
+  <div class="article-cta">
+    <h3>Konsultasi Gratis 45 Menit</h3>
+    <p>Tim kami akan mengaudit kesiapan sistem Anda dan memberikan roadmap implementasi Zoho yang spesifik untuk bisnis Anda. Tanpa biaya, tanpa kewajiban.</p>
+    <a href="/#contact" class="btn">Jadwalkan Konsultasi →</a>
+  </div>
+
+  <div class="article-nav">
+    <a href="/blog/">← Kembali ke Blog</a>
+    <a href="/">Beranda Solusindo →</a>
+  </div>
+</article>
+</div>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (hamburger) {
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+  }
+</script>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="https://solusindotama.com">solusindotama.com</a>
+</footer>
+</body>
+</html>

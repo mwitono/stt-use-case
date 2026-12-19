@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Laporan statis kini digantikan analitik berbasis AI. Pelajari bagaimana Zoho Analytics, DataPrep, dan Zia AI membentuk satu alur otomatis dari data mentah hingga keputusan bisnis." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://solusindo.stt.co.id/blog/zoho-analytics-dataprep-zia-ai-indonesia/" />
+  <meta property="og:title" content="Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan" />
+  <meta property="og:description" content="Laporan statis kini digantikan analitik berbasis AI. Pelajari bagaimana Zoho Analytics, DataPrep, dan Zia AI membentuk satu alur otomatis dari data mentah hingga keputusan bisnis." />
+  <meta property="og:image" content="/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan" />
+  <meta name="twitter:description" content="Laporan statis kini digantikan analitik berbasis AI. Pelajari bagaimana Zoho Analytics, DataPrep, dan Zia AI membentuk satu alur otomatis dari data mentah hingga keputusan bisnis." />
+  <meta name="twitter:image" content="/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://solusindo.stt.co.id/blog/zoho-analytics-dataprep-zia-ai-indonesia/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan",
+    "description": "Laporan statis kini digantikan analitik berbasis AI. Pelajari bagaimana Zoho Analytics, DataPrep, dan Zia AI membentuk satu alur otomatis dari data mentah hingga keputusan bisnis.",
+    "image": "/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg",
+    "author": {
+      "@type": "Person",
+      "name": "Muljo Witono",
+      "jobTitle": "CEO",
+      "url": "https://solusindo.stt.co.id/about/muljo-witono/",
+      "worksFor": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "url": "https://solusindotama.com"}
+    },
+    "publisher": {"@type": "Organization", "name": "PT Solusindo Total Teknikatama", "logo": {"@type": "ImageObject", "url": "https://solusindotama.com/assets/logo_stt.png"}},
+    "datePublished": "2026-08-11",
+    "dateModified": "2026-08-11",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://solusindo.stt.co.id/blog/zoho-analytics-dataprep-zia-ai-indonesia/"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solusindo.stt.co.id/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://solusindo.stt.co.id/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan", "item": "https://solusindo.stt.co.id/blog/zoho-analytics-dataprep-zia-ai-indonesia/"}
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #10B981; --accent-lt: #34D399; --accent-glow: rgba(16,185,129,0.12);
+      --cta: #F59E0B; --cta-hover: #D97706;
+      --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px;
+      --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.8; overflow-x: hidden; }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--cta-hover); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    .article-wrapper { position: relative; }
+    .article-wrapper::before {
+      content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .article-container { max-width: 960px; margin: 0 auto; padding: 120px 5% 60px; position: relative; }
+    .article-meta { font-size: .8rem; color: var(--txt-muted); margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-meta .tag {
+      font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--accent-glow); color: var(--accent-lt);
+      border-radius: 999px; padding: .25rem .7rem;
+    }
+    .article-container h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 2rem; }
+    .hero-frame { position: relative; margin-bottom: 2.5rem; padding: 10px; }
+    .hero-frame::before, .hero-frame::after { content: ''; position: absolute; width: 18px; height: 18px; border: 2px solid var(--accent-lt); pointer-events: none; }
+    .hero-frame::before { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .hero-frame::after { bottom: 0; right: 0; border-left: none; border-top: none; }
+    .article-hero { width: 100%; border-radius: var(--radius); margin-bottom: 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5); aspect-ratio: 21/9; object-fit: cover; }
+    .article-container h2 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; margin: 2.5rem 0 1rem; letter-spacing: -.005em; }
+    .article-container h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .75rem; }
+    .article-container p { color: #CBD5E1; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.85; }
+    .article-container ul, .article-container ol { color: #CBD5E1; font-size: 1.05rem; margin: 0 0 1.5rem 1.5rem; line-height: 1.8; }
+    .article-container li { margin-bottom: .5rem; }
+    .article-container strong { color: var(--txt); }
+    .article-container a { color: var(--accent-lt); }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.2); border-left: 3px solid var(--accent);
+      border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 1.75rem 0;
+    }
+    .highlight-box p:last-child { margin-bottom: 0; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin: 2rem 0;
+    }
+    .stat-card { background: var(--bg-card); padding: 1.5rem 1rem; text-align: center; }
+    .stat-card .stat-num { display: block; font-size: 2.25rem; font-weight: 900; color: var(--cta); letter-spacing: -1.5px; line-height: 1; }
+    .stat-card .stat-label { display: block; font-size: .78rem; color: var(--txt-muted); margin-top: .5rem; line-height: 1.4; }
+    .diagram-wrap { margin: 2rem 0; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; text-align: center; }
+    .diagram-wrap h3 { font-family: var(--font-mono); font-size: .78rem; font-weight: 600; color: var(--txt-muted); margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: .08em; }
+    .diagram-wrap svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .card-item { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.5rem; transition: transform .2s; }
+    .card-item:hover { transform: translateY(-3px); }
+    .card-item.cta   { border-top-color: var(--cta); }
+    .card-item.green { border-top-color: #10B981; }
+    .card-item.red   { border-top-color: #E8272E; }
+    .card-item .card-icon { width: 38px; height: 38px; margin-bottom: .75rem; color: var(--accent-lt); }
+    .card-item .card-icon svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .card-item h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .65rem; color: var(--txt); }
+    .card-item p  { font-size: .925rem; color: #94A3B8; margin-bottom: 0; line-height: 1.7; }
+    .card-item .big-num { display: block; font-size: 2.25rem; font-weight: 900; letter-spacing: -1.5px; line-height: 1; margin-bottom: .5rem; }
+    .article-container table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: .9rem; overflow-x: auto; display: block; }
+    .article-container thead th { background: var(--bg-card2); color: var(--txt); font-weight: 700; padding: .875rem 1rem; text-align: left; border-bottom: 2px solid var(--accent); white-space: nowrap; }
+    .article-container tbody td { padding: .75rem 1rem; border-bottom: 1px solid var(--border); color: #CBD5E1; vertical-align: top; }
+    .article-container tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+    .badge { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: .22rem .7rem; white-space: nowrap; }
+    .badge-green { background: rgba(16,185,129,.15); color: #34D399; border: 1px solid rgba(16,185,129,.25); }
+    .badge-amber { background: rgba(245,158,11,.15); color: #F59E0B; border: 1px solid rgba(245,158,11,.25); }
+    .badge-red   { background: rgba(239,68,68,.15);  color: #F87171; border: 1px solid rgba(239,68,68,.25); }
+    .roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .roadmap-phase { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .phase-label { font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--cta); margin-bottom: .5rem; }
+    blockquote.pull-quote { margin: 2.25rem 0; padding-left: 1.25rem; border-left: 3px solid var(--accent-lt); }
+    blockquote.pull-quote p { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.15rem, 2.2vw, 1.5rem); line-height: 1.5; color: var(--txt); margin-bottom: .4rem; }
+    blockquote.pull-quote p:last-child { margin-bottom: 0; }
+    .roadmap-phase h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .85rem; color: var(--txt); }
+    .roadmap-phase ul { list-style: none; margin: 0; padding: 0; }
+    .roadmap-phase li { font-size: .875rem; color: var(--txt-muted); padding: .35rem 0; border-bottom: 1px dashed var(--border); display: flex; gap: .5rem; align-items: flex-start; line-height: 1.5; }
+    .roadmap-phase li::before { content: '→'; color: var(--cta); flex-shrink: 0; font-weight: 700; }
+    .roadmap-phase li:last-child { border-bottom: none; }
+    .author-box { display: flex; gap: 1.25rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin: 2.5rem 0; align-items: flex-start; }
+    .author-avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: white; font-size: 1.35rem; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .author-name { font-weight: 700; font-size: 1rem; color: var(--txt); margin-bottom: .25rem; }
+    .author-role { font-size: .78rem; color: var(--accent-lt); margin-bottom: .6rem; }
+    .author-bio { font-size: .875rem; color: var(--txt-muted); line-height: 1.7; margin: 0; }
+    .sources-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 2rem 0; }
+    .sources-box p { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--txt-muted); margin-bottom: .75rem; }
+    .sources-box ul { list-style: none; margin: 0; padding: 0; }
+    .sources-box li { font-size: .8rem; color: var(--txt-muted); padding: .3rem 0; border-bottom: 1px solid var(--border); }
+    .sources-box li:last-child { border-bottom: none; }
+    .sources-box a { color: var(--accent-lt); }
+    .article-cta {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.3); border-radius: var(--radius);
+      padding: 2.25rem; margin: 3rem 0; text-align: center;
+    }
+    .article-cta h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: .5rem; color: var(--txt); }
+    .article-cta p { font-size: .95rem; margin-bottom: 1.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .article-cta .btn {
+      display: inline-block; background: var(--cta); color: #000; font-weight: 800;
+      padding: .8rem 1.85rem; border-radius: 10px; font-size: .9rem;
+      text-decoration: none; transition: all .2s;
+    }
+    .article-cta .btn:hover { background: var(--cta-hover); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(245,158,11,.25); }
+    .article-nav {
+      display: flex; justify-content: space-between; margin-top: 3rem;
+      padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem;
+    }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+    footer { padding: 2.5rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    /* Language toggle */
+    .lang-en { display: block; }
+    .lang-id { display: block; }
+    span.lang-en { display: inline; }
+    span.lang-id { display: inline; }
+    .lang-toggle { display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.06); border-radius: 20px; padding: 3px; }
+    .lang-btn { background: transparent; border: none; color: var(--txt-muted); padding: 4px 12px; border-radius: 16px; cursor: pointer; font-size: 11px; font-weight: 700; transition: all 0.2s; font-family: inherit; }
+    .lang-btn.active { background: var(--accent); color: white; }
+    .lang-btn:hover { color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 20px; height: 14px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(8,11,20,.97); backdrop-filter: blur(20px); padding: 1.5rem 5%; border-bottom: 1px solid var(--border); flex-direction: column; gap: 1rem; z-index: 99; }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a { color: var(--txt-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border); transition: color .2s; }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Beranda</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#services">Layanan</a></li>
+    <li><a href="/#contact">Kontak</a></li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+  <a class="nav-cta" href="/#contact">Konsultasi Gratis</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="mobileMenu">
+  <a href="/">Beranda</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#services">Layanan</a>
+  <a href="/#contact">Kontak</a>
+  <a href="/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+  <div class="lang-toggle" style="margin-top:.5rem;">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+</div>
+
+<div class="article-wrapper">
+<article class="article-container">
+  <div class="article-meta">
+    <span class="tag">Analytics</span>
+    <span>11 Agustus 2026</span>
+    <span>9 menit baca</span>
+  </div>
+  <div class="hero-frame"><img src="/blog/img/generated/zoho-analytics-dataprep-zia-ai-indonesia-cover.svg" alt="Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan" class="article-hero" loading="eager" /></div>
+  <h1 class="lang-en">From Dashboards to Decision Intelligence: How Zoho Analytics, DataPrep &amp; Zia AI Are Powering Indonesia's Data-Driven Enterprises</h1>
+  <h1 class="lang-id">Dari Dasbor ke Decision Intelligence: Bagaimana Zoho Analytics, DataPrep &amp; Zia AI Mengubah Cara Perusahaan Indonesia Mengambil Keputusan</h1>
+
+<!-- STATS -->
+<h2 class="lang-en">Why the Analytics Stack Can't Stay Static</h2>
+<h2 class="lang-id">Mengapa Tumpukan Analitik Tidak Bisa Tetap Statis</h2>
+
+<p class="lang-en">Global BI spending and Indonesia's own digital transformation curve are both accelerating — and AI is the reason budgets are moving. Static reports are giving way to AI-native analytics that clean your data, explain the "why" behind a number, and suggest the next action — before anyone asks.</p>
+<p class="lang-id">Belanja BI global dan kurva transformasi digital Indonesia sama-sama mengalami percepatan — dan AI adalah alasan utama pergerakan anggaran ini. Laporan statis kini digantikan oleh analitik berbasis AI yang membersihkan data, menjelaskan alasan di balik sebuah angka, dan menyarankan langkah berikutnya — bahkan sebelum ditanyakan.</p>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <span class="stat-num">$116.25B</span>
+    <span class="stat-label lang-en">Projected global BI market size by 2033, up from $38.62B in 2025 (14.98% CAGR)</span>
+    <span class="stat-label lang-id">Proyeksi nilai pasar BI global pada 2033, naik dari $38,62 miliar di 2025 (CAGR 14,98%)</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">80%+</span>
+    <span class="stat-label lang-en">Of enterprises projected to run generative AI applications in production this year</span>
+    <span class="stat-label lang-id">Perusahaan diproyeksikan menjalankan aplikasi generative AI di lingkungan produksi tahun ini</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">75%+</span>
+    <span class="stat-label lang-en">Of enterprises expected to embed AI-oriented analytics directly inside business applications</span>
+    <span class="stat-label lang-id">Perusahaan diperkirakan akan menanamkan analitik berbasis AI langsung ke dalam aplikasi bisnis</span>
+  </div>
+  <div class="stat-card">
+    <span class="stat-num">USD 29.03B</span>
+    <span class="stat-label lang-en">Indonesia's digital transformation market in 2026, growing at 19.11% CAGR toward $69.57B by 2031</span>
+    <span class="stat-label lang-id">Nilai pasar transformasi digital Indonesia pada 2026, tumbuh dengan CAGR 19,11% menuju $69,57 miliar pada 2031</span>
+  </div>
+</div>
+
+<blockquote class="pull-quote">
+  <p class="lang-en">By 2026, more than 75% of enterprises are expected to embed AI-oriented analytics directly inside the business applications their teams already use every day.</p>
+  <p class="lang-id">Pada 2026, lebih dari 75% perusahaan diperkirakan akan menanamkan analitik berbasis AI langsung ke dalam aplikasi bisnis yang sudah digunakan tim mereka setiap hari.</p>
+</blockquote>
+
+<!-- FLOW DIAGRAM -->
+<h2 class="lang-en">From Raw Data to a Decision, in Four Steps</h2>
+<h2 class="lang-id">Dari Data Mentah Menjadi Keputusan, dalam Empat Langkah</h2>
+
+<p class="lang-en">The days of exporting spreadsheets by hand are ending. DataPrep, Analytics, and Zia now form one continuous, largely automated pipeline — from source systems all the way to faster, better-informed decisions.</p>
+<p class="lang-id">Era mengekspor spreadsheet secara manual mulai berakhir. DataPrep, Analytics, dan Zia kini membentuk satu alur kerja yang berkesinambungan dan sebagian besar otomatis — dari sistem sumber hingga keputusan yang lebih cepat dan lebih tepat.</p>
+
+<div class="diagram-wrap">
+  <h3 class="lang-en">Data to Decision Flow: Sources → DataPrep → Analytics → Zia AI → Decisions</h3>
+  <h3 class="lang-id">Alur Data ke Keputusan: Sumber → DataPrep → Analytics → Zia AI → Keputusan</h3>
+  <svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="flowTitle">
+    <title id="flowTitle">Data to decision flow: Sources to DataPrep to Analytics to Zia AI to Decisions</title>
+    <!-- connecting line -->
+    <line x1="90" y1="130" x2="830" y2="130" stroke="#E9E9F0" stroke-width="3"/>
+    <!-- Step 1: Sources -->
+    <g>
+      <rect x="20" y="70" width="150" height="120" rx="14" fill="#1A1A2E"/>
+      <text x="95" y="105" text-anchor="middle" fill="#F59E0B" font-family="Poppins, sans-serif" font-size="11" font-weight="700">STEP 1</text>
+      <text x="95" y="128" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Raw Data</text>
+      <text x="95" y="144" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Sources</text>
+      <text x="95" y="166" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Inter, sans-serif" font-size="10">CRM · Books · Sheets</text>
+      <text x="95" y="180" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Inter, sans-serif" font-size="10">Databricks · ClickHouse</text>
+    </g>
+    <!-- arrow 1 -->
+    <polygon points="188,130 208,122 208,138" fill="#E8272E"/>
+    <!-- Step 2: DataPrep -->
+    <g>
+      <rect x="215" y="60" width="160" height="140" rx="14" fill="#ffffff" stroke="#E8272E" stroke-width="2"/>
+      <text x="295" y="90" text-anchor="middle" fill="#E8272E" font-family="Poppins, sans-serif" font-size="11" font-weight="700">STEP 2</text>
+      <text x="295" y="113" text-anchor="middle" fill="#1A1A2E" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Zoho DataPrep</text>
+      <text x="295" y="132" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Ask Zia builds pipelines</text>
+      <text x="295" y="147" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">from natural language</text>
+      <text x="295" y="166" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Cleans, dedupes,</text>
+      <text x="295" y="181" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">standardizes data</text>
+    </g>
+    <!-- arrow 2 -->
+    <polygon points="393,130 413,122 413,138" fill="#E8272E"/>
+    <!-- Step 3: Analytics -->
+    <g>
+      <rect x="420" y="60" width="160" height="140" rx="14" fill="#ffffff" stroke="#E8272E" stroke-width="2"/>
+      <text x="500" y="90" text-anchor="middle" fill="#E8272E" font-family="Poppins, sans-serif" font-size="11" font-weight="700">STEP 3</text>
+      <text x="500" y="113" text-anchor="middle" fill="#1A1A2E" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Zoho Analytics</text>
+      <text x="500" y="132" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Live-connected</text>
+      <text x="500" y="147" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">dashboards &amp; reports</text>
+      <text x="500" y="166" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Rankings, PDF exports,</text>
+      <text x="500" y="181" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">embedded views</text>
+    </g>
+    <!-- arrow 3 -->
+    <polygon points="598,130 618,122 618,138" fill="#E8272E"/>
+    <!-- Step 4: Zia AI -->
+    <g>
+      <rect x="625" y="60" width="160" height="140" rx="14" fill="#ffffff" stroke="#F59E0B" stroke-width="2"/>
+      <text x="705" y="90" text-anchor="middle" fill="#F59E0B" font-family="Poppins, sans-serif" font-size="11" font-weight="700">STEP 4</text>
+      <text x="705" y="113" text-anchor="middle" fill="#1A1A2E" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Zia AI</text>
+      <text x="705" y="132" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Explains the "why"</text>
+      <text x="705" y="147" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">behind every metric</text>
+      <text x="705" y="166" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">Flags anomalies,</text>
+      <text x="705" y="181" text-anchor="middle" fill="#6B6B7B" font-family="Inter, sans-serif" font-size="10">forecasts trends</text>
+    </g>
+    <!-- arrow 4 -->
+    <polygon points="803,130 823,122 823,138" fill="#E8272E"/>
+    <!-- Step 5: Decision -->
+    <g>
+      <rect x="830" y="80" width="80" height="100" rx="14" fill="#1A1A2E"/>
+      <text x="870" y="120" text-anchor="middle" fill="#F59E0B" font-family="Poppins, sans-serif" font-size="20" font-weight="700">→</text>
+      <text x="870" y="145" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="11" font-weight="600">Faster</text>
+      <text x="870" y="160" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="11" font-weight="600">Decisions</text>
+    </g>
+  </svg>
+</div>
+
+<p class="lang-en">The modern Zoho analytics pipeline: source systems feed DataPrep, DataPrep feeds Analytics, and Zia AI sits across the whole chain — explaining, forecasting, and flagging in real time.</p>
+<p class="lang-id">Alur analitik Zoho modern: sistem sumber data mengalir ke DataPrep, DataPrep mengalir ke Analytics, dan Zia AI hadir di sepanjang rantai ini — menjelaskan, memprediksi, dan memberi peringatan secara real-time.</p>
+
+<!-- PRODUCT DEEP DIVE -->
+<h2 class="lang-en">What's Actually New in the Zoho Analytics Stack</h2>
+<h2 class="lang-id">Apa yang Benar-Benar Baru di Tumpukan Analitik Zoho</h2>
+
+<p class="lang-en">Three products, one continuous workflow — each has shipped meaningful upgrades heading into the second half of 2026.</p>
+<p class="lang-id">Tiga produk, satu alur kerja berkesinambungan — masing-masing mendapat pembaruan signifikan menjelang paruh kedua 2026.</p>
+
+<div class="card-grid">
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="2.5"/><path d="M5 5v14c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></div>
+    <h3 class="lang-en">Zoho DataPrep</h3>
+    <h3 class="lang-id">Zoho DataPrep</h3>
+    <p class="lang-en">Data pipelines can now be built and adjusted with plain-language prompts through the Ask Zia copilot — no scripting required.</p>
+    <p class="lang-id">Alur data kini dapat dibangun dan disesuaikan hanya dengan perintah bahasa natural melalui copilot Ask Zia — tanpa perlu scripting.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5V13a2 2 0 0 0 2 2h2M18 8.5V13a2 2 0 0 0-2 2h-2"/></svg></div>
+    <h3 class="lang-en">Zoho Analytics</h3>
+    <h3 class="lang-id">Zoho Analytics</h3>
+    <p class="lang-en">Reporting is faster and more connected — with a new MCP Server that lets external AI tools query your dashboards directly.</p>
+    <p class="lang-id">Pelaporan menjadi lebih cepat dan terhubung — dengan MCP Server baru yang memungkinkan tools AI eksternal mengakses dasbor Anda langsung.</p>
+  </div>
+  <div class="card-item">
+    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+    <h3 class="lang-en">Zia AI</h3>
+    <h3 class="lang-id">Zia AI</h3>
+    <p class="lang-en">Zia now sits underneath the entire stack — cleaning data before it's even loaded, and explaining results after they're published.</p>
+    <p class="lang-id">Zia kini berperan di seluruh lapisan — membersihkan data bahkan sebelum dimuat, dan menjelaskan hasil setelah dipublikasikan.</p>
+  </div>
+</div>
+
+<h3 class="lang-en">Zoho DataPrep — Feature Highlights</h3>
+<h3 class="lang-id">Zoho DataPrep — Fitur Unggulan</h3>
+<ul>
+  <li><span class="lang-en">Natural-language pipeline creation via Ask Zia</span><span class="lang-id">Pembuatan alur data via bahasa natural dengan Ask Zia</span></li>
+  <li><span class="lang-en">Transform by Example, Formula Generator, Dataset Finder — now powered by Zoho's own LLM</span><span class="lang-id">Transform by Example, Formula Generator, Dataset Finder — kini didukung LLM milik Zoho sendiri</span></li>
+  <li><span class="lang-en">Model Context Protocol (MCP) support connects DataPrep to external AI agents</span><span class="lang-id">Dukungan Model Context Protocol (MCP) menghubungkan DataPrep ke agen AI eksternal</span></li>
+</ul>
+
+<h3 class="lang-en">Zoho Analytics — Feature Highlights</h3>
+<h3 class="lang-id">Zoho Analytics — Fitur Unggulan</h3>
+<ul>
+  <li><span class="lang-en">Dark mode UI, upgraded GA4 connector, enhanced PDF export, ranking visualizations</span><span class="lang-id">UI dark mode, konektor GA4 versi baru, ekspor PDF yang lebih baik, visualisasi ranking</span></li>
+  <li><span class="lang-en">MCP Server exposes Analytics as tools for AI agents and LLM clients</span><span class="lang-id">MCP Server menjadikan Analytics sebagai tools bagi agen AI dan klien LLM</span></li>
+  <li><span class="lang-en">Live Connect added for Databricks, ClickHouse, and HyperSQL</span><span class="lang-id">Live Connect kini mendukung Databricks, ClickHouse, dan HyperSQL</span></li>
+</ul>
+
+<h3 class="lang-en">Zia AI — Feature Highlights</h3>
+<h3 class="lang-id">Zia AI — Fitur Unggulan</h3>
+<ul>
+  <li><span class="lang-en">Automatically identifies data quality issues and suggests fixes</span><span class="lang-id">Secara otomatis mengidentifikasi masalah kualitas data dan menyarankan perbaikan</span></li>
+  <li><span class="lang-en">Detects duplicates and standardizes formats without SQL or scripting</span><span class="lang-id">Mendeteksi duplikasi dan menstandarkan format tanpa SQL atau scripting</span></li>
+  <li><span class="lang-en">Feeds clean, ready-to-analyze data directly into Zoho Analytics</span><span class="lang-id">Menyalurkan data bersih yang siap dianalisis langsung ke Zoho Analytics</span></li>
+</ul>
+
+<!-- CASE STUDIES / ROI -->
+<h2 class="lang-en">What Organizations Are Actually Getting Back</h2>
+<h2 class="lang-id">Apa yang Benar-Benar Didapatkan Organisasi</h2>
+
+<p class="lang-en">Independent research and customer case studies point to fast payback periods and measurable time savings. Here are three real outcomes from organizations using Zoho Analytics in production.</p>
+<p class="lang-id">Riset independen dan studi kasus pelanggan menunjukkan periode pengembalian investasi yang cepat serta penghematan waktu yang terukur. Berikut tiga hasil nyata dari organisasi yang menggunakan Zoho Analytics.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th><span class="lang-en">Organization</span><span class="lang-id">Organisasi</span></th>
+      <th><span class="lang-en">Key Result</span><span class="lang-id">Hasil Utama</span></th>
+      <th><span class="lang-en">Detail</span><span class="lang-id">Detail</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Sparex</strong><br><span class="badge badge-green"><span class="lang-en">Nucleus Research</span><span class="lang-id">Nucleus Research</span></span></td>
+      <td><span class="lang-en">1,160% ROI, 1.2-month payback</span><span class="lang-id">ROI 1.160%, balik modal 1,2 bulan</span></td>
+      <td><span class="lang-en">9% productivity gain across 190 users; 43 hours of weekly time savings</span><span class="lang-id">Peningkatan produktivitas 9% di antara 190 pengguna; penghematan 43 jam per minggu</span></td>
+    </tr>
+    <tr>
+      <td><strong>SMSI Group</strong><br><span class="badge badge-amber"><span class="lang-en">Case Study</span><span class="lang-id">Studi Kasus</span></span></td>
+      <td><span class="lang-en">5 hours of analysis cut to 15 minutes</span><span class="lang-id">Analisis 5 jam dipangkas jadi 15 menit</span></td>
+      <td><span class="lang-en">Faster analytics contributed to a 20% annual increase in sales</span><span class="lang-id">Analitik yang lebih cepat berkontribusi pada kenaikan penjualan tahunan 20%</span></td>
+    </tr>
+    <tr>
+      <td><strong>BeRepublic</strong><br><span class="badge badge-amber"><span class="lang-en">Case Study</span><span class="lang-id">Studi Kasus</span></span></td>
+      <td><span class="lang-en">200% more data-driven decisions</span><span class="lang-id">Keputusan 200% lebih berbasis data</span></td>
+      <td><span class="lang-en">Full ROI visibility per employee; all marketing channels tracked in one place</span><span class="lang-id">Visibilitas ROI penuh per karyawan; semua kanal pemasaran terlacak dalam satu tempat</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- 90 DAY GUIDE -->
+<h2 class="lang-en">A Realistic 90-Day Rollout</h2>
+<h2 class="lang-id">Rencana Rollout 90 Hari yang Realistis</h2>
+
+<p class="lang-en">You don't need a big-bang deployment. Here's how PT Solusindo Total Teknikatama typically phases a Zoho Analytics rollout for mid-market Indonesian enterprises.</p>
+<p class="lang-id">Anda tidak memerlukan implementasi besar sekaligus. Berikut tahapan yang biasa digunakan PT Solusindo Total Teknikatama untuk rollout Zoho Analytics bagi perusahaan menengah di Indonesia.</p>
+
+<div class="roadmap">
+  <div class="roadmap-phase">
+    <div class="phase-label">
+      <span class="lang-en">Days 1–30 · Foundation</span>
+      <span class="lang-id">Hari 1–30 · Fondasi</span>
+    </div>
+    <h3 class="lang-en">Foundation</h3>
+    <h3 class="lang-id">Fondasi</h3>
+    <ul>
+      <li><span class="lang-en">Connect core data sources (CRM, Books, spreadsheets, databases)</span><span class="lang-id">Hubungkan sumber data utama (CRM, Books, spreadsheet, database)</span></li>
+      <li><span class="lang-en">Build first DataPrep pipelines with Ask Zia</span><span class="lang-id">Bangun alur DataPrep pertama dengan Ask Zia</span></li>
+      <li><span class="lang-en">Establish a data quality baseline and naming conventions</span><span class="lang-id">Tetapkan baseline kualitas data dan konvensi penamaan</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <div class="phase-label">
+      <span class="lang-en">Days 31–60 · Build &amp; Adopt</span>
+      <span class="lang-id">Hari 31–60 · Bangun &amp; Adopsi</span>
+    </div>
+    <h3 class="lang-en">Build &amp; Adopt</h3>
+    <h3 class="lang-id">Bangun &amp; Adopsi</h3>
+    <ul>
+      <li><span class="lang-en">Design core dashboards per department (sales, finance, ops)</span><span class="lang-id">Rancang dasbor inti per departemen (sales, finance, ops)</span></li>
+      <li><span class="lang-en">Turn on Zia-generated insights and anomaly alerts</span><span class="lang-id">Aktifkan insight dan peringatan anomali dari Zia</span></li>
+      <li><span class="lang-en">Train department leads as dashboard owners</span><span class="lang-id">Latih pemimpin departemen sebagai pemilik dasbor</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <div class="phase-label">
+      <span class="lang-en">Days 61–90 · Scale &amp; Embed</span>
+      <span class="lang-id">Hari 61–90 · Skalakan &amp; Tanamkan</span>
+    </div>
+    <h3 class="lang-en">Scale &amp; Embed</h3>
+    <h3 class="lang-id">Skalakan &amp; Tanamkan</h3>
+    <ul>
+      <li><span class="lang-en">Embed analytics directly into daily business applications</span><span class="lang-id">Tanamkan analitik langsung ke aplikasi bisnis sehari-hari</span></li>
+      <li><span class="lang-en">Roll out AI-driven forecasting for the next quarter</span><span class="lang-id">Luncurkan peramalan berbasis AI untuk kuartal berikutnya</span></li>
+      <li><span class="lang-en">Review governance, access rights, and sharing practices org-wide</span><span class="lang-id">Tinjau tata kelola, hak akses, dan praktik berbagi data di seluruh organisasi</span></li>
+    </ul>
+  </div>
+</div>
+
+<div class="highlight-box">
+  <p class="lang-en">Not sure where to start? PT Solusindo Total Teknikatama offers a complimentary data readiness assessment to help you identify your most valuable analytics use cases before any deployment begins.</p>
+  <p class="lang-id">Tidak yakin harus mulai dari mana? PT Solusindo Total Teknikatama menawarkan asesmen kesiapan data secara gratis untuk membantu Anda mengidentifikasi kasus penggunaan analitik paling bernilai sebelum implementasi dimulai.</p>
+</div>
+
+<div class="cta">
+  <h2 class="lang-en">Ready to Turn Your Data into Decisions?</h2>
+  <h2 class="lang-id">Siap Mengubah Data Anda Menjadi Keputusan?</h2>
+  <p class="lang-en">Talk to PT Solusindo Total Teknikatama about rolling out Zoho Analytics, DataPrep, and Zia AI for your organization — scoped to your data sources, your teams, and your timeline.</p>
+  <p class="lang-id">Diskusikan dengan PT Solusindo Total Teknikatama tentang penerapan Zoho Analytics, DataPrep, dan Zia AI untuk organisasi Anda — disesuaikan dengan sumber data, tim, dan linimasa Anda.</p>
+  <a href="/contact/" class="cta">
+    <span class="lang-en">Talk to Our Team</span>
+    <span class="lang-id">Hubungi Tim Kami</span>
+  </a>
+</div>
+
+<div class="author-box">
+  <a href="/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+  <div>
+    <p class="author-name"><a href="/about/muljo-witono/" style="color:var(--accent-lt);text-decoration:none;">Muljo Witono</a></p>
+    <p class="author-role lang-en">CEO, PT Solusindo Total Teknikatama · 9 Years Zoho Implementation · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-role lang-id">CEO, PT Solusindo Total Teknikatama · 9 Tahun Implementasi Zoho · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Zoho Authorized Partner based in Jakarta. With 9 years implementing Zoho CRM, Books, Analytics, Desk, and One for Indonesian enterprises, he specialises in end-to-end digital transformation for mid-market companies.</p>
+    <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, Zoho Authorized Partner yang berbasis di Jakarta. Dengan 9 tahun implementasi Zoho CRM, Books, Analytics, Desk, dan One untuk perusahaan Indonesia, ia mengkhususkan diri dalam transformasi digital end-to-end untuk perusahaan menengah.</p>
+  </div>
+</div>
+
+  <div class="article-cta">
+    <h3 class="lang-en">Free 45-Minute Consultation</h3>
+    <h3 class="lang-id">Konsultasi Gratis 45 Menit</h3>
+    <p class="lang-en">Our team will help you design the right implementation strategy for your business needs.</p>
+    <p class="lang-id">Tim kami akan membantu Anda merancang strategi implementasi yang tepat untuk kebutuhan bisnis Anda.</p>
+    <a href="/#contact" class="btn"><span class="lang-en">Schedule Consultation →</span><span class="lang-id">Jadwalkan Konsultasi →</span></a>
+  </div>
+  <div class="article-nav">
+    <a href="/blog/">← Kembali ke Blog</a>
+    <a href="/">Beranda Solusindo →</a>
+  </div>
+</article>
+</div>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="/blog/">← Semua Artikel</a>
+</footer>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+</body>
+</html>
