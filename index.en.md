@@ -14,6 +14,10 @@ Use case
 
 ## Problems we can help solve
 
+### Rasaconnect: from HORECA orders to distributor restocking
+
+Hotels, restaurants and cafes order online; distributors process and restock on the same platform. [Read more →](posts/2026-12-23-rasaconnect-order-horeca-distributor/en.html)
+
 ### Zia AI agents for L1 ticket triage
 
 Classification, priority and first replies on tickets, with guardrails and per-department permissions. [Read more →](posts/2026-12-19-zoho-desk-zia-agents-l1-triage/en.html)
