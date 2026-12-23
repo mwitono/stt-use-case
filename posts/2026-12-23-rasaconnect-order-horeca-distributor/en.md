@@ -44,7 +44,7 @@ Admins book the courier pickup straight from the order screen. This 40-second fi
 
 ## STT's role: behind a single order
 
-To a cafe owner, Rasaconnect feels simple: pick a syrup, pay, wait for the delivery. Behind it, one order passes through a warehouse, a payment system, a courier, a distributor's counter, an ERP and the finance team's desk. STT's role was to make all of those work as one flow, so nobody has to type the same order twice.
+To a cafe owner, Rasaconnect feels simple: pick a syrup, pay, wait for the delivery. Behind it, orders can come from Rasaconnect, Shopee, Tokopedia or a distributor's counter, then pass through a warehouse, a payment system, a courier, an ERP and the finance team's desk. STT's role was to make all of those work as one flow, so nobody has to type the same order twice.
 
 ### 1. Inventory management: the stock you see is stock that can ship
 
@@ -54,31 +54,36 @@ Rasa Group sells from several locations, and each distributor holds its own stoc
 
 An online shop that stands alone only moves the work to the admin team. STT connected Rasaconnect to the systems Rasa Group already uses. Orders can sync to Jubelio as sales orders, while QAD keeps hub, product and distributor data aligned. The goal is simple: the number on the website matches the number in the warehouse.
 
-### 3. Payment service: part of the order, not a separate conversation
+### 3. eCommerce integration: Shopee and Tokopedia join the same flow
+
+Regular cafes order on Rasaconnect, but new buyers often start somewhere else: they search for syrup on Shopee or Tokopedia. If each shop is run on its own, the admin team has to open several dashboards, copy orders and update stock one by one. The risk is clear: the same bottle gets sold twice. STT integrated Shopee and Tokopedia with Rasaconnect, so marketplace orders enter the same flow as HORECA orders and refer to the same stock data. The marketplaces become the door for new buyers, while Rasaconnect stays home to regular customers, with prices by level and an order history that Rasa Group holds.
+
+### 4. Payment service: part of the order, not a separate conversation
 
 When orders come by chat, the proof of transfer and the order often live in two places. STT built payment into the checkout flow, so each payment stays attached to the order it pays for. The amount charged follows the buyer level that Rasa Group has set, with no manual recalculation.
 
-### 4. Delivery tracking: from pickup to the door
+### 5. Delivery tracking: from pickup to the door
 
 Once an order is ready, the next question is always the same: where is it now? STT integrated EkspedisiKu into the order screen. From one screen, admins choose Lion Parcel, J&T, JNE or Lalamove, book the pickup and track the shipment without switching applications.
 
-### 5. POS system: counter sales are recorded too
+### 6. POS system: counter sales are recorded too
 
 Not every sale happens online. Distributors also serve customers who walk in. STT provided a Point of Sale inside the distributor dashboard, so counter sales and online orders are managed in the same place, from the same stock.
 
-### 6. Finance and accounting reports: data that is tidy from the start
+### 7. Finance and accounting reports: data that is tidy from the start
 
-Finance reports usually run late because the data has to be collected first. On Rasaconnect, online orders, POS transactions and payments are already recorded on one platform and connected to the ERP. On top of that data, STT prepared reports for the finance and accounting team, so they check the numbers instead of gathering them.
+Finance reports usually run late because the data has to be collected first. On Rasaconnect, online orders, marketplace orders, POS transactions and payments enter one flow that is connected to the ERP. On top of that data, STT prepared reports for the finance and accounting team, so they check the numbers instead of gathering them.
 
 | What STT built | Used by | What nobody has to do any more
 | Inventory by hub | Buyers, distributors, warehouse | Call to ask about stock
 | ERP integration | Admins, warehouse | Retype orders
+| Shopee and Tokopedia integration | Admins, online sales team | Copy orders and update stock shop by shop
 | Payment service | Buyers, finance team | Match transfer receipts from chat
 | Delivery tracking | Admins, customer service | Open each courier's app
 | POS | Distributors | Keep counter sales in a separate book
 | Finance reports | Finance team, management | Merge spreadsheets from many sources
 
-Connecting the systems a company already has is the core of STT's work as a system integrator since 2000. Rasaconnect applies it to one F&B brand, from the shopping cart to the finance report.
+Connecting the systems a company already has is the core of STT's work as a system integrator since 2000. Rasaconnect applies it to an F&B business: wherever an order comes from, it ends in one stock system, one order flow and one source of data for the finance reports.
 
 ## Who stays in control?
 
@@ -91,13 +96,13 @@ Connecting the systems a company already has is the core of STT's work as a syst
 - Map your order flow today, from customer to warehouse.
 - Clean up master data: products, prices per level, hubs and distributors.
 - Pilot with one hub and a few distributors.
-- Connect the ERP and couriers, then expand to the next region.
+- Connect the ERP, marketplaces and couriers, then expand to the next region.
 
 ## Frequently asked questionsDo we have to replace our ERP?
 
 Not necessarily. With Rasaconnect, the ordering platform was connected to systems already in use. We check your APIs and data during discovery.How is this different from selling on a public marketplace?
 
-On a public marketplace, pricing rules and customer data follow the platform. With private eCommerce, you hold both. The two can also run side by side.Does it suit businesses outside F&B?
+On a public marketplace, pricing rules and customer data follow the platform. With private eCommerce, you hold both. The two can also run side by side, as Rasaconnect does with Shopee and Tokopedia.Does it suit businesses outside F&B?
 
 The same flow is relevant to FMCG and trading companies that sell through distributors. The details depend on your pricing, stock and systems.
 
