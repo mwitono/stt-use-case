@@ -40,7 +40,7 @@ Target restock bulanan dipantau di dashboard, dan harga mengikuti level distribu
 
 ### 4. Barang dikirim sampai ke pintu pelanggan
 
-Admin memesan penjemputan kurir langsung dari layar pesanan. Film singkat ini menggambarkan perjalanan barang dari pabrik, ke distributor, lalu ke restoran, kafe, dan hotel.Film animasi ilustrasi, narasi bahasa Inggris dengan suara sintetis.
+Admin memesan penjemputan kurir langsung dari layar pesanan. Film 40 detik ini merangkum seluruh alurnya: dari order di Rasaconnect, ke distributor dan pabrik, sampai barang tiba di restoran, kafe, dan hotel.Film animasi ilustrasi, narasi bahasa Inggris dengan suara sintetis.
 
 ## Peran STT: di balik satu pesanan
 

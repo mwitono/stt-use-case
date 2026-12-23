@@ -40,7 +40,7 @@ Monthly restock targets are tracked in the dashboard, and prices follow the dist
 
 ### 4. Goods are delivered to the customer's door
 
-Admins book the courier pickup straight from the order screen. This short film illustrates the journey of the goods from the factory, to the distributor, then to restaurants, cafes and hotels.Illustrative animated film, narrated in English by a synthetic voice.
+Admins book the courier pickup straight from the order screen. This 40-second film sums up the whole flow: from ordering on Rasaconnect, to the distributor and the factory, until the goods reach restaurants, cafes and hotels.Illustrative animated film, narrated in English by a synthetic voice.
 
 ## STT's role: behind a single order
 
