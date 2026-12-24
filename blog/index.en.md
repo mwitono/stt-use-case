@@ -1,4 +1,4 @@
-[Home](/)   [Services](/#services)   [Contact](/#contact)   [Free Consultation](/#contact)
+[Home](https://solusindotama.com)   [Services](https://solusindotama.com/#services)   [Contact](https://solusindotama.com/#contact)   [Free Consultation](https://solusindotama.com/#contact)
 
 Blog & Insight
 
@@ -7,6 +7,12 @@ Blog & Insight
 Practical guides, case studies, and strategies for Zoho implementation, systems integration, cloud migration, and business automation.
 
 [
+
+eCommerce 25 Desember 2026
+
+## Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books
+
+Cara menghubungkan pesanan, stok, dan dana cair Shopee serta Tokopedia ke Zoho Inventory dan Zoho Books, termasuk PPh 22 marketplace. Baca Selengkapnya →  ](/blog/integrasi-shopee-tokopedia-zoho/)     [
 
 ERP 20 September 2026
 
@@ -140,4 +146,4 @@ Zoho May 27, 2026
 
 How an integrated platform with 55+ applications solves real enterprise digital transformation challenges — from CRM to Finance, HR to Analytics. Read More →  ](/blog/20260527.html)
 
-© 2026 PT Solusindo Total Teknikatama  [← Back to Home](/)
+© 2026 PT Solusindo Total Teknikatama  [← Back to Home](https://solusindotama.com)

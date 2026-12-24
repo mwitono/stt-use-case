@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books | Solusindo Total Teknikatama</title>
+  <meta name="description" content="Cara menghubungkan pesanan, stok, dan dana cair Shopee serta Tokopedia ke Zoho Inventory dan Zoho Books, termasuk PPh 22 marketplace." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://use-case.solusindotama.com/blog/integrasi-shopee-tokopedia-zoho/" />
+  <meta property="og:title" content="Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books" />
+  <meta property="og:description" content="Cara menghubungkan pesanan, stok, dan dana cair Shopee serta Tokopedia ke Zoho Inventory dan Zoho Books, termasuk PPh 22 marketplace." />
+  <meta property="og:image" content="https://use-case.solusindotama.com/blog/img/cover-image-shopee-tokopedia-zoho-2026-12-25.jpg" />
+  <meta property="og:image:width" content="900" />
+  <meta property="og:image:height" content="600" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books" />
+  <meta name="twitter:description" content="Cara menghubungkan pesanan, stok, dan dana cair Shopee serta Tokopedia ke Zoho Inventory dan Zoho Books, termasuk PPh 22 marketplace." />
+  <meta name="twitter:image" content="https://use-case.solusindotama.com/blog/img/cover-image-shopee-tokopedia-zoho-2026-12-25.jpg" />
+  <meta name="theme-color" content="#080B14" />
+  <link rel="canonical" href="https://use-case.solusindotama.com/blog/integrasi-shopee-tokopedia-zoho/" />
+  <link rel="icon" type="image/png" href="/assets/logo-stt-palm.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fraunces:ital,wght@0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080B14; --bg-card: #0E1220; --bg-card2: #111827;
+      --accent: #C4842E; --accent-lt: #DDA657; --accent-glow: rgba(196,132,46,0.12);
+      --cta: #F59E0B; --cta-hover: #D97706;
+      --txt: #F1F5F9; --txt-muted: #94A3B8; --border: rgba(255,255,255,0.07);
+      --radius: 14px;
+      --font-serif: 'Fraunces', serif; --font-mono: 'IBM Plex Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.8; overflow-x: hidden; }
+    img { max-width: 100%; height: auto; }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; height: 68px;
+      background: rgba(8,11,20,.9); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-logo img { height: 36px; width: auto; }
+    .nav-logo-text { font-weight: 800; font-size: .95rem; color: var(--txt); letter-spacing: -.3px; line-height: 1.2; }
+    .nav-logo-text span { display: block; font-size: .7rem; font-weight: 500; color: var(--txt-muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--txt-muted); text-decoration: none; font-size: .875rem; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--txt); }
+    .nav-cta { background: var(--cta); color: #000; border: none; border-radius: 8px; padding: .55rem 1.25rem; font-size: .875rem; font-weight: 700; cursor: pointer; transition: background .2s; text-decoration: none; }
+    .nav-cta:hover { background: var(--cta-hover); }
+    .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--txt); border-radius: 2px; transition: .3s; }
+    .nav-mobile { display: none; }
+    .article-wrapper { position: relative; }
+    .article-wrapper::before {
+      content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,102,241,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .article-container { max-width: 960px; margin: 0 auto; padding: 120px 5% 60px; position: relative; }
+    .article-meta { font-size: .8rem; color: var(--txt-muted); margin-bottom: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .article-meta .tag {
+      font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      background: var(--accent-glow); color: var(--accent-lt);
+      border-radius: 999px; padding: .25rem .7rem;
+    }
+    .article-container h1 { font-family: var(--font-serif); font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin-bottom: 2rem; }
+    .hero-frame { position: relative; margin-bottom: 2.5rem; padding: 10px; }
+    .hero-frame::before, .hero-frame::after { content: ''; position: absolute; width: 18px; height: 18px; border: 2px solid var(--accent-lt); pointer-events: none; }
+    .hero-frame::before { top: 0; left: 0; border-right: none; border-bottom: none; }
+    .hero-frame::after { bottom: 0; right: 0; border-left: none; border-top: none; }
+    .article-hero { width: 100%; border-radius: var(--radius); margin-bottom: 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.5); aspect-ratio: 21/9; object-fit: cover; }
+    .article-container h2 { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 600; margin: 2.5rem 0 1rem; letter-spacing: -.005em; }
+    .article-container h3 { font-size: 1.1rem; font-weight: 700; margin: 2rem 0 .75rem; }
+    .article-container p { color: #CBD5E1; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.85; }
+    .article-container ul, .article-container ol { color: #CBD5E1; font-size: 1.05rem; margin: 0 0 1.5rem 1.5rem; line-height: 1.8; }
+    .article-container li { margin-bottom: .5rem; }
+    .article-container strong { color: var(--txt); }
+    .article-container a { color: var(--accent-lt); }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.2); border-left: 3px solid var(--accent);
+      border-radius: var(--radius); padding: 1.5rem 1.75rem; margin: 1.75rem 0;
+    }
+    .highlight-box p:last-child { margin-bottom: 0; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1px; background: var(--border);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin: 2rem 0;
+    }
+    .stat-card { background: var(--bg-card); padding: 1.5rem 1rem; text-align: center; }
+    .stat-card .stat-num { display: block; font-size: 2.25rem; font-weight: 900; color: var(--cta); letter-spacing: -1.5px; line-height: 1; }
+    .stat-card .stat-label { display: block; font-size: .78rem; color: var(--txt-muted); margin-top: .5rem; line-height: 1.4; }
+    .diagram-wrap { margin: 2rem 0; padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; text-align: center; }
+    .diagram-wrap h3 { font-family: var(--font-mono); font-size: .78rem; font-weight: 600; color: var(--txt-muted); margin-bottom: 1.25rem; text-transform: uppercase; letter-spacing: .08em; }
+    .diagram-wrap svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .card-item { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.5rem; transition: transform .2s; }
+    .card-item:hover { transform: translateY(-3px); }
+    .card-item.cta   { border-top-color: var(--cta); }
+    .card-item.green { border-top-color: #10B981; }
+    .card-item.red   { border-top-color: #E8272E; }
+    .card-item .card-icon { width: 38px; height: 38px; margin-bottom: .75rem; color: var(--accent-lt); }
+    .card-item .card-icon svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .card-item h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .65rem; color: var(--txt); }
+    .card-item p  { font-size: .925rem; color: #94A3B8; margin-bottom: 0; line-height: 1.7; }
+    .card-item .big-num { display: block; font-size: 2.25rem; font-weight: 900; letter-spacing: -1.5px; line-height: 1; margin-bottom: .5rem; }
+    .article-container table { width: 100%; border-collapse: collapse; margin: 1.75rem 0; font-size: .9rem; overflow-x: auto; display: block; }
+    .article-container thead th { background: var(--bg-card2); color: var(--txt); font-weight: 700; padding: .875rem 1rem; text-align: left; border-bottom: 2px solid var(--accent); white-space: nowrap; }
+    .article-container tbody td { padding: .75rem 1rem; border-bottom: 1px solid var(--border); color: #CBD5E1; vertical-align: top; }
+    .article-container tbody tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+    .badge { display: inline-block; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 999px; padding: .22rem .7rem; white-space: nowrap; }
+    .badge-green { background: rgba(16,185,129,.15); color: #34D399; border: 1px solid rgba(16,185,129,.25); }
+    .badge-amber { background: rgba(245,158,11,.15); color: #F59E0B; border: 1px solid rgba(245,158,11,.25); }
+    .badge-red   { background: rgba(239,68,68,.15);  color: #F87171; border: 1px solid rgba(239,68,68,.25); }
+    .roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin: 1.75rem 0; }
+    .roadmap-phase { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .phase-label { font-family: var(--font-mono); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--cta); margin-bottom: .5rem; }
+    blockquote.pull-quote { margin: 2.25rem 0; padding-left: 1.25rem; border-left: 3px solid var(--accent-lt); }
+    blockquote.pull-quote p { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-size: clamp(1.15rem, 2.2vw, 1.5rem); line-height: 1.5; color: var(--txt); margin-bottom: .4rem; }
+    blockquote.pull-quote p:last-child { margin-bottom: 0; }
+    .roadmap-phase h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .85rem; color: var(--txt); }
+    .roadmap-phase ul { list-style: none; margin: 0; padding: 0; }
+    .roadmap-phase li { font-size: .875rem; color: var(--txt-muted); padding: .35rem 0; border-bottom: 1px dashed var(--border); display: flex; gap: .5rem; align-items: flex-start; line-height: 1.5; }
+    .roadmap-phase li::before { content: '→'; color: var(--cta); flex-shrink: 0; font-weight: 700; }
+    .roadmap-phase li:last-child { border-bottom: none; }
+    .author-box { display: flex; gap: 1.25rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin: 2.5rem 0; align-items: flex-start; }
+    .author-avatar { width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: white; font-size: 1.35rem; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .author-name { font-weight: 700; font-size: 1rem; color: var(--txt); margin-bottom: .25rem; }
+    .author-role { font-size: .78rem; color: var(--accent-lt); margin-bottom: .6rem; }
+    .author-bio { font-size: .875rem; color: var(--txt-muted); line-height: 1.7; margin: 0; }
+    .sources-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 2rem 0; }
+    .sources-box p { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--txt-muted); margin-bottom: .75rem; }
+    .sources-box ul { list-style: none; margin: 0; padding: 0; }
+    .sources-box li { font-size: .8rem; color: var(--txt-muted); padding: .3rem 0; border-bottom: 1px solid var(--border); }
+    .sources-box li:last-child { border-bottom: none; }
+    .sources-box a { color: var(--accent-lt); }
+    .article-cta {
+      background: linear-gradient(135deg, var(--bg-card2) 0%, var(--bg-card) 100%);
+      border: 1px solid rgba(99,102,241,.3); border-radius: var(--radius);
+      padding: 2.25rem; margin: 3rem 0; text-align: center;
+    }
+    .article-cta h3 { font-size: 1.2rem; font-weight: 800; margin-bottom: .5rem; color: var(--txt); }
+    .article-cta p { font-size: .95rem; margin-bottom: 1.25rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .article-cta .btn {
+      display: inline-block; background: var(--cta); color: #000; font-weight: 800;
+      padding: .8rem 1.85rem; border-radius: 10px; font-size: .9rem;
+      text-decoration: none; transition: all .2s;
+    }
+    .article-cta .btn:hover { background: var(--cta-hover); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(245,158,11,.25); }
+    .article-nav {
+      display: flex; justify-content: space-between; margin-top: 3rem;
+      padding-top: 2rem; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem;
+    }
+    .article-nav a { color: var(--accent-lt); text-decoration: none; font-size: .9rem; font-weight: 600; transition: color .2s; display: inline-flex; align-items: center; gap: .4rem; }
+    .article-nav a:hover { color: var(--cta); }
+    footer { padding: 2.5rem 5%; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    footer p { color: var(--txt-muted); font-size: .8rem; }
+    footer a { color: var(--accent-lt); text-decoration: none; font-size: .8rem; }
+    footer a:hover { text-decoration: underline; }
+    /* Language toggle */
+    .lang-en { display: block; }
+    .lang-id { display: block; }
+    span.lang-en { display: inline; }
+    span.lang-id { display: inline; }
+    .lang-toggle { display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.06); border-radius: 20px; padding: 3px; }
+    .lang-btn { background: transparent; border: none; color: var(--txt-muted); padding: 4px 12px; border-radius: 16px; cursor: pointer; font-size: 11px; font-weight: 700; transition: all 0.2s; font-family: inherit; }
+    .lang-btn.active { background: var(--accent); color: white; }
+    .lang-btn:hover { color: var(--txt); }
+    .lang-btn .flag-wrap { display: block; width: 20px; height: 14px; border-radius: 2px; overflow: hidden; }
+    .lang-btn .flag-wrap svg { display: block; width: 100%; height: 100%; }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+      .nav-mobile { display: none; position: fixed; top: 68px; left: 0; right: 0; background: rgba(8,11,20,.97); backdrop-filter: blur(20px); padding: 1.5rem 5%; border-bottom: 1px solid var(--border); flex-direction: column; gap: 1rem; z-index: 99; }
+      .nav-mobile.open { display: flex; }
+      .nav-mobile a { color: var(--txt-muted); text-decoration: none; font-size: 1rem; font-weight: 500; padding: .5rem 0; border-bottom: 1px solid var(--border); transition: color .2s; }
+      .nav-mobile a:last-child { border-bottom: none; }
+      .nav-mobile a:hover { color: var(--txt); }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+<style>
+.article-container .tw{overflow-x:auto;margin:0 0 1.5rem}.article-container .tw table{width:100%;border-collapse:collapse;font-size:.85rem}
+.article-container .tw th,.article-container .tw td{border:1px solid var(--border);padding:8px;text-align:left;vertical-align:top;line-height:1.5}
+.article-container figure.info svg{display:block;width:100%;max-width:420px;height:auto;margin:auto}
+.article-container details{border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:10px}.article-container summary{cursor:pointer;font-weight:700}
+.article-container .lang-id>p,.article-container .lang-en>p{margin-bottom:1.2rem}.article-container p a{color:var(--accent-lt)}
+.article-container ul,.article-container ol{padding-left:1.4rem;margin-bottom:1.5rem}
+</style>
+<!--agent-->
+<link rel="alternate" type="text/markdown" href="../../blog/integrasi-shopee-tokopedia-zoho/index.md">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "ProfessionalService"], "@id": "https://solusindotama.com/#organization", "name": "PT Solusindo Total Teknikatama", "alternateName": "STT Solusindo", "url": "https://solusindotama.com/", "logo": "https://use-case.solusindotama.com/img/logo.png", "image": "https://use-case.solusindotama.com/img/logo.png", "description": "Zoho Authorized Partner and system integrator in Jakarta since 2000: Zoho, ERP integration, omnichannel, cloud migration and analytics.", "foundingDate": "2000", "email": "marketing@sttindo.com", "telephone": "+62-21-294-91975", "areaServed": {"@type": "Country", "name": "Indonesia"}, "address": {"@type": "PostalAddress", "streetAddress": "The City Tower Level 12, Jl. MH Thamrin No. 81", "addressLocality": "Jakarta", "postalCode": "10310", "addressCountry": "ID"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "marketing@sttindo.com", "telephone": "+62-21-294-91975", "availableLanguage": ["id", "en"]}, "sameAs": ["https://www.linkedin.com/company/solusindo-total-teknikatama", "https://www.instagram.com/solusindotama", "https://www.facebook.com/solusindotama", "https://twitter.com/Solusindotama"]}, {"@type": "WebSite", "@id": "https://use-case.solusindotama.com/#website", "url": "https://use-case.solusindotama.com/", "name": "STT Solusindo", "inLanguage": ["id", "en"], "publisher": {"@id": "https://solusindotama.com/#organization"}}, {"@type": "WebPage", "@id": "https://use-case.solusindotama.com/blog/integrasi-shopee-tokopedia-zoho/#webpage", "url": "https://use-case.solusindotama.com/blog/integrasi-shopee-tokopedia-zoho/", "name": "Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books", "description": "Cara menghubungkan pesanan, stok, dan dana cair Shopee serta Tokopedia ke Zoho Inventory dan Zoho Books, termasuk PPh 22 marketplace.", "isPartOf": {"@id": "https://use-case.solusindotama.com/#website"}, "about": {"@id": "https://solusindotama.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://use-case.solusindotama.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books", "item": "https://use-case.solusindotama.com/blog/integrasi-shopee-tokopedia-zoho/"}]}]}</script>
+<script src="../../webmcp.js" defer></script>
+<!--/agent-->
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="https://solusindotama.com">
+    <img src="/assets/logo_stt.png" alt="Solusindo Total Teknikatama" />
+    <div class="nav-logo-text">Solusindo Total Teknikatama<span>Blog</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="https://solusindotama.com">Beranda</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="https://solusindotama.com/#services">Layanan</a></li>
+    <li><a href="https://solusindotama.com/#contact">Kontak</a></li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+  <a class="nav-cta" href="https://solusindotama.com/#contact">Konsultasi Gratis</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="mobileMenu">
+  <a href="https://solusindotama.com">Beranda</a>
+  <a href="/blog/">Blog</a>
+  <a href="https://solusindotama.com/#services">Layanan</a>
+  <a href="https://solusindotama.com/#contact">Kontak</a>
+  <a href="https://solusindotama.com/#contact" style="color:var(--cta);font-weight:700;">Konsultasi Gratis</a>
+  <div class="lang-toggle" style="margin-top:.5rem;">
+    <button class="lang-btn active" onclick="setLang('id')" title="Bahasa Indonesia"><span class="flag-wrap"><svg class="flag" viewBox="0 0 6 4" xmlns="http://www.w3.org/2000/svg"><rect width="6" height="2" fill="#CE1126"/><rect y="2" width="6" height="2" fill="#FFF"/></svg></span></button>
+    <button class="lang-btn" onclick="setLang('en')" title="English"><span class="flag-wrap"><svg class="flag" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="4"/></svg></span></button>
+  </div>
+</div>
+
+<div class="article-wrapper">
+<article class="article-container">
+<div class="article-meta"><span class="tag">eCommerce</span><span>25 Desember 2026</span></div>
+<div class="hero-frame"><img src="/blog/img/cover-image-shopee-tokopedia-zoho-2026-12-25.jpg" alt="Pesanan dari dua toko online masuk ke gudang dan pembukuan" class="article-hero" loading="eager" /></div>
+<div class="lang-id"><h1>Shopee dan Tokopedia ke Zoho: stok satu angka, pembukuan yang cocok</h1><p><strong>Cara menghubungkan pesanan, stok, dan dana marketplace ke Zoho Inventory dan Zoho Books.</strong></p><h2>Masalahnya bukan hanya di stok</h2><p>Tim admin membuka dua dashboard, menyalin pesanan, lalu memperbarui stok satu per satu. Di akhir bulan, tim keuangan menerima dana yang jumlahnya tidak sama dengan nilai penjualan karena sudah dipotong biaya marketplace dan pajak.</p><div class="tw"><table><tr><th>Gejala</th><th>Akibat</th></tr><tr><td>Stok diperbarui manual</td><td>Barang yang sama bisa terjual dua kali</td></tr><tr><td>Pesanan diketik ulang</td><td>Salah SKU, jumlah, atau harga</td></tr><tr><td>Dana cair dicatat sebagai penjualan</td><td>Omzet, biaya, dan pajak tercampur</td></tr></table></div><h2>Apa yang tersedia di Zoho hari ini?</h2><p>Zoho Inventory punya <a href="https://www.zoho.com/ca/inventory/help/integrations/sales-channel.html" target="_blank" rel="noopener">integrasi kanal penjualan bawaan</a> untuk kanal seperti Amazon, eBay, Etsy, dan Shopify. Pada dokumentasi yang kami periksa (25 Desember 2026), <strong>Shopee dan Tokopedia tidak tercantum</strong>. Keduanya dihubungkan lewat konektor pihak ketiga atau integrasi API.</p><p>Untuk Tokopedia, ada satu perubahan penting: <a href="https://partner.tiktokshop.com/docv2/page/vh1mgiuw" target="_blank" rel="noopener">Tokopedia Open API sudah dihentikan</a> dan integrasi dipindahkan ke TikTok Shop Partner Center, dengan batas migrasi 30 September 2025. Integrasi lama yang masih mengacu pada API Tokopedia perlu diperiksa. Shopee memakai <a href="https://open.shopee.com" target="_blank" rel="noopener">Shopee Open Platform</a>, yang memerlukan pendaftaran aplikasi dan otorisasi per toko.</p><h2 id="solusi">Arsitektur yang kami sarankan</h2><p>Zoho Inventory menjadi satu-satunya sumber angka stok. Zoho Books menerima transaksi keuangannya. Di depannya ada lapisan penghubung yang berbicara dengan tiap marketplace.</p><figure class="info" style="margin:24px 0;background:transparent;border:0;padding:0"><svg viewBox="0 0 360 466" role="img" aria-label="Alur integrasi marketplace ke Zoho"><rect x="4" y="4" width="170" height="70" rx="12" fill="#0E1220" stroke="#F59E0B" stroke-width="1.5"/><text x="89" y="34" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Shopee</text><text x="89" y="56" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">Open Platform API</text><rect x="186" y="4" width="170" height="70" rx="12" fill="#0E1220" stroke="#22C55E" stroke-width="1.5"/><text x="271" y="34" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Tokopedia</text><text x="271" y="56" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">TikTok Shop API</text><path d="M89 76V105" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M83 104L89 112L95 104z" fill="#818CF8"/><path d="M271 76V105" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M265 104L271 112L277 104z" fill="#818CF8"/><rect x="4" y="112" width="352" height="92" rx="12" fill="#0E1220" stroke="#C020B0" stroke-width="1.5"/><text x="180" y="142" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Konektor / middleware</text><text x="180" y="166" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">Pemetaan SKU, antrean, coba ulang</text><text x="180" y="186" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">Log setiap pesanan</text><path d="M180 206V235" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M174 234L180 242L186 234z" fill="#818CF8"/><rect x="4" y="242" width="352" height="92" rx="12" fill="#0E1220" stroke="#00C8E0" stroke-width="1.5"/><text x="180" y="272" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Zoho Inventory</text><text x="180" y="296" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">Pesanan, stok, gudang</text><text x="180" y="316" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">Stok dikirim balik ke tiap toko</text><path d="M180 336V365" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M174 364L180 372L186 364z" fill="#818CF8"/><rect x="4" y="372" width="352" height="92" rx="12" fill="#0E1220" stroke="#8040C8" stroke-width="1.5"/><text x="180" y="402" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Zoho Books</text><text x="180" y="426" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">Invoice, pembayaran, biaya</text><text x="180" y="446" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">PPh 22, rekonsiliasi bank</text></svg><figcaption style="text-align:center;font-size:13px;color:#94A3B8;margin-top:8px">Alur integrasi marketplace ke Zoho</figcaption></figure><h3>Tiga pilihan jalur</h3><div class="tw"><table><tr><th>Jalur</th><th>Cocok bila</th><th>Perlu diperhatikan</th></tr><tr><td>Impor file dari Seller Center</td><td>Volume masih kecil, ingin mulai cepat</td><td>Stok tidak sinkron otomatis</td></tr><tr><td>Konektor atau aplikasi omnichannel</td><td>Proses standar, ingin cepat jalan</td><td>Pastikan mendukung Shopee dan Tokopedia Indonesia, serta data dana cair</td></tr><tr><td>Integrasi API khusus</td><td>Banyak SKU, bundling, multi-gudang, aturan sendiri</td><td>Perlu pemeliharaan saat API berubah</td></tr></table></div><h3>Data apa bergerak ke mana</h3><div class="tw"><table><tr><th>Data</th><th>Arah</th><th>Di Zoho</th></tr><tr><td>Produk dan SKU</td><td>Dipetakan sekali, lalu dijaga</td><td>Item di Inventory</td></tr><tr><td>Pesanan baru dan batal</td><td>Marketplace ke Zoho</td><td>Sales Order</td></tr><tr><td>Stok tersedia</td><td>Zoho ke marketplace</td><td>Stok per gudang</td></tr><tr><td>Pengiriman dan resi</td><td>Dua arah, sesuai layanan kurir</td><td>Package dan Shipment</td></tr><tr><td>Retur</td><td>Marketplace ke Zoho</td><td>Sales Return dan Credit Note</td></tr><tr><td>Dana cair dan potongan</td><td>Marketplace ke Zoho</td><td>Pembayaran dan biaya di Books</td></tr></table></div><h2>Pembukuan dana cair di Zoho Books</h2><p>Catat penjualan sebesar nilai kotor, bukan sebesar uang yang masuk. Potongan dicatat sendiri, dan saldo di marketplace diperlakukan seperti rekening perantara sampai ditarik ke bank.</p><figure class="info" style="margin:24px 0;background:transparent;border:0;padding:0"><svg viewBox="0 0 360 322" role="img" aria-label="Contoh ilustrasi satu pesanan tanpa PPN. Cek perlakuan akhirnya dengan konsultan pajak."><rect x="4" y="4" width="352" height="70" rx="12" fill="#0E1220" stroke="#00C8E0" stroke-width="1.5"/><text x="18" y="34" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Penjualan kotor</text><text x="342" y="34" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#00C8E0" text-anchor="end">Rp1.000.000</text><text x="18" y="58" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Akun pendapatan penjualan</text><rect x="4" y="84" width="352" height="70" rx="12" fill="#0E1220" stroke="#C020B0" stroke-width="1.5"/><text x="18" y="114" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Biaya marketplace</text><text x="342" y="114" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#C020B0" text-anchor="end">− Rp80.000</text><text x="18" y="138" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Akun beban (angka contoh, bukan tarif resmi)</text><rect x="4" y="164" width="352" height="70" rx="12" fill="#0E1220" stroke="#F59E0B" stroke-width="1.5"/><text x="18" y="194" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">PPh Pasal 22 (0,5%)</text><text x="342" y="194" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F59E0B" text-anchor="end">− Rp5.000</text><text x="18" y="218" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Akun pajak dibayar di muka</text><rect x="4" y="244" width="352" height="70" rx="12" fill="#0E1220" stroke="#22C55E" stroke-width="1.5"/><text x="18" y="274" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Masuk saldo toko</text><text x="342" y="274" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#22C55E" text-anchor="end">Rp915.000</text><text x="18" y="298" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Akun perantara, lalu transfer ke bank</text></svg><figcaption style="text-align:center;font-size:13px;color:#94A3B8;margin-top:8px">Contoh ilustrasi satu pesanan tanpa PPN. Cek perlakuan akhirnya dengan konsultan pajak.</figcaption></figure><p><strong>Soal PPh 22.</strong> Menurut <a href="https://www.pajak.go.id/id/siaran-pers/pemungutan-pph-pasal-22-melalui-marketplace-mulai-dilaksanakan-1-oktober-2026" target="_blank" rel="noopener">siaran pers DJP</a>, sejak 1 Oktober 2026 marketplace yang ditunjuk, termasuk Shopee dan Tokopedia, memungut 0,5% dari omzet bruto (tidak termasuk PPN dan PPnBM). Pungutan itu bisa menjadi kredit pajak tahun berjalan atau bagian pelunasan PPh Final. Wajib Pajak orang pribadi beromzet sampai Rp500 juta setahun dikecualikan bila sudah menyampaikan surat pernyataan. Jadwal ini sempat berubah, lihat juga <a href="https://news.ddtc.co.id/berita/nasional/1824132/djp-segera-ungkap-realisasi-pph-22-marketplace-akhir-november" target="_blank" rel="noopener">keterangan Dirjen Pajak di DDTCNews</a>.</p><h2>Hitung kapasitas API sebelum membangun</h2><p><a href="https://www.zoho.com/inventory/api/v1/introduction/" target="_blank" rel="noopener">API Zoho Inventory</a> membatasi 100 permintaan per menit per organisasi. Batas hariannya mengikuti paket:</p><div class="tw"><table><tr><th>Paket</th><th>Permintaan per hari</th></tr><tr><td>Free</td><td>1.000</td></tr><tr><td>Standard</td><td>2.000</td></tr><tr><td>Professional</td><td>5.000</td></tr><tr><td>Premium / Enterprise</td><td>10.000</td></tr></table></div><p>Sebagai ilustrasi: jika satu pesanan memerlukan 4 panggilan API, paket Professional menampung sekitar 1.250 pesanan per hari, sebelum panggilan untuk sinkron stok. Periksa puncak hari kampanye, pakai antrean, dan kirim perubahan stok saja.</p><h2>Keamanan data</h2><ul><li>Minta hanya izin API yang dipakai, dan simpan token di tempat terenkripsi, bukan di spreadsheet.</li><li>Simpan data pembeli seperlunya. Ikuti aturan platform dan UU Pelindungan Data Pribadi.</li><li>Catat setiap sinkronisasi agar selisih bisa ditelusuri.</li><li>Batasi siapa yang boleh mengubah pemetaan SKU dan akun.</li></ul><h2>Mulai dalam 4 langkah</h2><ol><li>Rapikan SKU: satu kode per barang di Zoho dan di setiap toko, termasuk aturan bundling.</li><li>Tentukan gudang sumber dan stok pengaman untuk marketplace.</li><li>Uji satu toko dengan sedikit SKU. Cocokkan pesanan, stok, dan dana cair selama satu siklus pencairan.</li><li>Tambah toko kedua, lalu aktifkan pembukuan otomatis setelah selisihnya bisa dijelaskan.</li></ol><h2>Pertanyaan yang sering diajukan</h2><details><summary>Apakah stok bisa sinkron seketika?</summary><p>Tergantung konektor, batas API, dan beban saat kampanye. Sisakan stok pengaman.</p></details><details><summary>Apakah cukup dengan Zoho Books saja?</summary><p>Untuk pembukuan bisa. Untuk stok multi-gudang, pengiriman, dan kanal penjualan, Zoho Inventory lebih sesuai.</p></details><details><summary>Apakah tiap pesanan harus jadi invoice?</summary><p>Tidak selalu. Ringkasan harian per toko bisa dipertimbangkan untuk volume besar, selama kebutuhan faktur pajak dan audit terpenuhi.</p></details><details><summary>Bagaimana dengan TikTok Shop?</summary><p>Tokopedia dan TikTok Shop memakai Partner Center yang sama, jadi sebaiknya dirancang sekaligus.</p></details><div class="article-cta" id="konsultasi"><h2>Ingin stok dan pembukuan marketplace rapi?</h2><p>Konsultasi awal gratis. Kami petakan toko, SKU, volume pesanan, dan akun pembukuan Anda.</p><a class="btn" href="https://solusindotama.com/#contact">Jadwalkan konsultasi gratis</a><p style="margin:16px 0 0">marketing@sttindo.com</p></div></div>
+<div class="lang-en"><h1>Shopee and Tokopedia into Zoho: one stock figure, books that match</h1><p><strong>How to connect marketplace orders, stock and payouts to Zoho Inventory and Zoho Books in Indonesia.</strong></p><h2>The problem is not only stock</h2><p>Admins open two dashboards, copy orders and update stock one item at a time. At month end, finance receives payouts that do not equal sales because marketplace fees and tax have already been deducted.</p><div class="tw"><table><tr><th>Symptom</th><th>Effect</th></tr><tr><td>Stock updated by hand</td><td>The same item can be sold twice</td></tr><tr><td>Orders retyped</td><td>Wrong SKU, quantity or price</td></tr><tr><td>Payouts booked as sales</td><td>Revenue, fees and tax get mixed</td></tr></table></div><h2>What Zoho offers today</h2><p>Zoho Inventory has <a href="https://www.zoho.com/ca/inventory/help/integrations/sales-channel.html" target="_blank" rel="noopener">built-in sales channel integrations</a> for channels such as Amazon, eBay, Etsy and Shopify. In the documentation we checked (25 December 2026), <strong>Shopee and Tokopedia are not listed</strong>. Both are connected through a third-party connector or an API integration.</p><p>For Tokopedia there is an important change: <a href="https://partner.tiktokshop.com/docv2/page/vh1mgiuw" target="_blank" rel="noopener">the Tokopedia Open API has been terminated</a> and integrations moved to TikTok Shop Partner Center, with a migration deadline of 30 September 2025. Check any older integration that still relies on the Tokopedia API. Shopee uses the <a href="https://open.shopee.com" target="_blank" rel="noopener">Shopee Open Platform</a>, which requires app registration and per-shop authorisation.</p><h2 id="solution">The architecture we suggest</h2><p>Zoho Inventory is the only source of the stock figure. Zoho Books receives the financial transactions. A connecting layer in front talks to each marketplace.</p><figure class="info" style="margin:24px 0;background:transparent;border:0;padding:0"><svg viewBox="0 0 360 466" role="img" aria-label="Marketplace to Zoho integration flow"><rect x="4" y="4" width="170" height="70" rx="12" fill="#0E1220" stroke="#F59E0B" stroke-width="1.5"/><text x="89" y="34" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Shopee</text><text x="89" y="56" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">Open Platform API</text><rect x="186" y="4" width="170" height="70" rx="12" fill="#0E1220" stroke="#22C55E" stroke-width="1.5"/><text x="271" y="34" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Tokopedia</text><text x="271" y="56" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">TikTok Shop API</text><path d="M89 76V105" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M83 104L89 112L95 104z" fill="#818CF8"/><path d="M271 76V105" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M265 104L271 112L277 104z" fill="#818CF8"/><rect x="4" y="112" width="352" height="92" rx="12" fill="#0E1220" stroke="#C020B0" stroke-width="1.5"/><text x="180" y="142" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Connector / middleware</text><text x="180" y="166" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">SKU mapping, queue, retries</text><text x="180" y="186" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">A log for every order</text><path d="M180 206V235" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M174 234L180 242L186 234z" fill="#818CF8"/><rect x="4" y="242" width="352" height="92" rx="12" fill="#0E1220" stroke="#00C8E0" stroke-width="1.5"/><text x="180" y="272" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Zoho Inventory</text><text x="180" y="296" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">Orders, stock, warehouses</text><text x="180" y="316" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">Stock pushed back to each shop</text><path d="M180 336V365" stroke="#818CF8" stroke-width="2" fill="none"/><path d="M174 364L180 372L186 364z" fill="#818CF8"/><rect x="4" y="372" width="352" height="92" rx="12" fill="#0E1220" stroke="#8040C8" stroke-width="1.5"/><text x="180" y="402" font-family="Inter,sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" text-anchor="middle">Zoho Books</text><text x="180" y="426" font-family="Inter,sans-serif" font-size="13" font-weight="500" fill="#F1F5F9" text-anchor="middle">Invoices, payments, fees</text><text x="180" y="446" font-family="Inter,sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle">PPh 22, bank reconciliation</text></svg><figcaption style="text-align:center;font-size:13px;color:#94A3B8;margin-top:8px">Marketplace to Zoho integration flow</figcaption></figure><h3>Three routes</h3><div class="tw"><table><tr><th>Route</th><th>Fits when</th><th>Watch out for</th></tr><tr><td>File import from Seller Center</td><td>Volume is small and you want a quick start</td><td>Stock does not sync automatically</td></tr><tr><td>Connector or omnichannel app</td><td>Standard process, fast go-live</td><td>Confirm support for Shopee and Tokopedia Indonesia, including payout data</td></tr><tr><td>Custom API integration</td><td>Many SKUs, bundles, several warehouses, own rules</td><td>Needs maintenance when APIs change</td></tr></table></div><h3>Which data moves where</h3><div class="tw"><table><tr><th>Data</th><th>Direction</th><th>In Zoho</th></tr><tr><td>Products and SKUs</td><td>Mapped once, then maintained</td><td>Items in Inventory</td></tr><tr><td>New and cancelled orders</td><td>Marketplace to Zoho</td><td>Sales Order</td></tr><tr><td>Available stock</td><td>Zoho to marketplace</td><td>Stock per warehouse</td></tr><tr><td>Shipment and tracking</td><td>Both ways, depending on courier service</td><td>Package and Shipment</td></tr><tr><td>Returns</td><td>Marketplace to Zoho</td><td>Sales Return and Credit Note</td></tr><tr><td>Payouts and deductions</td><td>Marketplace to Zoho</td><td>Payments and expenses in Books</td></tr></table></div><h2>Booking payouts in Zoho Books</h2><p>Record the sale at its gross value, not at the cash received. Book each deduction on its own, and treat the marketplace balance as a clearing account until you withdraw it to the bank.</p><figure class="info" style="margin:24px 0;background:transparent;border:0;padding:0"><svg viewBox="0 0 360 322" role="img" aria-label="Illustration for one order without VAT. Confirm the treatment with your tax adviser."><rect x="4" y="4" width="352" height="70" rx="12" fill="#0E1220" stroke="#00C8E0" stroke-width="1.5"/><text x="18" y="34" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Gross sale</text><text x="342" y="34" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#00C8E0" text-anchor="end">IDR 1,000,000</text><text x="18" y="58" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Sales revenue account</text><rect x="4" y="84" width="352" height="70" rx="12" fill="#0E1220" stroke="#C020B0" stroke-width="1.5"/><text x="18" y="114" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Marketplace fees</text><text x="342" y="114" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#C020B0" text-anchor="end">− IDR 80,000</text><text x="18" y="138" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Expense account (sample figure, not a real rate)</text><rect x="4" y="164" width="352" height="70" rx="12" fill="#0E1220" stroke="#F59E0B" stroke-width="1.5"/><text x="18" y="194" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">PPh Article 22 (0.5%)</text><text x="342" y="194" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F59E0B" text-anchor="end">− IDR 5,000</text><text x="18" y="218" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Prepaid tax account</text><rect x="4" y="244" width="352" height="70" rx="12" fill="#0E1220" stroke="#22C55E" stroke-width="1.5"/><text x="18" y="274" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#F1F5F9" text-anchor="start">Into shop balance</text><text x="342" y="274" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#22C55E" text-anchor="end">IDR 915,000</text><text x="18" y="298" font-family="Inter,sans-serif" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="start">Clearing account, then bank transfer</text></svg><figcaption style="text-align:center;font-size:13px;color:#94A3B8;margin-top:8px">Illustration for one order without VAT. Confirm the treatment with your tax adviser.</figcaption></figure><p><strong>On PPh 22.</strong> According to the <a href="https://www.pajak.go.id/en/press-releases/pemungutan-pph-pasal-22-melalui-marketplace-mulai-dilaksanakan-1-oktober-2026" target="_blank" rel="noopener">Directorate General of Taxes</a>, since 1 October 2026 appointed marketplaces, including Shopee and Tokopedia, collect 0.5% of gross turnover (excluding VAT and luxury goods sales tax). The amount can be credited against the current year or count towards final income tax. Individual taxpayers with annual turnover up to IDR 500 million are exempt once they file the required statement. The start date moved more than once; see also <a href="https://news.ddtc.co.id/berita/nasional/1824132/djp-segera-ungkap-realisasi-pph-22-marketplace-akhir-november" target="_blank" rel="noopener">the Director General’s remarks on DDTCNews</a> (Indonesian).</p><h2>Size the API capacity before you build</h2><p>The <a href="https://www.zoho.com/inventory/api/v1/introduction/" target="_blank" rel="noopener">Zoho Inventory API</a> allows 100 requests per minute per organisation. The daily limit depends on the plan:</p><div class="tw"><table><tr><th>Plan</th><th>Requests per day</th></tr><tr><td>Free</td><td>1,000</td></tr><tr><td>Standard</td><td>2,000</td></tr><tr><td>Professional</td><td>5,000</td></tr><tr><td>Premium / Enterprise</td><td>10,000</td></tr></table></div><p>As an illustration: if one order takes 4 API calls, the Professional plan handles about 1,250 orders a day, before any stock sync calls. Check campaign-day peaks, queue requests and send only stock changes.</p><h2>Data security</h2><ul><li>Request only the API permissions you use, and store tokens encrypted, never in a spreadsheet.</li><li>Keep only the buyer data you need. Follow platform rules and Indonesia’s Personal Data Protection Law.</li><li>Log every sync so differences can be traced.</li><li>Limit who can change SKU and account mappings.</li></ul><h2>Start in 4 steps</h2><ol><li>Clean up SKUs: one code per product in Zoho and in every shop, including bundle rules.</li><li>Choose the source warehouse and a safety stock for marketplaces.</li><li>Pilot one shop with a few SKUs. Reconcile orders, stock and payouts over one payout cycle.</li><li>Add the second shop, then switch on automated bookkeeping once differences can be explained.</li></ol><h2>Frequently asked questions</h2><details><summary>Will stock sync instantly?</summary><p>It depends on the connector, API limits and campaign load. Keep a safety stock.</p></details><details><summary>Is Zoho Books alone enough?</summary><p>For bookkeeping, yes. For multi-warehouse stock, shipments and sales channels, Zoho Inventory fits better.</p></details><details><summary>Must every order become an invoice?</summary><p>Not always. A daily summary per shop is an option at high volume, as long as tax invoice and audit needs are met.</p></details><details><summary>What about TikTok Shop?</summary><p>Tokopedia and TikTok Shop share the same Partner Center, so design for both at once.</p></details><div class="article-cta" id="consultation"><h2>Want marketplace stock and books in order?</h2><p>The first consultation is free. We map your shops, SKUs, order volume and accounts.</p><a class="btn" href="https://solusindotama.com/#contact">Book a free consultation</a><p style="margin:16px 0 0">marketing@sttindo.com</p></div></div>
+<div class="author-box">
+  <a href="https://solusindotama.com/about/muljo-witono/" style="flex-shrink:0;text-decoration:none;"><div class="author-avatar">M</div></a>
+  <div>
+    <p class="author-name"><a href="https://solusindotama.com/about/muljo-witono/" style="color:var(--accent-lt);text-decoration:none;">Muljo Witono</a></p>
+    <p class="author-role lang-en">CEO, PT Solusindo Total Teknikatama · 9 Years Zoho Implementation · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-role lang-id">CEO, PT Solusindo Total Teknikatama · 9 Tahun Implementasi Zoho · ZOHO Authorized Partner Indonesia</p>
+    <p class="author-bio lang-en">Muljo leads PT Solusindo Total Teknikatama, a Zoho Authorized Partner based in Jakarta. With 9 years implementing Zoho CRM, Books, Analytics, Desk, and One for Indonesian enterprises, he specialises in end-to-end digital transformation for mid-market companies.</p>
+    <p class="author-bio lang-id">Muljo memimpin PT Solusindo Total Teknikatama, Zoho Authorized Partner yang berbasis di Jakarta. Dengan 9 tahun implementasi Zoho CRM, Books, Analytics, Desk, dan One untuk perusahaan Indonesia, ia mengkhususkan diri dalam transformasi digital end-to-end untuk perusahaan menengah.</p>
+  </div>
+</div>
+
+  <div class="article-nav">
+    <a href="/blog/">← Kembali ke Blog</a>
+    <a href="https://solusindotama.com">Beranda Solusindo →</a>
+  </div>
+</article>
+</div>
+
+<footer>
+  <p>&copy; 2026 PT Solusindo Total Teknikatama</p>
+  <a href="/blog/">← Semua Artikel</a>
+</footer>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.lang-btn[onclick="setLang(\'' + lang + '\')"]').forEach(b => b.classList.add('active'));
+    document.querySelectorAll('.lang-en').forEach(el => { el.style.display = (lang === 'en') ? '' : 'none'; });
+    document.querySelectorAll('.lang-id').forEach(el => { el.style.display = (lang === 'id') ? '' : 'none'; });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('stt-lang', lang); } catch(e) {}
+  }
+  (function() {
+    let pref;
+    try { pref = localStorage.getItem('stt-lang'); } catch(e) {}
+    if (!pref) pref = (navigator.language || '').startsWith('id') ? 'id' : 'en';
+    setLang(pref || 'id');
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (hamburger) hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  })();
+</script>
+</body>
+</html>
