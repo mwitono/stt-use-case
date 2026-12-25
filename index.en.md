@@ -14,6 +14,10 @@ Use case
 
 ## Problems we can help solve
 
+### Zoho CRM + FSM for field sales
+
+From the sales visit to the technician's schedule and regular maintenance, on the same customer data. [Read more →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/en.html)
+
 ### Rasaconnect: from HORECA orders to distributor restocking
 
 Hotels, restaurants and cafes order online; distributors process and restock on the same platform. [Read more →](posts/2026-12-23-rasaconnect-order-horeca-distributor/en.html)
