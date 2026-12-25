@@ -16,7 +16,7 @@ Use case
 
 ### Zoho CRM + FSM for field sales
 
-From the sales visit to the technician's schedule and regular maintenance, on the same customer data. [Read more →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/en.html)
+Visit routes with RouteIQ, then technician schedules and regular maintenance, on the same customer data. [Read more →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/en.html)
 
 ### Rasaconnect: from HORECA orders to distributor restocking
 

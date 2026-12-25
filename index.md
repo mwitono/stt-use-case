@@ -16,7 +16,7 @@ Use case
 
 ### Zoho CRM + FSM untuk sales lapangan
 
-Dari kunjungan sales ke jadwal teknisi dan servis berkala, dengan data pelanggan yang sama. [Selengkapnya →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/index.html)
+Rute kunjungan dengan RouteIQ, lalu jadwal teknisi dan servis berkala, dengan data pelanggan yang sama. [Selengkapnya →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/index.html)
 
 ### Rasaconnect: order HORECA sampai restock distributor
 
