@@ -2,7 +2,7 @@ Skenario solusi · Sales lapangan & layanan
 
 # Zoho CRM + Zoho FSM: dari kunjungan sales sampai teknisi datang
 
-Sales mencatat kunjungan dan deal di Zoho CRM. Teknisi menerima pekerjaannya di Zoho FSM. Data pelanggannya sama, jadi tidak ada yang mengetik ulang. RouteIQ menyusun rute kunjungannya. [Lihat alurnya](#solusi)  [](../../img/zoho-crm-fsm-field-sales.jpg)
+Sales mencatat kunjungan dan deal di Zoho CRM. Teknisi menerima pekerjaannya di Zoho FSM. Data pelanggannya sama, jadi tidak ada yang mengetik ulang. RouteIQ menyusun rute kunjungannya. [Lihat alurnya](#solusi)  [](../../img/zoho-crm-fsm-field-sales-photo.jpg)
 
 ## Apakah ini terjadi di tim lapangan Anda?
 

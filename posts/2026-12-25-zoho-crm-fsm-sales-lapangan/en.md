@@ -2,7 +2,7 @@ Solution scenario · Field sales & service
 
 # Zoho CRM + Zoho FSM: from the sales visit to the technician's arrival
 
-Sales reps record visits and deals in Zoho CRM. Technicians get their jobs in Zoho FSM. Both use the same customer data, so nobody retypes it. RouteIQ plans the visit route. [See how it works](#solusi)  [](../../img/zoho-crm-fsm-field-sales.jpg)
+Sales reps record visits and deals in Zoho CRM. Technicians get their jobs in Zoho FSM. Both use the same customer data, so nobody retypes it. RouteIQ plans the visit route. [See how it works](#solusi)  [](../../img/zoho-crm-fsm-field-sales-photo.jpg)
 
 ## Does this happen in your field team?
 
