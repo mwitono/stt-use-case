@@ -26,10 +26,7 @@
       --gradient-hero: linear-gradient(135deg, #080B14 0%, #0E1220 50%, #1E1B4B 100%);
     }
     html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt);
-      line-height: 1.75; overflow-x: hidden;
-    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--txt); line-height: 1.8; overflow-x: hidden; }
     img { max-width: 100%; height: auto; }
 
     /* ── LANG TOGGLE ── */
@@ -89,16 +86,12 @@
       padding: 6px 16px; border-radius: 30px;
       font-size: 13px; margin-bottom: 24px;
     }
-    .hero-badge span { background: var(--accent); color: white; padding: 2px 8px; border-radius: 12px; font-weight: 700; font-size: 11px; }
-    .hero h1 {
-      font-size: clamp(28px, 4vw, 52px);
-      font-weight: 900; letter-spacing: -1px;
-      line-height: 1.15; max-width: 780px; margin-bottom: 12px;
-    }
+    .hero-badge span { background: var(--accent); color: white; padding: 2px 8px; border-radius: 12px; font-weight: 600; font-size: .68rem; font-family: var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; max-width: 780px; margin-bottom: 12px; font-family: var(--font-serif); }
     .hero h1 .highlight { color: var(--accent-lt); }
-    .hero-sub { font-size: 16px; color: var(--txt-muted); max-width: 620px; margin-bottom: 8px; }
-    .hero-sub-id { font-size: 14px; color: rgba(255,255,255,0.4); font-style: italic; max-width: 620px; margin-bottom: 32px; }
-    .hero-meta { display: flex; align-items: center; gap: 20px; font-size: 13px; color: var(--txt-muted); }
+    .hero-sub { font-size: 1.05rem; color: var(--txt-muted); max-width: 620px; margin-bottom: 8px; line-height: 1.85; }
+    .hero-sub-id { font-size: .925rem; color: rgba(255,255,255,0.4); font-style: italic; max-width: 620px; margin-bottom: 32px; }
+    .hero-meta { display: flex; align-items: center; gap: 20px; font-size: .8rem; color: var(--txt-muted); }
     .hero-meta span { display: flex; align-items: center; gap: 6px; }
     .hero-stats {
       display: grid;
@@ -109,21 +102,17 @@
       background: var(--bg-card); border: 1px solid var(--border);
       border-radius: 12px; padding: 20px; text-align: center;
     }
-    .hero-stat .num { font-size: 32px; font-weight: 800; color: var(--accent-lt); }
-    .hero-stat .label { font-size: 12px; color: var(--txt-muted); margin-top: 4px; }
+    .hero-stat .num { font-size: 2.25rem; font-weight: 900; color: var(--accent-lt); letter-spacing: -1.5px; line-height: 1; }
+    .hero-stat .label { font-size: .78rem; color: var(--txt-muted); margin-top: 4px; line-height: 1.4; }
 
     /* ── SECTIONS ── */
     .container { max-width: 1100px; margin: 0 auto; padding: 0 5%; }
     section { padding: 64px 5%; }
-    .section-label {
-      display: inline-flex; align-items: center; gap: 8px;
-      color: var(--accent-lt); font-size: 13px; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px;
-    }
+    .section-label { display: inline-flex; align-items: center; gap: 8px; color: var(--accent-lt); font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; font-family: var(--font-mono); }
     .section-label::before { content: ''; display: inline-block; width: 20px; height: 2px; background: var(--accent); }
-    h2 { font-size: clamp(24px, 3vw, 36px); font-weight: 800; letter-spacing: -.5px; color: var(--txt); line-height: 1.2; margin-bottom: 8px; }
-    .section-desc { font-size: 15px; color: var(--txt-muted); max-width: 700px; margin-bottom: 40px; }
-    .section-desc-id { font-size: 13px; color: rgba(255,255,255,0.3); font-style: italic; max-width: 700px; margin-top: 4px; margin-bottom: 40px; }
+    h2 { font-size: 1.55rem; font-weight: 600; letter-spacing: -.005em; color: var(--txt); line-height: 1.2; margin-bottom: 8px; font-family: var(--font-serif); }
+    .section-desc { font-size: 1.05rem; color: var(--txt-muted); max-width: 700px; margin-bottom: 40px; line-height: 1.85; }
+    .section-desc-id { font-size: .925rem; color: rgba(255,255,255,0.3); font-style: italic; max-width: 700px; margin-top: 4px; margin-bottom: 40px; }
 
     /* ── CHALLENGE CARDS ── */
     .challenge-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 32px; }
@@ -134,8 +123,8 @@
     }
     .challenge-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.3); transform: translateY(-2px); }
     .challenge-icon { font-size: 28px; margin-bottom: 12px; }
-    .challenge-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--txt); }
-    .challenge-card p { font-size: 13px; color: var(--txt-muted); }
+    .challenge-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: var(--txt); }
+    .challenge-card p { font-size: .925rem; color: var(--txt-muted); line-height: 1.7; }
     .challenge-stat { font-size: 22px; font-weight: 800; color: var(--accent-lt); margin-top: 8px; }
 
     /* ── DIAGRAM ── */
@@ -143,8 +132,8 @@
       background: var(--bg-card2); border-radius: 20px; padding: 40px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.2); margin: 40px 0; overflow-x: auto;
     }
-    .diagram-section h3 { font-size: 20px; font-weight: 700; color: var(--txt); margin-bottom: 6px; }
-    .diagram-section p { font-size: 13px; color: var(--txt-muted); margin-bottom: 24px; }
+    .diagram-section h3 { font-size: .78rem; font-weight: 600; color: var(--txt); margin-bottom: 6px; font-family: var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+    .diagram-section p { font-size: .925rem; color: var(--txt-muted); margin-bottom: 24px; line-height: 1.7; }
 
     /* ── ZOHO GRID ── */
     .zoho-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; }
@@ -159,24 +148,24 @@
     .zoho-card.analytics::after { background: linear-gradient(90deg, #60A5FA, #3b82f6); }
     .zoho-card.people::after { background: linear-gradient(90deg, #F59E0B, #fbbf24); }
     .zoho-card:hover { box-shadow: 0 12px 40px rgba(0,0,0,0.3); transform: translateY(-3px); }
-    .zoho-tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
+    .zoho-tag { display: inline-block; font-size: .68rem; font-weight: 600; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; font-family: var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
     .crm .zoho-tag { background: rgba(99,102,241,.15); color: var(--accent-lt); }
     .finance .zoho-tag { background: rgba(16,185,129,.15); color: #34d399; }
     .analytics .zoho-tag { background: rgba(96,165,250,.15); color: #93c5fd; }
     .people .zoho-tag { background: rgba(245,158,11,.15); color: #fbbf24; }
-    .zoho-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; color: var(--txt); }
+    .zoho-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 10px; color: var(--txt); }
     .zoho-card .product-list { list-style: none; margin-bottom: 16px; }
-    .zoho-card .product-list li { font-size: 13px; color: var(--txt-muted); padding: 5px 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+    .zoho-card .product-list li { font-size: .875rem; color: var(--txt-muted); padding: 5px 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; line-height: 1.5; }
     .zoho-card .product-list li::before { content: '▸'; color: var(--accent-lt); font-size: 11px; flex-shrink: 0; }
-    .zoho-card .roi-badge { background: var(--bg-card2); border-radius: 8px; padding: 10px 14px; font-size: 12px; color: var(--txt-muted); }
+    .zoho-card .roi-badge { background: var(--bg-card2); border-radius: 8px; padding: 10px 14px; font-size: .875rem; color: var(--txt-muted); }
     .zoho-card .roi-badge strong { color: var(--txt); }
 
     /* ── ROI ── */
     .roi-section { background: var(--gradient-hero); color: var(--txt); border-radius: 20px; padding: 48px 40px; margin: 40px 0; }
     .roi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; margin-top: 32px; }
     .roi-item { text-align: center; }
-    .roi-item .roi-num { font-size: 42px; font-weight: 800; color: var(--accent-lt); line-height: 1; }
-    .roi-item .roi-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 6px; }
+    .roi-item .roi-num { font-size: 2.25rem; font-weight: 900; color: var(--accent-lt); line-height: 1; letter-spacing: -1.5px; }
+    .roi-item .roi-label { font-size: .78rem; color: rgba(255,255,255,0.6); margin-top: 6px; line-height: 1.4; }
 
     /* ── JOURNEY ── */
     .journey-wrap { display: flex; flex-direction: column; gap: 0; position: relative; margin: 32px 0; }
@@ -189,16 +178,16 @@
     .journey-step:nth-child(4) .step-dot { border-color: var(--success); }
     .journey-step:nth-child(5) .step-dot { border-color: var(--cta); }
     .step-content { flex: 1; }
-    .step-content h4 { font-size: 16px; font-weight: 700; color: var(--txt); margin-bottom: 4px; }
-    .step-content p { font-size: 13px; color: var(--txt-muted); margin-bottom: 6px; }
-    .step-zoho { font-size: 12px; background: rgba(99,102,241,.12); color: var(--accent-lt); padding: 4px 12px; border-radius: 20px; font-weight: 600; display: inline-block; }
+    .step-content h4 { font-size: 1rem; font-weight: 700; color: var(--txt); margin-bottom: 4px; }
+    .step-content p { font-size: .925rem; color: var(--txt-muted); margin-bottom: 6px; line-height: 1.7; }
+    .step-zoho { font-size: .68rem; background: rgba(99,102,241,.12); color: var(--accent-lt); padding: 4px 12px; border-radius: 20px; font-weight: 600; display: inline-block; font-family: var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
 
     /* ── QUOTE ── */
-    blockquote { border-left: 4px solid var(--accent); background: var(--bg-card); padding: 20px 24px; border-radius: 0 12px 12px 0; margin: 32px 0; font-size: 16px; font-style: italic; }
+    blockquote { border-left: 4px solid var(--accent); background: var(--bg-card); padding: 20px 24px; border-radius: 0 12px 12px 0; margin: 32px 0; font-size: clamp(1.15rem, 2.2vw, 1.5rem); font-style: italic; font-family: var(--font-serif); font-weight: 500; line-height: 1.5; }
     blockquote cite { font-size: 13px; color: var(--txt-muted); font-style: normal; display: block; margin-top: 8px; }
 
     /* ── COMPARISON TABLE ── */
-    .compare-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 24px; }
+    .compare-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-top: 24px; }
     .compare-table th { background: var(--bg-card2); color: var(--txt); padding: 12px 16px; text-align: left; font-weight: 700; }
     .compare-table td { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: top; transition: background 0.15s; }
     .compare-table tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
@@ -213,20 +202,20 @@
 
     /* ── CTA ── */
     .cta-section { background: linear-gradient(135deg, #1a1a2e, #2d1b69); padding: 64px 5%; text-align: center; }
-    .cta-section h2 { color: var(--txt); margin-bottom: 12px; }
-    .cta-section p { color: var(--txt-muted); font-size: 16px; max-width: 500px; margin: 0 auto 32px; }
+    .cta-section h2 { color: var(--txt); font-family: inherit; font-size: 1.2rem; font-weight: 800; letter-spacing: normal; margin-bottom: 12px; }
+    .cta-section p { color: var(--txt-muted); font-size: .95rem; max-width: 500px; margin: 0 auto 32px; }
     .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .cta-btn-primary { background: var(--cta); color: #000; padding: 14px 32px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: transform 0.2s; }
+    .cta-btn-primary { background: var(--cta); color: #000; padding: 14px 32px; border-radius: 10px; font-weight: 800; text-decoration: none; font-size: .9rem; transition: transform 0.2s; }
     .cta-btn-primary:hover { transform: scale(1.03); }
-    .cta-btn-secondary { border: 2px solid var(--accent); color: var(--accent-lt); padding: 14px 32px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: background 0.2s; }
+    .cta-btn-secondary { border: 2px solid var(--accent); color: var(--accent-lt); padding: 14px 32px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: .9rem; transition: background 0.2s; }
     .cta-btn-secondary:hover { background: rgba(99,102,241,.1); }
 
     /* ── AUTHOR ── */
     .author-box { background: var(--bg-card); border-radius: 16px; padding: 24px; display: flex; gap: 20px; align-items: flex-start; border: 1px solid var(--border); margin: 40px 0; }
     .author-avatar { width: 64px; height: 64px; min-width: 64px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
-    .author-box h4 { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
-    .author-box .role { font-size: 12px; color: var(--txt-muted); margin-bottom: 8px; }
-    .author-box p { font-size: 13px; color: var(--txt-muted); }
+    .author-box h4 { font-size: 1rem; font-weight: 700; margin-bottom: 2px; }
+    .author-box .role { font-size: .78rem; color: var(--txt-muted); margin-bottom: 8px; }
+    .author-box p { font-size: .875rem; color: var(--txt-muted); line-height: 1.7; }
 
     /* ── SHARE ── */
     .share-row { display: flex; align-items: center; gap: 12px; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin: 32px 0; }
@@ -634,8 +623,8 @@
         <span class="zoho-tag">🎯 Sales & Customer</span>
         <h3 class="lang-en">ZOHO CRM & Sales Intelligence</h3>
         <h3 class="lang-id" style="display:none">ZOHO CRM & Kecerdasan Penjualan</h3>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">The #1 DX challenge for enterprise sales teams is fragmented customer data. ZOHO CRM's Zia AI forecasts deal outcomes, prioritizes leads, and surfaces churn risks before they become losses.</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Tantangan DX nomor 1 tim penjualan perusahaan adalah data pelanggan yang terfragmentasi. Zia AI ZOHO CRM meramalkan hasil deal, memprioritaskan prospek, dan mendeteksi risiko churn sebelum menjadi kerugian.</p>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">The #1 DX challenge for enterprise sales teams is fragmented customer data. ZOHO CRM's Zia AI forecasts deal outcomes, prioritizes leads, and surfaces churn risks before they become losses.</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">Tantangan DX nomor 1 tim penjualan perusahaan adalah data pelanggan yang terfragmentasi. Zia AI ZOHO CRM meramalkan hasil deal, memprioritaskan prospek, dan mendeteksi risiko churn sebelum menjadi kerugian.</p>
         <ul class="product-list">
           <li>ZOHO CRM — AI-powered pipeline management</li>
           <li>ZOHO SalesIQ — Visitor tracking & live chat</li>
@@ -656,8 +645,8 @@
         <span class="zoho-tag">💰 Finance & Operations</span>
         <h3 class="lang-en">ZOHO Finance Suite</h3>
         <h3 class="lang-id" style="display:none">Suite Keuangan ZOHO</h3>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">Manual invoicing, disconnected expense tracking, and delayed reconciliation cost enterprises weeks of finance-team productivity per quarter. ZOHO's finance stack closes this gap end-to-end.</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Invoicing manual, pelacakan pengeluaran yang tidak terhubung, dan rekonsiliasi yang tertunda menghabiskan berminggu-minggu produktivitas tim keuangan per kuartal. Stack keuangan ZOHO menutup kesenjangan ini dari ujung ke ujung.</p>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">Manual invoicing, disconnected expense tracking, and delayed reconciliation cost enterprises weeks of finance-team productivity per quarter. ZOHO's finance stack closes this gap end-to-end.</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">Invoicing manual, pelacakan pengeluaran yang tidak terhubung, dan rekonsiliasi yang tertunda menghabiskan berminggu-minggu produktivitas tim keuangan per kuartal. Stack keuangan ZOHO menutup kesenjangan ini dari ujung ke ujung.</p>
         <ul class="product-list">
           <li>ZOHO Books — Cloud accounting & invoicing</li>
           <li>ZOHO Expense — Automated expense reports</li>
@@ -678,8 +667,8 @@
         <span class="zoho-tag">📊 Analytics & AI</span>
         <h3 class="lang-en">ZOHO Analytics & Business Intelligence</h3>
         <h3 class="lang-id" style="display:none">ZOHO Analytics & Kecerdasan Bisnis</h3>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">In 2026, data-driven enterprises outperform peers by 3× in profitability. ZOHO Analytics with 250+ native connectors and Zia AI gives every decision-maker a real-time dashboard — no data team required.</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Di 2026, perusahaan berbasis data mengungguli pesaing 3× dalam profitabilitas. ZOHO Analytics dengan 250+ konektor native dan Zia AI memberikan dashboard real-time kepada setiap pengambil keputusan — tanpa perlu tim data khusus.</p>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">In 2026, data-driven enterprises outperform peers by 3× in profitability. ZOHO Analytics with 250+ native connectors and Zia AI gives every decision-maker a real-time dashboard — no data team required.</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">Di 2026, perusahaan berbasis data mengungguli pesaing 3× dalam profitabilitas. ZOHO Analytics dengan 250+ konektor native dan Zia AI memberikan dashboard real-time kepada setiap pengambil keputusan — tanpa perlu tim data khusus.</p>
         <ul class="product-list">
           <li>ZOHO Analytics — BI dashboards & reports</li>
           <li>ZOHO DataPrep — AI-powered data preparation</li>
@@ -700,8 +689,8 @@
         <span class="zoho-tag">👥 People & HR</span>
         <h3 class="lang-en">ZOHO People & HR Management</h3>
         <h3 class="lang-id" style="display:none">ZOHO People & Manajemen SDM</h3>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">With 55% of companies facing talent gaps, HR digitization is no longer back-office — it's a front-line competitive advantage. ZOHO People manages the full employee lifecycle in one platform.</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);margin-bottom:14px;">Dengan 55% perusahaan menghadapi kesenjangan talenta, digitalisasi SDM bukan lagi fungsi back-office — ini keunggulan kompetitif garis depan. ZOHO People mengelola siklus hidup karyawan penuh dalam satu platform.</p>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">With 55% of companies facing talent gaps, HR digitization is no longer back-office — it's a front-line competitive advantage. ZOHO People manages the full employee lifecycle in one platform.</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);margin-bottom:14px;">Dengan 55% perusahaan menghadapi kesenjangan talenta, digitalisasi SDM bukan lagi fungsi back-office — ini keunggulan kompetitif garis depan. ZOHO People mengelola siklus hidup karyawan penuh dalam satu platform.</p>
         <ul class="product-list">
           <li>ZOHO People — Attendance, leave, performance</li>
           <li>ZOHO Recruit — AI-powered talent acquisition</li>
@@ -1140,27 +1129,27 @@
     <div style="display:grid;gap:20px;margin-top:32px;" class="three-col">
       <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
         <div style="font-size:36px;margin-bottom:12px;">📋</div>
-        <div style="font-size:12px;font-weight:700;color:var(--primary);margin-bottom:6px;">BULAN 1 / MONTH 1</div>
-        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Discovery & Design</h4>
-        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Penemuan & Desain</h4>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">Process audit, requirement mapping, ZOHO module selection, data migration planning</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Audit proses, pemetaan kebutuhan, pemilihan modul ZOHO, perencanaan migrasi data</p>
+        <div style="font-family:var(--font-mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--primary);margin-bottom:6px;">BULAN 1 / MONTH 1</div>
+        <h4 class="lang-en" style="font-size:1rem;margin-bottom:8px;">Discovery & Design</h4>
+        <h4 class="lang-id" style="display:none;font-size:1rem;margin-bottom:8px;">Penemuan & Desain</h4>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);">Process audit, requirement mapping, ZOHO module selection, data migration planning</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);">Audit proses, pemetaan kebutuhan, pemilihan modul ZOHO, perencanaan migrasi data</p>
       </div>
       <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
         <div style="font-size:36px;margin-bottom:12px;">⚙️</div>
-        <div style="font-size:12px;font-weight:700;color:var(--zoho-blue);margin-bottom:6px;">BULAN 2 / MONTH 2</div>
-        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Configure & Integrate</h4>
-        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Konfigurasi & Integrasi</h4>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">ZOHO setup, custom workflows, data migration, user training, parallel run testing</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Setup ZOHO, alur kerja kustom, migrasi data, pelatihan pengguna, pengujian paralel</p>
+        <div style="font-family:var(--font-mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--zoho-blue);margin-bottom:6px;">BULAN 2 / MONTH 2</div>
+        <h4 class="lang-en" style="font-size:1rem;margin-bottom:8px;">Configure & Integrate</h4>
+        <h4 class="lang-id" style="display:none;font-size:1rem;margin-bottom:8px;">Konfigurasi & Integrasi</h4>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);">ZOHO setup, custom workflows, data migration, user training, parallel run testing</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);">Setup ZOHO, alur kerja kustom, migrasi data, pelatihan pengguna, pengujian paralel</p>
       </div>
       <div style="background:var(--bg);border-radius:14px;padding:24px;text-align:center;">
         <div style="font-size:36px;margin-bottom:12px;">🚀</div>
-        <div style="font-size:12px;font-weight:700;color:var(--success);margin-bottom:6px;">BULAN 3 / MONTH 3</div>
-        <h4 class="lang-en" style="font-size:15px;margin-bottom:8px;">Go Live & Optimize</h4>
-        <h4 class="lang-id" style="display:none;font-size:15px;margin-bottom:8px;">Go Live & Optimasi</h4>
-        <p class="lang-en" style="font-size:13px;color:var(--text-muted);">Full go-live, dashboard setup, team adoption support, 30-day hypercare</p>
-        <p class="lang-id" style="display:none;font-size:13px;color:var(--text-muted);">Go live penuh, setup dashboard, dukungan adopsi tim, hypercare 30 hari</p>
+        <div style="font-family:var(--font-mono);font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--success);margin-bottom:6px;">BULAN 3 / MONTH 3</div>
+        <h4 class="lang-en" style="font-size:1rem;margin-bottom:8px;">Go Live & Optimize</h4>
+        <h4 class="lang-id" style="display:none;font-size:1rem;margin-bottom:8px;">Go Live & Optimasi</h4>
+        <p class="lang-en" style="font-size:.925rem;line-height:1.7;color:var(--text-muted);">Full go-live, dashboard setup, team adoption support, 30-day hypercare</p>
+        <p class="lang-id" style="display:none;font-size:.925rem;line-height:1.7;color:var(--text-muted);">Go live penuh, setup dashboard, dukungan adopsi tim, hypercare 30 hari</p>
       </div>
     </div>
 

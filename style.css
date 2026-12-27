@@ -108,3 +108,25 @@ footer{background:#05070D;border-top:1px solid var(--border);color:var(--muted);
 details{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:10px 0 0!important}
 .cta{background:var(--bg-card2);border:1px solid rgba(99,102,241,.35);border-radius:16px;padding:36px;text-align:center;margin-top:44px}.cta h2{margin-top:0!important}
 @media(max-width:700px){.g2,.g3{grid-template-columns:1fr}.tw th,.tw td{padding:8px;font-size:13px}.cta{padding:24px 18px}}
+
+/* Typography for use cases (posts/, use-cases/, home): same fonts as blog/integrasi-shopee-tokopedia-zoho/
+   Fraunces for titles, IBM Plex Mono for small labels, Inter for everything else */
+:root{--font-serif:'Fraunces',serif;--font-mono:'IBM Plex Mono',monospace}
+body:is(.post,.editorial){line-height:1.8}
+body:is(.post,.editorial) :is(h1,h2){font-family:var(--font-serif);font-weight:600;letter-spacing:-.005em}
+body:is(.post,.editorial) :is(h1,.hero h1){font-weight:600;letter-spacing:-.01em;line-height:1.15}
+body:is(.post,.editorial) :is(.tag,.hero .tag,.hero .k){font-family:var(--font-mono);font-size:.68rem;font-weight:600;letter-spacing:.08em}
+body:is(.post,.editorial) h3{font-size:1.1rem;font-weight:700}
+body:is(.post,.editorial) .card h3{font-size:1rem}
+body:is(.post,.editorial) .card p{font-size:.925rem;line-height:1.7}
+body:is(.post,.editorial) .card .date{font-size:.8rem}
+body:is(.post,.editorial) .stats b{font-size:2.25rem;font-weight:900;letter-spacing:-1.5px;line-height:1.2}
+body:is(.post,.editorial) footer{font-size:.8rem}
+.post .hero h1,.editorial article h1{font-size:clamp(1.9rem,3.6vw,2.75rem)}
+.post .hero p{font-size:1.05rem}
+body:is(.post,.editorial) article h2{font-size:1.55rem}
+body:is(.post,.editorial) article>:is(p,ul,ol){font-size:1.05rem;line-height:1.85}
+.post .tw table{font-size:.85rem;line-height:1.5}
+.post figcaption{font-size:13px}
+body.post .cta h2{font-family:inherit;font-size:1.2rem;font-weight:800;letter-spacing:normal}
+.post .cta p{font-size:.95rem}.post .cta .btn{font-size:.9rem}
