@@ -69,6 +69,9 @@ section>.w>.tag,section>.w>h2{display:block;text-align:center}
 .card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;transition:transform .25s,border-color .25s}
 section.white .card{background:var(--bg-card2)}
 .grid>.card:hover{transform:translateY(-4px);border-color:rgba(99,102,241,.45)}
+/* Use-case cards on the home page: the link covers the whole card */
+#usecase .card{position:relative}#usecase .card a::after{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+#usecase .card a:focus-visible{outline:none}#usecase .card a:focus-visible::after{outline:2px solid var(--accent-lt);outline-offset:2px}
 .card .cover{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:16px}
 .card p{color:var(--muted);margin:0 0 12px}.card a{font-weight:700;text-decoration:none}
 .card .date{font-size:12.5px;margin-bottom:6px}
