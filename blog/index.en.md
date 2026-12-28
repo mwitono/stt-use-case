@@ -8,6 +8,12 @@ Practical guides, case studies, and strategies for Zoho implementation, systems 
 
 [
 
+Zoho CRM 28 Desember 2026
+
+## Integrasi Zoho CRM dan Zoho Books untuk Admin Sales
+
+Cara integrasi Zoho CRM dan Zoho Books merapikan kerja admin sales dan komersial: quote, sales order, invoice, approval, dan status bayar dalam satu alur. Baca Selengkapnya →  ](/blog/integrasi-zoho-crm-zoho-books-admin-sales/)     [
+
 eCommerce 25 Desember 2026
 
 ## Integrasi Shopee dan Tokopedia ke Zoho Inventory dan Books
