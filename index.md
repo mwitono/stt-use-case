@@ -14,6 +14,10 @@ Use case
 
 ## Masalah yang bisa kami bantu
 
+### AI untuk laporan sales di Zoho CRM
+
+Sales cukup bercerita. AI mengisi laporan, kebutuhan produk, dan action plan, lalu sales menyetujui. Contoh: jasa pertambangan. [Selengkapnya →](posts/2027-01-02-ai-laporan-sales-zoho-crm/index.html)
+
 ### Zoho CRM + FSM untuk sales lapangan
 
 Rute kunjungan dengan RouteIQ, lalu jadwal teknisi dan servis berkala, dengan data pelanggan yang sama. [Selengkapnya →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/index.html)

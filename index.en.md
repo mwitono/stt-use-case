@@ -14,6 +14,10 @@ Use case
 
 ## Problems we can help solve
 
+### AI for sales reports in Zoho CRM
+
+Reps just tell the story. AI fills in the report, product needs and action plan, then the rep approves. Example: mining services. [Read more →](posts/2027-01-02-ai-laporan-sales-zoho-crm/en.html)
+
 ### Zoho CRM + FSM for field sales
 
 Visit routes with RouteIQ, then technician schedules and regular maintenance, on the same customer data. [Read more →](posts/2026-12-25-zoho-crm-fsm-sales-lapangan/en.html)
