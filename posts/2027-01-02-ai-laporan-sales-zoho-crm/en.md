@@ -79,6 +79,10 @@ The needs of a mining customer change often. Three units become two, the schedul
 | Missing information | Found while preparing the quotation | Flagged in the draft
 | Deal history | Read from the start | Summarised from all visits
 
+## What each team gets
+
+One approved story is shared by everyone. Once the solution is running, each team gets the part it needs. Other teams here are Technical, Product and Purchasing.Benefits this design aims for, not measured client results.
+
 ## Control and data security
 
 - People approve. AI only writes drafts and can misread a story, especially numbers and names.

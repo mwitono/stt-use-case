@@ -79,6 +79,10 @@ Kebutuhan customer tambang sering berubah. Tiga unit menjadi dua, jadwal mundur,
 | Informasi yang kurang | Baru ketahuan saat membuat penawaran | Ditandai di draf
 | Riwayat deal | Dibaca dari awal | Diringkas dari semua kunjungan
 
+## Yang didapat setiap tim
+
+Satu cerita yang sudah disetujui dipakai bersama. Setelah solusi berjalan, setiap tim mendapat bagian yang mereka perlukan. Tim lain di sini adalah Teknik, Produk, dan Pembelian.Manfaat yang dituju rancangan ini, bukan hasil pengukuran di klien.
+
 ## Kendali dan keamanan data
 
 - Manusia menyetujui. AI hanya membuat draf dan bisa salah memahami cerita, terutama angka dan nama.
